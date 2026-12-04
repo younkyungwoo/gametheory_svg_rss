@@ -1,0 +1,26 @@
+final meta value v=+0.104  supports S={'direct_split': 0.9558823529411765, 'bubble_skirt': 0.044117647058823484} G={'layered': 0.5588235294117647, 'coalition': 0.4411764705882353}
+J(sigma_S*, sigma_G*) fresh = +0.093
+    CEM[S] it=0 best=+0.109 mean=+0.102 sd=0.141
+  exploiter[S] restart0: J=+0.141
+    CEM[G] it=0 best=+0.156 mean=+0.234 sd=0.138
+  exploiter[G] restart0: J=+0.078
+PSRO final: exploiter S +0.141, exploiter G +0.078, Expl=0.062 (17s)
+    CEM[S] it=0 best=+1.000 mean=+1.000 sd=0.140
+  exploiter[S] restart0: J=+1.000
+    CEM[G] it=0 best=-0.797 mean=-0.289 sd=0.170
+  exploiter[G] restart0: J=-0.750
+MAPPO: self J=-0.192, exploiter S +1.000, exploiter G -0.750, Expl=1.750; MAPPO_S vs sigma_G* -0.795, sigma_S* vs MAPPO_G +1.000
+quad/kin validation: 24 tasks in 91s
+  sigmaS* vs sigmaG*         quad win=0.90 kin win=0.70 ff=0.00 bnd=0.00
+  sigmaS* vs layered         quad win=0.80 kin win=0.70 ff=0.00 bnd=0.00
+  sigmaS* vs coalition       quad win=0.80 kin win=0.60 ff=0.00 bnd=0.20
+  sigmaS* vs interceptor     quad win=0.90 kin win=0.80 ff=0.00 bnd=0.00
+  sigmaS* vs goal_tender     quad win=1.00 kin win=0.70 ff=0.00 bnd=0.00
+  direct_split vs sigmaG*    quad win=0.90 kin win=0.70 ff=0.00 bnd=0.00
+  feint_split vs sigmaG*     quad win=0.90 kin win=0.70 ff=0.00 bnd=0.00
+  bubble_skirt vs sigmaG*    quad win=0.70 kin win=0.60 ff=0.00 bnd=0.40
+  sweeper vs sigmaG*         quad win=0.30 kin win=0.30 ff=0.00 bnd=0.10
+  MAPPO_S vs MAPPO_G         quad win=0.20 kin win=0.30 ff=0.00 bnd=5.30
+  MAPPO_S vs sigmaG*         quad win=0.10 kin win=0.00 ff=0.00 bnd=2.40
+  sigmaS* vs MAPPO_G         quad win=1.00 kin win=1.00 ff=0.00 bnd=0.30
+final_eval done

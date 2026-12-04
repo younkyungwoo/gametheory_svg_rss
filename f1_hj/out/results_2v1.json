@@ -1,0 +1,166 @@
+{
+  "game": "2v1",
+  "n": 4000,
+  "seed": 0,
+  "grid": {
+    "cfg": {
+      "k_guards": 2,
+      "N": 41,
+      "half_arena": 5.0,
+      "r_port": 1.0,
+      "vS": 6.0,
+      "vG": 5.0,
+      "dc": 0.25,
+      "guards_in_port": true,
+      "cfl": 0.8,
+      "tol": 0.0003,
+      "max_time": 14.0,
+      "check_every": 20,
+      "g_scale": 5.0,
+      "scheme": "godunov"
+    },
+    "dt": 0.00625,
+    "iterations": 620,
+    "horizon": 3.875000000000038,
+    "wall_s": 141.85131812095642,
+    "final_rate": 0.0002384185791015625,
+    "ndim": 6,
+    "dx": 0.25,
+    "axes": [
+      "xS",
+      "yS",
+      "xG1",
+      "yG1",
+      "xG2",
+      "yG2"
+    ],
+    "lo": -5.0,
+    "hi": 5.0
+  },
+  "rho": 0.8333333333333334,
+  "frac_V_striker_win": 0.585,
+  "geometry": {
+    "frac_arrives_first": 0.62075,
+    "containment_violation": 0.07289569069673782,
+    "n_containment_violation": 181,
+    "frac_Vwin_not_arrives_first": 0.01623931623931624,
+    "frac_target_free_but_blocked": 0.01,
+    "blocked_frac_V_guard_win": 1.0
+  },
+  "rollouts": {
+    "lookahead": {
+      "wall_s": 10.087796211242676,
+      "frac_striker_win": 0.61875,
+      "misclassification": 0.07075,
+      "mis_pred_striker_but_guard_won": 74,
+      "mis_pred_guard_but_striker_won": 209,
+      "mis_excluding_abs_V_below_0p2": 0.02727836329820211,
+      "frac_states_abs_V_below_0p2": 0.1935,
+      "binned": [
+        {
+          "lo": 0.0,
+          "hi": 0.05,
+          "n": 181,
+          "mis": 0.36464088397790057
+        },
+        {
+          "lo": 0.05,
+          "hi": 0.1,
+          "n": 210,
+          "mis": 0.3047619047619048
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.2,
+          "n": 383,
+          "mis": 0.16971279373368145
+        },
+        {
+          "lo": 0.2,
+          "hi": 0.3,
+          "n": 407,
+          "mis": 0.085995085995086
+        },
+        {
+          "lo": 0.3,
+          "hi": 0.5,
+          "n": 815,
+          "mis": 0.03803680981595092
+        },
+        {
+          "lo": 0.5,
+          "hi": 1.0,
+          "n": 2002,
+          "mis": 0.01098901098901099
+        },
+        {
+          "lo": 1.0,
+          "hi": 100.0,
+          "n": 2,
+          "mis": 0.0
+        }
+      ],
+      "guard_wins_by_timeout": 2,
+      "arrives_first_striker_win_rate": 0.9561014901329038,
+      "detour_states_striker_win_rate": 0.5263157894736842,
+      "blocked_states_guard_win_rate": 0.425
+    },
+    "grad": {
+      "wall_s": 24.486343145370483,
+      "frac_striker_win": 0.76975,
+      "misclassification": 0.20425,
+      "mis_pred_striker_but_guard_won": 39,
+      "mis_pred_guard_but_striker_won": 778,
+      "mis_excluding_abs_V_below_0p2": 0.1670799752014879,
+      "frac_states_abs_V_below_0p2": 0.1935,
+      "binned": [
+        {
+          "lo": 0.0,
+          "hi": 0.05,
+          "n": 181,
+          "mis": 0.4972375690607735
+        },
+        {
+          "lo": 0.05,
+          "hi": 0.1,
+          "n": 210,
+          "mis": 0.3761904761904762
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.2,
+          "n": 383,
+          "mis": 0.2845953002610966
+        },
+        {
+          "lo": 0.2,
+          "hi": 0.3,
+          "n": 407,
+          "mis": 0.1941031941031941
+        },
+        {
+          "lo": 0.3,
+          "hi": 0.5,
+          "n": 815,
+          "mis": 0.18036809815950922
+        },
+        {
+          "lo": 0.5,
+          "hi": 1.0,
+          "n": 2002,
+          "mis": 0.15634365634365635
+        },
+        {
+          "lo": 1.0,
+          "hi": 100.0,
+          "n": 2,
+          "mis": 0.0
+        }
+      ],
+      "guard_wins_by_timeout": 1,
+      "arrives_first_striker_win_rate": 0.9798630688683044,
+      "detour_states_striker_win_rate": 0.6842105263157895,
+      "blocked_states_guard_win_rate": 0.325
+    }
+  }
+}

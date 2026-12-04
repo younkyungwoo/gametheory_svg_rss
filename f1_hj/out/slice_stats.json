@@ -1,0 +1,56 @@
+{
+  "1v1:Guard near port": {
+    "frac_BRT": 0.41397594924723036,
+    "frac_AF": 0.37988826815642457,
+    "containment_violation": 0.005068128946493852,
+    "containment_violation_beyond_1cell": 0.002326354270521768,
+    "detour_frac_of_BRT": 0.0869929856663617,
+    "blocked_free_frac": 0.002745952087870467,
+    "blocked_free_guard_win": 1.0
+  },
+  "1v1:Guard at port centre": {
+    "frac_BRT": 0.09574200050390527,
+    "frac_AF": 0.08415217939027463,
+    "containment_violation": 0.0,
+    "containment_violation_beyond_1cell": 0.0,
+    "detour_frac_of_BRT": 0.12105263157894737,
+    "blocked_free_frac": 0.0,
+    "blocked_free_guard_win": 0.0
+  },
+  "1v1:Guard off-axis": {
+    "frac_BRT": 0.7572582681141126,
+    "frac_AF": 0.7183476394849786,
+    "containment_violation": 0.0024601326714404955,
+    "containment_violation_beyond_1cell": 0.0011861353951588105,
+    "detour_frac_of_BRT": 0.05371728621436906,
+    "blocked_free_frac": 0.008804594799293108,
+    "blocked_free_guard_win": 0.8888888888888888
+  },
+  "2v1:Guards side by side": {
+    "frac_BRT": 0.2876383180524818,
+    "frac_AF": 0.3594372431236168,
+    "containment_violation": 0.1997537162459319,
+    "containment_violation_beyond_1cell": 0.06385785909050928,
+    "detour_frac_of_BRT": 0.0,
+    "blocked_free_frac": 0.007176730951628201,
+    "blocked_free_guard_win": 1.0
+  },
+  "2v1:Guards on opposite sides": {
+    "frac_BRT": 0.25196053630154314,
+    "frac_AF": 0.3272830761447002,
+    "containment_violation": 0.2301449275362319,
+    "containment_violation_beyond_1cell": 0.08115942028985507,
+    "detour_frac_of_BRT": 0.0,
+    "blocked_free_frac": 0.006450796863141917,
+    "blocked_free_guard_win": 1.0
+  },
+  "2v1:Guards on two axes": {
+    "frac_BRT": 0.2747075561176099,
+    "frac_AF": 0.3459057856465381,
+    "containment_violation": 0.20583127684855132,
+    "containment_violation_beyond_1cell": 0.06279133534411846,
+    "detour_frac_of_BRT": 0.0,
+    "blocked_free_frac": 0.005627568763831805,
+    "blocked_free_guard_win": 1.0
+  }
+}

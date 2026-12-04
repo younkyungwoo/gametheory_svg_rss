@@ -1,0 +1,717 @@
+{
+  "formulation": "F1: HJ reach-avoid value vs Prop. 1 dominance geometry (planar T0, 1 Striker vs 1-2 Guards)",
+  "rules": {
+    "arena": "[-5,5]^2 (planar slice of 10x10x5 m)",
+    "r_port": 1.0,
+    "vS": 6.0,
+    "vG": 5.0,
+    "rho": 0.8333333333333334,
+    "d_c": 0.25,
+    "guards_in_port": true,
+    "win": "Striker reaches port disk (1 arrival)",
+    "interdiction": "|p_S - p_G| <= d_c removes both; Guard-Guard contact removes both"
+  },
+  "games": {
+    "1v1": {
+      "grid": {
+        "dims": 4,
+        "N": 151,
+        "nodes": 519885601,
+        "dx": 0.06666666666666667,
+        "scheme": "lf",
+        "g_scale": 16.0,
+        "horizon_s": 14.012122507928641,
+        "iterations": 5780,
+        "solve_wall_s": 125.35217881202698,
+        "final_rate": 0.00029504296435334254
+      },
+      "n_states": 5000,
+      "frac_V_striker_win": 0.7946,
+      "geometry": {
+        "frac_arrives_first": 0.7766,
+        "containment_violation": 0.0020602626834921455,
+        "n_containment_violation": 8,
+        "frac_Vwin_not_arrives_first": 0.024666498867354645,
+        "frac_target_free_but_blocked": 0.0068,
+        "blocked_frac_V_guard_win": 0.7941176470588235,
+        "containment_violation_beyond_1cell": 0.0018027298480556271
+      },
+      "t0_rollouts": {
+        "policy": "one-step minimax lookahead on V (Striker argmin max, Guards argmax min)",
+        "tau": 0.05,
+        "frac_striker_win": 0.8376,
+        "misclassification": 0.043,
+        "misclassification_absV_ge_0p2": 0.006904487917146145,
+        "frac_states_absV_lt_0p2": 0.131,
+        "mis_pred_guard_striker_won": 215,
+        "mis_pred_striker_guard_won": 0,
+        "arrives_first_striker_win_rate": 1.0,
+        "detour_states_striker_win_rate": 1.0,
+        "binned": [
+          {
+            "lo": 0.0,
+            "hi": 0.05,
+            "n": 139,
+            "mis": 0.43884892086330934
+          },
+          {
+            "lo": 0.05,
+            "hi": 0.1,
+            "n": 120,
+            "mis": 0.5
+          },
+          {
+            "lo": 0.1,
+            "hi": 0.2,
+            "n": 396,
+            "mis": 0.16161616161616163
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.3,
+            "n": 444,
+            "mis": 0.0045045045045045045
+          },
+          {
+            "lo": 0.3,
+            "hi": 0.5,
+            "n": 915,
+            "mis": 0.018579234972677595
+          },
+          {
+            "lo": 0.5,
+            "hi": 1.0,
+            "n": 2985,
+            "mis": 0.0033500837520938024
+          },
+          {
+            "lo": 1.0,
+            "hi": 100.0,
+            "n": 1,
+            "mis": 1.0
+          }
+        ],
+        "gradient_policy_misclassification": 0.1438
+      },
+      "quad": {
+        "game": "1v1",
+        "n": 400,
+        "wall_s": 76.92679953575134,
+        "cbf": true,
+        "tau": 0.05,
+        "n_head": 32,
+        "frac_striker_win_quad": 0.8175,
+        "frac_striker_win_t0": 0.8375,
+        "agreement_quad_vs_t0": 0.88,
+        "misclassification_quad_vs_V": 0.0975,
+        "misclassification_t0_vs_V": 0.0525,
+        "agreement_quad_vs_t0_absV_ge_0p2": 0.9303621169916435,
+        "misclassification_quad_vs_V_absV_ge_0p2": 0.06685236768802229,
+        "quad_striker_won_t0_guard_won": 20,
+        "quad_guard_won_t0_striker_won": 28
+      }
+    },
+    "2v1": {
+      "grid": {
+        "dims": 6,
+        "N": 41,
+        "nodes": 4750104241,
+        "dx": 0.25,
+        "scheme": "godunov",
+        "g_scale": 5.0,
+        "horizon_s": 3.875000000000038,
+        "iterations": 620,
+        "solve_wall_s": 141.85131812095642,
+        "final_rate": 0.0002384185791015625
+      },
+      "n_states": 4000,
+      "frac_V_striker_win": 0.585,
+      "geometry": {
+        "frac_arrives_first": 0.62075,
+        "containment_violation": 0.07289569069673782,
+        "n_containment_violation": 181,
+        "frac_Vwin_not_arrives_first": 0.01623931623931624,
+        "frac_target_free_but_blocked": 0.01,
+        "blocked_frac_V_guard_win": 1.0,
+        "containment_violation_beyond_1cell": 0.031413612565445025
+      },
+      "t0_rollouts": {
+        "policy": "one-step minimax lookahead on V (Striker argmin max, Guards argmax min)",
+        "tau": 0.05,
+        "frac_striker_win": 0.61875,
+        "misclassification": 0.07075,
+        "misclassification_absV_ge_0p2": 0.02727836329820211,
+        "frac_states_absV_lt_0p2": 0.1935,
+        "mis_pred_guard_striker_won": 209,
+        "mis_pred_striker_guard_won": 74,
+        "arrives_first_striker_win_rate": 0.9561014901329038,
+        "detour_states_striker_win_rate": 0.5263157894736842,
+        "binned": [
+          {
+            "lo": 0.0,
+            "hi": 0.05,
+            "n": 181,
+            "mis": 0.36464088397790057
+          },
+          {
+            "lo": 0.05,
+            "hi": 0.1,
+            "n": 210,
+            "mis": 0.3047619047619048
+          },
+          {
+            "lo": 0.1,
+            "hi": 0.2,
+            "n": 383,
+            "mis": 0.16971279373368145
+          },
+          {
+            "lo": 0.2,
+            "hi": 0.3,
+            "n": 407,
+            "mis": 0.085995085995086
+          },
+          {
+            "lo": 0.3,
+            "hi": 0.5,
+            "n": 815,
+            "mis": 0.03803680981595092
+          },
+          {
+            "lo": 0.5,
+            "hi": 1.0,
+            "n": 2002,
+            "mis": 0.01098901098901099
+          },
+          {
+            "lo": 1.0,
+            "hi": 100.0,
+            "n": 2,
+            "mis": 0.0
+          }
+        ],
+        "gradient_policy_misclassification": 0.20425
+      },
+      "quad": {
+        "game": "2v1",
+        "n": 400,
+        "wall_s": 42.82168364524841,
+        "cbf": true,
+        "tau": 0.05,
+        "n_head": 32,
+        "frac_striker_win_quad": 0.79,
+        "frac_striker_win_t0": 0.5975,
+        "agreement_quad_vs_t0": 0.7725,
+        "misclassification_quad_vs_V": 0.2275,
+        "misclassification_t0_vs_V": 0.06,
+        "agreement_quad_vs_t0_absV_ge_0p2": 0.7926829268292683,
+        "misclassification_quad_vs_V_absV_ge_0p2": 0.2073170731707317,
+        "quad_striker_won_t0_guard_won": 84,
+        "quad_guard_won_t0_striker_won": 7
+      }
+    }
+  },
+  "slices": {
+    "1v1:Guard near port": {
+      "frac_BRT": 0.41397594924723036,
+      "frac_AF": 0.37988826815642457,
+      "containment_violation": 0.005068128946493852,
+      "containment_violation_beyond_1cell": 0.002326354270521768,
+      "detour_frac_of_BRT": 0.0869929856663617,
+      "blocked_free_frac": 0.002745952087870467,
+      "blocked_free_guard_win": 1.0
+    },
+    "1v1:Guard at port centre": {
+      "frac_BRT": 0.09574200050390527,
+      "frac_AF": 0.08415217939027463,
+      "containment_violation": 0.0,
+      "containment_violation_beyond_1cell": 0.0,
+      "detour_frac_of_BRT": 0.12105263157894737,
+      "blocked_free_frac": 0.0,
+      "blocked_free_guard_win": 0.0
+    },
+    "1v1:Guard off-axis": {
+      "frac_BRT": 0.7572582681141126,
+      "frac_AF": 0.7183476394849786,
+      "containment_violation": 0.0024601326714404955,
+      "containment_violation_beyond_1cell": 0.0011861353951588105,
+      "detour_frac_of_BRT": 0.05371728621436906,
+      "blocked_free_frac": 0.008804594799293108,
+      "blocked_free_guard_win": 0.8888888888888888
+    },
+    "2v1:Guards side by side": {
+      "frac_BRT": 0.2876383180524818,
+      "frac_AF": 0.3594372431236168,
+      "containment_violation": 0.1997537162459319,
+      "containment_violation_beyond_1cell": 0.06385785909050928,
+      "detour_frac_of_BRT": 0.0,
+      "blocked_free_frac": 0.007176730951628201,
+      "blocked_free_guard_win": 1.0
+    },
+    "2v1:Guards on opposite sides": {
+      "frac_BRT": 0.25196053630154314,
+      "frac_AF": 0.3272830761447002,
+      "containment_violation": 0.2301449275362319,
+      "containment_violation_beyond_1cell": 0.08115942028985507,
+      "detour_frac_of_BRT": 0.0,
+      "blocked_free_frac": 0.006450796863141917,
+      "blocked_free_guard_win": 1.0
+    },
+    "2v1:Guards on two axes": {
+      "frac_BRT": 0.2747075561176099,
+      "frac_AF": 0.3459057856465381,
+      "containment_violation": 0.20583127684855132,
+      "containment_violation_beyond_1cell": 0.06279133534411846,
+      "detour_frac_of_BRT": 0.0,
+      "blocked_free_frac": 0.005627568763831805,
+      "blocked_free_guard_win": 1.0
+    }
+  },
+  "grid_study_1v1_N41": [
+    {
+      "file": "v1_N41_lf_g2.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "lf",
+      "g_scale": 2.0,
+      "frac_striker_win": 0.9995,
+      "sign_agreement_with_ref": 0.79775,
+      "containment_violation": 0.0,
+      "misclassification": 0.34175,
+      "mis_pred_guard_striker_won": 0,
+      "mis_pred_striker_guard_won": 1367
+    },
+    {
+      "file": "v1_N41_lf_g4.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "lf",
+      "g_scale": 4.0,
+      "frac_striker_win": 0.992,
+      "sign_agreement_with_ref": 0.80525,
+      "containment_violation": 0.0012861736334405145,
+      "misclassification": 0.24825,
+      "mis_pred_guard_striker_won": 7,
+      "mis_pred_striker_guard_won": 986
+    },
+    {
+      "file": "v1_N41_lf_g5.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "lf",
+      "g_scale": 5.0,
+      "frac_striker_win": 0.9355,
+      "sign_agreement_with_ref": 0.86125,
+      "containment_violation": 0.002572347266881029,
+      "misclassification": 0.167,
+      "mis_pred_guard_striker_won": 12,
+      "mis_pred_striker_guard_won": 656
+    },
+    {
+      "file": "v1_N41_lf_g6.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "lf",
+      "g_scale": 6.0,
+      "frac_striker_win": 0.87375,
+      "sign_agreement_with_ref": 0.9195,
+      "containment_violation": 0.00482315112540193,
+      "misclassification": 0.08625,
+      "mis_pred_guard_striker_won": 20,
+      "mis_pred_striker_guard_won": 325
+    },
+    {
+      "file": "v1_N41_lf_g8.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "lf",
+      "g_scale": 8.0,
+      "frac_striker_win": 0.8255,
+      "sign_agreement_with_ref": 0.95225,
+      "containment_violation": 0.012861736334405145,
+      "misclassification": 0.03,
+      "mis_pred_guard_striker_won": 66,
+      "mis_pred_striker_guard_won": 54
+    },
+    {
+      "file": "v1_N41_lf_g10.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "lf",
+      "g_scale": 10.0,
+      "frac_striker_win": 0.803,
+      "sign_agreement_with_ref": 0.95925,
+      "containment_violation": 0.020578778135048232,
+      "misclassification": 0.0515,
+      "mis_pred_guard_striker_won": 205,
+      "mis_pred_striker_guard_won": 1
+    },
+    {
+      "file": "v1_N41_lf_g12.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "lf",
+      "g_scale": 12.0,
+      "frac_striker_win": 0.78575,
+      "sign_agreement_with_ref": 0.959,
+      "containment_violation": 0.02829581993569132,
+      "misclassification": 0.21425,
+      "mis_pred_guard_striker_won": 857,
+      "mis_pred_striker_guard_won": 0
+    },
+    {
+      "file": "v1_N41_godunov_g2.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "godunov",
+      "g_scale": 2.0,
+      "frac_striker_win": 0.9965,
+      "sign_agreement_with_ref": 0.80075,
+      "containment_violation": 0.0003215434083601286,
+      "misclassification": 0.2425,
+      "mis_pred_guard_striker_won": 3,
+      "mis_pred_striker_guard_won": 967
+    },
+    {
+      "file": "v1_N41_godunov_g4.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "godunov",
+      "g_scale": 4.0,
+      "frac_striker_win": 0.8365,
+      "sign_agreement_with_ref": 0.95825,
+      "containment_violation": 0.0038585209003215433,
+      "misclassification": 0.0395,
+      "mis_pred_guard_striker_won": 20,
+      "mis_pred_striker_guard_won": 138
+    },
+    {
+      "file": "v1_N41_godunov_g5.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "godunov",
+      "g_scale": 5.0,
+      "frac_striker_win": 0.8115,
+      "sign_agreement_with_ref": 0.97625,
+      "containment_violation": 0.0077170418006430866,
+      "misclassification": 0.0205,
+      "mis_pred_guard_striker_won": 72,
+      "mis_pred_striker_guard_won": 10
+    },
+    {
+      "file": "v1_N41_godunov_g6.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "godunov",
+      "g_scale": 6.0,
+      "frac_striker_win": 0.7925,
+      "sign_agreement_with_ref": 0.98225,
+      "containment_violation": 0.013504823151125401,
+      "misclassification": 0.0545,
+      "mis_pred_guard_striker_won": 218,
+      "mis_pred_striker_guard_won": 0
+    },
+    {
+      "file": "v1_N41_godunov_g8.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "godunov",
+      "g_scale": 8.0,
+      "frac_striker_win": 0.77175,
+      "sign_agreement_with_ref": 0.971,
+      "containment_violation": 0.024758842443729903,
+      "misclassification": 0.10975,
+      "mis_pred_guard_striker_won": 439,
+      "mis_pred_striker_guard_won": 0
+    },
+    {
+      "file": "v1_N41_godunov_g10.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "godunov",
+      "g_scale": 10.0,
+      "frac_striker_win": 0.76125,
+      "sign_agreement_with_ref": 0.9615,
+      "containment_violation": 0.033440514469453377,
+      "misclassification": 0.2385,
+      "mis_pred_guard_striker_won": 954,
+      "mis_pred_striker_guard_won": 0
+    },
+    {
+      "file": "v1_N41_godunov_g12.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "godunov",
+      "g_scale": 12.0,
+      "frac_striker_win": 0.757,
+      "sign_agreement_with_ref": 0.95775,
+      "containment_violation": 0.037942122186495175,
+      "misclassification": 0.243,
+      "mis_pred_guard_striker_won": 972,
+      "mis_pred_striker_guard_won": 0
+    },
+    {
+      "file": "v1_N41_lf.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "lf",
+      "g_scale": 16.0,
+      "frac_striker_win": 0.7695,
+      "sign_agreement_with_ref": 0.95075,
+      "containment_violation": 0.04019292604501608,
+      "misclassification": 0.2305,
+      "mis_pred_guard_striker_won": 922,
+      "mis_pred_striker_guard_won": 0
+    },
+    {
+      "file": "v1_N41_godunov.npy",
+      "N": 41,
+      "dx": 0.25,
+      "scheme": "godunov",
+      "g_scale": 16.0,
+      "frac_striker_win": 0.753,
+      "sign_agreement_with_ref": 0.95425,
+      "containment_violation": 0.04244372990353698,
+      "misclassification": 0.247,
+      "mis_pred_guard_striker_won": 988,
+      "mis_pred_striker_guard_won": 0
+    }
+  ],
+  "diag_tau_2v1": {
+    "n": 1000,
+    "frac_V_striker_win": 0.575,
+    "rows": [
+      {
+        "tau2": 0.15,
+        "n_head2": 13,
+        "rule": "maxmin",
+        "wall": 10.114200353622437,
+        "striker_win": 0.98,
+        "mis": 0.405,
+        "mis_G_pred": 405,
+        "mis_S_pred": 0,
+        "mis_absV_ge_0p2": 0.38442521631644005,
+        "gg_collisions": 97
+      },
+      {
+        "tau2": 0.05,
+        "n_head2": 13,
+        "rule": "maxmin",
+        "wall": 8.569121360778809,
+        "striker_win": 0.596,
+        "mis": 0.059,
+        "mis_G_pred": 40,
+        "mis_S_pred": 19,
+        "mis_absV_ge_0p2": 0.018541409147095178,
+        "gg_collisions": 1
+      },
+      {
+        "tau2": 0.1,
+        "n_head2": 13,
+        "rule": "maxmin",
+        "wall": 8.5942964553833,
+        "striker_win": 0.806,
+        "mis": 0.233,
+        "mis_G_pred": 232,
+        "mis_S_pred": 1,
+        "mis_absV_ge_0p2": 0.17676143386897405,
+        "gg_collisions": 44
+      },
+      {
+        "tau2": 0.25,
+        "n_head2": 13,
+        "rule": "maxmin",
+        "wall": 14.837920904159546,
+        "striker_win": 0.999,
+        "mis": 0.424,
+        "mis_G_pred": 424,
+        "mis_S_pred": 0,
+        "mis_absV_ge_0p2": 0.4079110012360939,
+        "gg_collisions": 64
+      },
+      {
+        "tau2": 0.15,
+        "n_head2": 13,
+        "rule": "respond",
+        "wall": 9.221599578857422,
+        "striker_win": 0.889,
+        "mis": 0.314,
+        "mis_G_pred": 314,
+        "mis_S_pred": 0,
+        "mis_absV_ge_0p2": 0.27441285537700866,
+        "gg_collisions": 31
+      },
+      {
+        "tau2": 0.05,
+        "n_head2": 13,
+        "rule": "respond",
+        "wall": 8.076268196105957,
+        "striker_win": 0.592,
+        "mis": 0.089,
+        "mis_G_pred": 53,
+        "mis_S_pred": 36,
+        "mis_absV_ge_0p2": 0.03955500618046971,
+        "gg_collisions": 1
+      },
+      {
+        "tau2": 0.1,
+        "n_head2": 17,
+        "rule": "respond",
+        "wall": 9.866958379745483,
+        "striker_win": 0.708,
+        "mis": 0.135,
+        "mis_G_pred": 134,
+        "mis_S_pred": 1,
+        "mis_absV_ge_0p2": 0.069221260815822,
+        "gg_collisions": 3
+      },
+      {
+        "tau2": 0.1,
+        "n_head2": 17,
+        "rule": "maxmin",
+        "wall": 10.412781715393066,
+        "striker_win": 0.852,
+        "mis": 0.277,
+        "mis_G_pred": 277,
+        "mis_S_pred": 0,
+        "mis_absV_ge_0p2": 0.22867737948084055,
+        "gg_collisions": 48
+      }
+    ]
+  },
+  "quad_ablations": {
+    "quad_2v1_nocbf": {
+      "game": "2v1",
+      "n": 400,
+      "wall_s": 49.56602191925049,
+      "cbf": false,
+      "tau": 0.05,
+      "n_head": 32,
+      "frac_striker_win_quad": 0.7525,
+      "frac_striker_win_t0": 0.5975,
+      "agreement_quad_vs_t0": 0.8,
+      "misclassification_quad_vs_V": 0.205,
+      "misclassification_t0_vs_V": 0.06,
+      "agreement_quad_vs_t0_absV_ge_0p2": 0.8262195121951219,
+      "misclassification_quad_vs_V_absV_ge_0p2": 0.17378048780487804,
+      "quad_striker_won_t0_guard_won": 71,
+      "quad_guard_won_t0_striker_won": 9
+    },
+    "quad_2v1_tp0.1": {
+      "game": "2v1",
+      "n": 400,
+      "wall_s": 40.04086351394653,
+      "cbf": true,
+      "t_pred": 0.1,
+      "tau": 0.05,
+      "n_head": 32,
+      "frac_striker_win_quad": 0.7875,
+      "frac_striker_win_t0": 0.5975,
+      "agreement_quad_vs_t0": 0.8,
+      "misclassification_quad_vs_V": 0.23,
+      "misclassification_t0_vs_V": 0.06,
+      "agreement_quad_vs_t0_absV_ge_0p2": 0.8048780487804879,
+      "misclassification_quad_vs_V_absV_ge_0p2": 0.2073170731707317,
+      "quad_striker_won_t0_guard_won": 78,
+      "quad_guard_won_t0_striker_won": 2
+    },
+    "quad_2v1_tp0.2": {
+      "game": "2v1",
+      "n": 400,
+      "wall_s": 38.86418795585632,
+      "cbf": true,
+      "t_pred": 0.2,
+      "tau": 0.05,
+      "n_head": 32,
+      "frac_striker_win_quad": 0.85,
+      "frac_striker_win_t0": 0.5975,
+      "agreement_quad_vs_t0": 0.7325,
+      "misclassification_quad_vs_V": 0.2825,
+      "misclassification_t0_vs_V": 0.06,
+      "agreement_quad_vs_t0_absV_ge_0p2": 0.7408536585365854,
+      "misclassification_quad_vs_V_absV_ge_0p2": 0.27134146341463417,
+      "quad_striker_won_t0_guard_won": 104,
+      "quad_guard_won_t0_striker_won": 3
+    }
+  },
+  "diag_quad_2v1": {
+    "n": 400,
+    "frac_striker_win_quad": 0.79,
+    "n_quadS_t0G": 84,
+    "near_miss_planar_le_dc_3d_gt_dc": 9,
+    "flips_min_planar_dist_median": 0.3931184029997272,
+    "flips_min_planar_dist_q": [
+      0.25895635874528916,
+      0.3146789088836322,
+      0.3931184029997272,
+      0.5203740539436994,
+      0.5932941983481026
+    ],
+    "max_altitude_dev_median": 0.1947535107004974,
+    "max_altitude_dev_p90": 0.2641979726151498,
+    "mean_speed_S": 3.7182143853248504,
+    "mean_speed_G": 2.9496754552249125
+  },
+  "media_cases": {
+    "1v1_straight": {
+      "formulation": "F1",
+      "game": "1v1",
+      "case": "straight",
+      "V0": -0.32548055052757263,
+      "striker_win": true,
+      "t_end": 1.2000000000000008,
+      "x0": [
+        4.055818557739258,
+        -4.6745195388793945,
+        -4.546607494354248,
+        4.677768707275391
+      ]
+    },
+    "1v1_detour": {
+      "formulation": "F1",
+      "game": "1v1",
+      "case": "detour",
+      "V0": -0.039975494146347046,
+      "striker_win": true,
+      "t_end": 1.9600000000000015,
+      "x0": [
+        -3.535139322280884,
+        4.164461135864258,
+        -0.10645563155412674,
+        4.049673557281494
+      ]
+    },
+    "2v1_straight": {
+      "formulation": "F1",
+      "game": "2v1",
+      "case": "straight",
+      "V0": -0.3077722489833832,
+      "striker_win": true,
+      "t_end": 1.2000000000000008,
+      "x0": [
+        4.597047328948975,
+        4.366926193237305,
+        -2.1590216159820557,
+        -4.347028732299805,
+        -2.7690577507019043,
+        -4.397662162780762
+      ]
+    },
+    "2v1_intercept": {
+      "formulation": "F1",
+      "game": "2v1",
+      "case": "intercept",
+      "V0": 0.5561830997467041,
+      "striker_win": false,
+      "t_end": 1.6200000000000012,
+      "x0": [
+        -0.9161986708641052,
+        4.017597675323486,
+        -4.477944374084473,
+        3.1625216007232666,
+        -0.8292364478111267,
+        3.232079029083252
+      ]
+    }
+  }
+}

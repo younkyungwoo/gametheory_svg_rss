@@ -1,0 +1,17 @@
+{
+  "game": "2v1",
+  "n": 400,
+  "wall_s": 49.56602191925049,
+  "cbf": false,
+  "tau": 0.05,
+  "n_head": 32,
+  "frac_striker_win_quad": 0.7525,
+  "frac_striker_win_t0": 0.5975,
+  "agreement_quad_vs_t0": 0.8,
+  "misclassification_quad_vs_V": 0.205,
+  "misclassification_t0_vs_V": 0.06,
+  "agreement_quad_vs_t0_absV_ge_0p2": 0.8262195121951219,
+  "misclassification_quad_vs_V_absV_ge_0p2": 0.17378048780487804,
+  "quad_striker_won_t0_guard_won": 71,
+  "quad_guard_won_t0_striker_won": 9
+}

@@ -1,0 +1,8 @@
+{'tau2': 0.15, 'n_head2': 13, 'rule': 'maxmin', 'wall': 10.114200353622437, 'striker_win': 0.98, 'mis': 0.405, 'mis_G_pred': 405, 'mis_S_pred': 0, 'mis_absV_ge_0p2': 0.38442521631644005, 'gg_collisions': 97}
+{'tau2': 0.05, 'n_head2': 13, 'rule': 'maxmin', 'wall': 8.569121360778809, 'striker_win': 0.596, 'mis': 0.059, 'mis_G_pred': 40, 'mis_S_pred': 19, 'mis_absV_ge_0p2': 0.018541409147095178, 'gg_collisions': 1}
+{'tau2': 0.1, 'n_head2': 13, 'rule': 'maxmin', 'wall': 8.5942964553833, 'striker_win': 0.806, 'mis': 0.233, 'mis_G_pred': 232, 'mis_S_pred': 1, 'mis_absV_ge_0p2': 0.17676143386897405, 'gg_collisions': 44}
+{'tau2': 0.25, 'n_head2': 13, 'rule': 'maxmin', 'wall': 14.837920904159546, 'striker_win': 0.999, 'mis': 0.424, 'mis_G_pred': 424, 'mis_S_pred': 0, 'mis_absV_ge_0p2': 0.4079110012360939, 'gg_collisions': 64}
+{'tau2': 0.15, 'n_head2': 13, 'rule': 'respond', 'wall': 9.221599578857422, 'striker_win': 0.889, 'mis': 0.314, 'mis_G_pred': 314, 'mis_S_pred': 0, 'mis_absV_ge_0p2': 0.27441285537700866, 'gg_collisions': 31}
+{'tau2': 0.05, 'n_head2': 13, 'rule': 'respond', 'wall': 8.076268196105957, 'striker_win': 0.592, 'mis': 0.089, 'mis_G_pred': 53, 'mis_S_pred': 36, 'mis_absV_ge_0p2': 0.03955500618046971, 'gg_collisions': 1}
+{'tau2': 0.1, 'n_head2': 17, 'rule': 'respond', 'wall': 9.866958379745483, 'striker_win': 0.708, 'mis': 0.135, 'mis_G_pred': 134, 'mis_S_pred': 1, 'mis_absV_ge_0p2': 0.069221260815822, 'gg_collisions': 3}
+{'tau2': 0.1, 'n_head2': 17, 'rule': 'maxmin', 'wall': 10.412781715393066, 'striker_win': 0.852, 'mis': 0.277, 'mis_G_pred': 277, 'mis_S_pred': 0, 'mis_absV_ge_0p2': 0.22867737948084055, 'gg_collisions': 48}

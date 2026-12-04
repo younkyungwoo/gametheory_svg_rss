@@ -1,0 +1,17 @@
+\begin{tabular}{llcccccc}
+\toprule
+We & Opponent & $\pi^\star$ & BR$(q)$ & KL $\lambda{=}0.03$ & budget $\epsilon_0{=}0$ & $\sum g/\sum\eta$ & $\sum\mathrm{res}$ \\
+\midrule
+Guards & greedy Striker & +0.111 (52\%) & +0.125 (53\%) & +0.112 (52\%) & +0.116 (53\%) & 0.168 / 0.010 & -0.040 \\
+Guards & fixed-axis Striker & +0.291 (78\%) & +0.331 (81\%) & +0.297 (78\%) & +0.307 (79\%) & 0.367 / 0.021 & -0.037 \\
+Guards & HJ-optimal & -0.107 (37\%) & -0.101 (40\%) & -0.105 (38\%) & -0.100 (38\%) & 0.000 / 0.000 & -0.107 \\
+Guards & adaptive (BR to us) & -0.081 (40\%) & -0.169 (30\%) & -0.091 (38\%) & -0.088 (39\%) & 0.000 / 0.000 & -0.082 \\
+Striker & pursuit Guard & +0.498 (98\%) & +0.512 (100\%) & +0.505 (99\%) & +0.503 (99\%) & 0.335 / 0.002 & +0.166 \\
+Striker & lagged-interpose Guard & +0.602 (97\%) & +0.663 (100\%) & +0.616 (99\%) & +0.621 (99\%) & 0.562 / 0.004 & +0.061 \\
+Striker & HJ-optimal & +0.100 (62\%) & +0.113 (61\%) & +0.103 (62\%) & +0.103 (62\%) & 0.002 / 0.000 & +0.098 \\
+Striker & adaptive (BR to us) & +0.100 (62\%) & +0.048 (58\%) & +0.092 (61\%) & +0.097 (62\%) & 0.000 / 0.000 & +0.101 \\
+\bottomrule
+\end{tabular}
+% 1 Striker vs 2 Guards: cells = E[J]-v* in V* units (our-team win rate);
+% sum g / sum eta for the gift-budgeted policy; sum res = E[sum of Bellman residuals] under pi*
+% (discretization of the HJ value; J - v* = sum res + sum g - sum eta + noise exactly).

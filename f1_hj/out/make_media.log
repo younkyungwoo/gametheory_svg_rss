@@ -1,0 +1,7 @@
+/usr/lib/python3.12/subprocess.py:1885: RuntimeWarning: os.fork() was called. os.fork() is incompatible with multithreaded code, and JAX is multithreaded, so this will likely lead to a deadlock.
+  self.pid = _fork_exec(
+wrote /home/ubuntu/svg_sim/f1_hj/out/videos/f1_1v1_straight.mp4
+wrote /home/ubuntu/svg_sim/f1_hj/out/videos/f1_1v1_detour.mp4
+W1204 02:31:30.265476   80779 bfc_allocator.cc:603] Garbage collection: deallocate free memory regions (i.e., allocations) so that we can re-allocate a larger region to avoid OOM due to memory fragmentation. If you see this message frequently, you are running near the threshold of the available device memory and re-allocation may incur great performance overhead. You may try smaller batch sizes to observe the performance impact. Set TF_ENABLE_GPU_GARBAGE_COLLECTION=false if you'd like to disable this feature.
+wrote /home/ubuntu/svg_sim/f1_hj/out/videos/f1_2v1_straight.mp4
+wrote /home/ubuntu/svg_sim/f1_hj/out/videos/f1_2v1_intercept.mp4

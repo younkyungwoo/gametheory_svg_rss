@@ -1,0 +1,18 @@
+{
+ "n": 400,
+ "frac_striker_win_quad": 0.79,
+ "n_quadS_t0G": 84,
+ "near_miss_planar_le_dc_3d_gt_dc": 9,
+ "flips_min_planar_dist_median": 0.3931184029997272,
+ "flips_min_planar_dist_q": [
+  0.25895635874528916,
+  0.3146789088836322,
+  0.3931184029997272,
+  0.5203740539436994,
+  0.5932941983481026
+ ],
+ "max_altitude_dev_median": 0.1947535107004974,
+ "max_altitude_dev_p90": 0.2641979726151498,
+ "mean_speed_S": 3.7182143853248504,
+ "mean_speed_G": 2.9496754552249125
+}

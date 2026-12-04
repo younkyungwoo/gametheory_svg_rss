@@ -1,0 +1,29 @@
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/jax/_src/interpreters/mlir.py:1424: UserWarning: Closed-over constant <class 'jaxlib._jax.ArrayImpl'>: float32[22801,22801] in controls at /home/ubuntu/svg_sim/f1_hj/rollout_t0.py:47
+  warnings.warn(msg)
+[quad 1v1] t=0.0s live=400 wall=1s
+[quad 1v1] t=2.0s live=22 wall=54s
+[quad 1v1] t=4.0s live=13 wall=61s
+[quad 1v1] t=6.0s live=13 wall=63s
+[quad 1v1] t=8.0s live=11 wall=66s
+[quad 1v1] t=10.0s live=11 wall=68s
+[quad 1v1] t=12.0s live=8 wall=70s
+[quad 1v1] t=14.0s live=8 wall=72s
+[quad 1v1] t=16.0s live=8 wall=74s
+[quad 1v1] t=18.0s live=8 wall=75s
+{
+ "game": "1v1",
+ "n": 400,
+ "wall_s": 76.92679953575134,
+ "cbf": true,
+ "tau": 0.05,
+ "n_head": 32,
+ "frac_striker_win_quad": 0.8175,
+ "frac_striker_win_t0": 0.8375,
+ "agreement_quad_vs_t0": 0.88,
+ "misclassification_quad_vs_V": 0.0975,
+ "misclassification_t0_vs_V": 0.0525,
+ "agreement_quad_vs_t0_absV_ge_0p2": 0.9303621169916435,
+ "misclassification_quad_vs_V_absV_ge_0p2": 0.06685236768802229,
+ "quad_striker_won_t0_guard_won": 20,
+ "quad_guard_won_t0_striker_won": 28
+}

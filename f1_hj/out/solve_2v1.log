@@ -1,0 +1,51 @@
+[hj k=2 N=41] it=20 t=0.125s  max|dV|/dt=6.000e+00  wall=4.9s
+[hj k=2 N=41] it=40 t=0.250s  max|dV|/dt=6.000e+00  wall=9.2s
+[hj k=2 N=41] it=60 t=0.375s  max|dV|/dt=5.999e+00  wall=13.5s
+[hj k=2 N=41] it=80 t=0.500s  max|dV|/dt=5.931e+00  wall=17.8s
+[hj k=2 N=41] it=100 t=0.625s  max|dV|/dt=5.840e+00  wall=22.1s
+[hj k=2 N=41] it=120 t=0.750s  max|dV|/dt=5.788e+00  wall=26.4s
+[hj k=2 N=41] it=140 t=0.875s  max|dV|/dt=5.633e+00  wall=30.7s
+[hj k=2 N=41] it=160 t=1.000s  max|dV|/dt=5.020e+00  wall=35.0s
+[hj k=2 N=41] it=180 t=1.125s  max|dV|/dt=1.764e+00  wall=39.3s
+[hj k=2 N=41] it=200 t=1.250s  max|dV|/dt=9.236e-01  wall=43.6s
+[hj k=2 N=41] it=220 t=1.375s  max|dV|/dt=4.318e-01  wall=47.9s
+[hj k=2 N=41] it=240 t=1.500s  max|dV|/dt=1.905e-01  wall=52.3s
+[hj k=2 N=41] it=260 t=1.625s  max|dV|/dt=1.333e-01  wall=57.0s
+[hj k=2 N=41] it=280 t=1.750s  max|dV|/dt=9.466e-02  wall=61.7s
+[hj k=2 N=41] it=300 t=1.875s  max|dV|/dt=6.819e-02  wall=66.4s
+[hj k=2 N=41] it=320 t=2.000s  max|dV|/dt=4.942e-02  wall=71.2s
+[hj k=2 N=41] it=340 t=2.125s  max|dV|/dt=3.585e-02  wall=75.9s
+[hj k=2 N=41] it=360 t=2.250s  max|dV|/dt=2.598e-02  wall=80.5s
+[hj k=2 N=41] it=380 t=2.375s  max|dV|/dt=1.880e-02  wall=85.3s
+[hj k=2 N=41] it=400 t=2.500s  max|dV|/dt=1.345e-02  wall=90.0s
+[hj k=2 N=41] it=420 t=2.625s  max|dV|/dt=9.470e-03  wall=94.7s
+[hj k=2 N=41] it=440 t=2.750s  max|dV|/dt=6.647e-03  wall=99.4s
+[hj k=2 N=41] it=460 t=2.875s  max|dV|/dt=4.606e-03  wall=104.1s
+[hj k=2 N=41] it=480 t=3.000s  max|dV|/dt=3.176e-03  wall=108.8s
+[hj k=2 N=41] it=500 t=3.125s  max|dV|/dt=2.193e-03  wall=113.5s
+[hj k=2 N=41] it=520 t=3.250s  max|dV|/dt=1.507e-03  wall=118.3s
+[hj k=2 N=41] it=540 t=3.375s  max|dV|/dt=1.040e-03  wall=123.0s
+[hj k=2 N=41] it=560 t=3.500s  max|dV|/dt=7.153e-04  wall=127.7s
+[hj k=2 N=41] it=580 t=3.625s  max|dV|/dt=4.959e-04  wall=132.4s
+[hj k=2 N=41] it=600 t=3.750s  max|dV|/dt=3.433e-04  wall=137.2s
+[hj k=2 N=41] it=620 t=3.875s  max|dV|/dt=2.384e-04  wall=141.9s
+{
+ "dt": 0.00625,
+ "iterations": 620,
+ "horizon": 3.875000000000038,
+ "wall_s": 141.85131812095642,
+ "final_rate": 0.0002384185791015625,
+ "ndim": 6,
+ "dx": 0.25,
+ "axes": [
+  "xS",
+  "yS",
+  "xG1",
+  "yG1",
+  "xG2",
+  "yG2"
+ ],
+ "lo": -5.0,
+ "hi": 5.0
+}
+frac V<=0: 0.5984708111166691

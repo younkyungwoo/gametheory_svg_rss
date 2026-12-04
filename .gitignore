@@ -1,0 +1,16 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+
+# large HJ value grids (regenerate with f1_hj/hj_solver.py, ~2-4 min on GPU; see f1_hj/README.md)
+*.npy
+f1_hj/out/V_*.npz
+f1_hj/out/old/
+
+# generated bundle (rebuild with: python make_paper.py)
+paper/
+
+# scratch
+demo/
+*.log.tmp

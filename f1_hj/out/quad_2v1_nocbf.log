@@ -1,0 +1,27 @@
+[quad k=2] t=0.0s live=400 wall=3s
+[quad k=2] t=2.0s live=38 wall=32s
+[quad k=2] t=4.0s live=17 wall=36s
+[quad k=2] t=6.0s live=10 wall=38s
+[quad k=2] t=8.0s live=8 wall=40s
+[quad k=2] t=10.0s live=3 wall=41s
+[quad k=2] t=12.0s live=3 wall=42s
+[quad k=2] t=14.0s live=3 wall=42s
+[quad k=2] t=16.0s live=2 wall=43s
+[quad k=2] t=18.0s live=1 wall=43s
+{
+ "game": "2v1",
+ "n": 400,
+ "wall_s": 49.56602191925049,
+ "cbf": false,
+ "tau": 0.05,
+ "n_head": 32,
+ "frac_striker_win_quad": 0.7525,
+ "frac_striker_win_t0": 0.5975,
+ "agreement_quad_vs_t0": 0.8,
+ "misclassification_quad_vs_V": 0.205,
+ "misclassification_t0_vs_V": 0.06,
+ "agreement_quad_vs_t0_absV_ge_0p2": 0.8262195121951219,
+ "misclassification_quad_vs_V_absV_ge_0p2": 0.17378048780487804,
+ "quad_striker_won_t0_guard_won": 71,
+ "quad_guard_won_t0_striker_won": 9
+}
