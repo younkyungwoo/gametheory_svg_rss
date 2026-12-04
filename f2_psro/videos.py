@@ -22,7 +22,7 @@ from .analysis import instrumented_run
 from .evalcore import make_policy, mix_spec
 from .policies import STRIKER_SEEDS, GUARD_SEEDS
 
-OUT = os.path.join(os.path.dirname(__file__), "out")
+OUT = os.environ.get("F2_OUT", os.path.join(os.path.dirname(__file__), "out"))
 
 
 def run_one(specS, specG, seed):
@@ -63,8 +63,8 @@ def main():
     def split_win(m, pS):
         return bool(m["striker_win"][0]) and len(m["cross_ev"]) >= 1
 
-    def eq_any(m, pS):
-        return True
+    def eq_any(m, pS):            # prefer an equilibrium episode with at least two interdictions
+        return len(m["cross_ev"]) >= 2
 
     wanted = [
         ("equilibrium_match", sigS, sigG, eq_any, "sigma_S* vs sigma_G* (final PSRO meta-strategies)"),

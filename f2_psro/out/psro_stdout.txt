@@ -178,3 +178,20 @@ resumed from /home/ubuntu/svg_sim/f2_psro/out/psro_state.json: next iter 7, |PiS
     CEM[S] it=0 best=+0.570 mean=-0.017 sd=0.196
     CEM[S] it=1 best=+0.750 mean=+0.310 sd=0.139
     CEM[S] it=2 best=+0.773 mean=+0.493 sd=0.110
+    CEM[S] it=3 best=+0.781 mean=+0.609 sd=0.094
+    CEM[S] it=4 best=+0.812 mean=+0.663 sd=0.085
+    CEM[S] it=5 best=+0.852 mean=+0.669 sd=0.070
+    CEM[S] it=6 best=+0.867 mean=+0.659 sd=0.061
+    CEM[S] it=7 best=+0.859 mean=+0.723 sd=0.056
+    CEM[S] it=8 best=+0.906 mean=+0.741 sd=0.054
+    CEM[S] it=9 best=+0.914 mean=+0.736 sd=0.050
+    CEM[G] it=0 best=+0.219 mean=+0.745 sd=0.188
+    CEM[G] it=1 best=+0.227 mean=+0.682 sd=0.153
+    CEM[G] it=2 best=+0.188 mean=+0.584 sd=0.134
+    CEM[G] it=3 best=+0.078 mean=+0.543 sd=0.109
+    CEM[G] it=4 best=+0.086 mean=+0.308 sd=0.092
+    CEM[G] it=5 best=+0.062 mean=+0.304 sd=0.077
+resumed from /home/ubuntu/svg_sim/f2_psro/out/psro_state.json: next iter 7, |PiS|=11 |PiG|=11
+[iter 7] |PiS|=11 |PiG|=11 meta-value v=+0.422 (striker win 0.711) matrix 24s
+   sigma_S: BR_S6:1.00
+   sigma_G: BR_G6:1.00

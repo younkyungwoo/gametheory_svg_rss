@@ -84,15 +84,36 @@ def main():
                                  sigmaG={st["namesG"][j]: float(sG[j]) for j in np.nonzero(sG > 1e-3)[0]})
 
     # ---------------- MAPPO training curve
-    mlog = os.path.join(OUT, "mappo_log.txt")
-    if os.path.exists(mlog):
+    fig, ax = plt.subplots(figsize=(3.6, 2.3)); any_curve = False
+    for fn, col, lab in [("mappo_log.txt", "#9467bd", "MAPPO self-play"),
+                         ("mappo_gbr_log.txt", "#ff7f0e", "MAPPO Guards vs PSRO Striker pop.")]:
+        mlog = os.path.join(OUT, fn)
+        if not os.path.exists(mlog):
+            continue
         rows = [json.loads(l) for l in open(mlog) if l.strip()]
+        rows = [r for r in rows if "it" in r]
         if rows:
-            fig, ax = plt.subplots(figsize=(3.3, 2.2))
             x = [r["min"] for r in rows]; y = [r["selfplay_striker_win"] for r in rows]
-            ax.plot(x, y, color="#9467bd", lw=1)
-            ax.set_xlabel("wall-clock (min)"); ax.set_ylabel("self-play Striker win rate"); ax.set_ylim(0, 1)
-            save(fig, "fig_mappo_training")
+            ax.plot(x, y, color=col, lw=1, label=lab); any_curve = True
+    if any_curve:
+        ax.set_xlabel("wall-clock training time (min)"); ax.set_ylabel("Striker win rate (training)"); ax.set_ylim(0, 1.02)
+        ax.legend(fontsize=6.5, frameon=False, loc="lower right")
+        save(fig, "fig_mappo_training")
+    else:
+        plt.close(fig)
+    # ---------------- PSRO vs MAPPO table
+    ex = fe.get("exploit", {})
+    if ex:
+        T = [r"\begin{tabular}{lcccc}", r"\toprule",
+             r"Policy pair & $J$ (self) & $J(\beta_S,\cdot)$ & $J(\cdot,\beta_G)$ & $\widehat{\mathrm{Expl}}$ \\", r"\midrule"]
+        if "psro" in ex:
+            e = ex["psro"]; T.append(f"PSRO $(\\sigma_S^\\star,\\sigma_G^\\star)$ & {e['J_self']:+.2f} & {e['J_brS']:+.2f} & {e['J_brG']:+.2f} & {e['expl']:.2f} \\\\")
+        if "mappo" in ex:
+            e = ex["mappo"]; T.append(f"MAPPO self-play & {e['J_self']:+.2f} & {e['J_brS']:+.2f} & {e['J_brG']:+.2f} & {e['expl']:.2f} \\\\")
+        if "mappo_gbr" in ex:
+            e = ex["mappo_gbr"]; T.append(f"$\\sigma_S^\\star$ vs MAPPO-G (BR to PSRO Strikers) & {e['J_vs_sigmaS']:+.2f} & {e['J_brS']:+.2f} & -- & -- \\\\")
+        T += [r"\bottomrule", r"\end{tabular}"]
+        open(os.path.join(OUT, "table_psro_vs_mappo.tex"), "w").write("\n".join(T))
 
     # ---------------- validation (quad vs kin) + behavior
     val = fe.get("validation", {})

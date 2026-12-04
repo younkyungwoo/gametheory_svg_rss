@@ -252,6 +252,12 @@ def main():
                     help="gbr: only MAPPO Guards learn, as a best response to the PSRO Striker population "
                          "(per-episode opponent ~ 0.5*sigma_S* + 0.5*uniform, refreshed from --opp_state)")
     ap.add_argument("--opp_state", default=os.path.join(OUT, "psro_state.json"))
+    ap.add_argument("--bc_steps", type=int, default=0, help="gbr: behavior-clone the PSRO Guard meta-strategy "
+                    "sigma_G* for this many env steps before PPO (0 = off)")
+    ap.add_argument("--bc_epochs", type=int, default=15)
+    ap.add_argument("--bc_rounds", type=int, default=3, help="1 BC round + (bc_rounds-1) DAgger rounds")
+    ap.add_argument("--log_std0", type=float, default=-1.5, help="actor log-std after BC")
+    ap.add_argument("--critic_warm", type=int, default=40, help="PPO iterations with critic-only updates after BC")
     args = ap.parse_args()
     torch.manual_seed(args.seed)
     cfg = GameConfig()
@@ -316,6 +322,62 @@ def main():
         prev_min = hist[-1]["min"] if hist else 0.0
         print(f"resumed {ck_path} at it={it}, {prev_min:.1f} min", flush=True)
     log = open(os.path.join(OUT, f"{args.tag}_log.txt"), "a")
+    if args.mode == "gbr" and args.bc_steps > 0 and it == 0:
+        from .psro import solve_zero_sum
+        tb = time.time()
+        st = json.load(open(args.opp_state)); Mx = np.array(st["M"])
+        popG = np.array(st["popG"])[:Mx.shape[1]]
+        _, sG_, _ = solve_zero_sum(Mx)
+        wG = np.clip(sG_, 0, None); wG = wG / wG.sum()
+        polS = StrikerFamily(seedsS[rng.choice(len(seedsS), E, p=wS)]); polS.reset(E, rng)
+        polG = GuardFamily(popG[rng.choice(len(popG), E, p=wG)]); polG.reset(E, rng)
+        actor = nets["G"][0]
+        opt_bc = torch.optim.Adam(actor.net.parameters(), lr=1e-3)
+        O, A, rounds = [], [], []
+        for rd in range(args.bc_rounds):           # round 0 = BC on expert rollouts, >= 1 = DAgger
+            env.reset_envs(np.ones(E, bool)); obs = env.obs()
+            reinit_scripted(polS, obs, cfg, np.ones(E, bool)); reinit_scripted(polG, obs, cfg, np.ones(E, bool))
+            wins = []
+            for k in range(args.bc_steps):
+                obs = env.obs()
+                uS, uG = polS(obs, cfg), polG(obs, cfg)         # expert labels for every visited state
+                o, _, am = team_inputs("G")
+                if k % 2 == 0:
+                    O.append(o[am]); A.append((uG / cfg.v_g).astype(np.float32)[am])
+                if rd > 0:                                    # execute the learner (DAgger)
+                    with torch.no_grad():
+                        mu = actor.net(torch.as_tensor(o, device=DEV)).cpu().numpy()
+                    uG = act_to_cmd(mu, cfg.v_g)
+                done, s_win = env.step(np.concatenate([uS, uG], 1))
+                if done.any():
+                    wins.extend(s_win[done].tolist())
+                    env.reset_envs(done); obs2 = env.obs()
+                    newS = seedsS[rng.choice(len(seedsS), E, p=wS)]
+                    polS.p = {kk: np.where(done, v2, v) for (kk, v), v2 in zip(polS.p.items(), decode(newS, S_PARAMS).values())}
+                    reinit_scripted(polS, obs2, cfg, done)
+                    newG = popG[rng.choice(len(popG), E, p=wG)]
+                    polG.p = {kk: np.where(done, v2, v) for (kk, v), v2 in zip(polG.p.items(), decode(newG, G_PARAMS).values())}
+                    reinit_scripted(polG, obs2, cfg, done)
+            X = torch.as_tensor(np.concatenate(O), device=DEV, dtype=torch.float32)
+            Y = torch.as_tensor(np.concatenate(A), device=DEV, dtype=torch.float32)
+            for ep in range(args.bc_epochs):
+                perm = torch.randperm(len(X), device=DEV); tot = 0.0
+                for mb in perm.split(4096):
+                    loss = ((actor.net(X[mb]) - Y[mb]) ** 2).sum(-1).mean()
+                    opt_bc.zero_grad(); loss.backward(); opt_bc.step(); tot += float(loss) * len(mb)
+            rounds.append(dict(round=rd, executed="expert" if rd == 0 else "learner", striker_win=float(np.mean(wins)) if wins else None,
+                               episodes=len(wins), samples=len(X), mse=tot / len(X)))
+            print(json.dumps(rounds[-1]), flush=True)
+            del X, Y
+        with torch.no_grad():
+            actor.log_std.fill_(args.log_std0)
+        msg = json.dumps(dict(bc_rounds=rounds, bc_sec=time.time() - tb,
+                              bc_target={st["namesG"][j]: float(wG[j]) for j in np.nonzero(wG > 1e-3)[0]}))
+        print(msg, flush=True); log.write(msg + "\n"); log.flush()
+        del O, A
+        env.reset_envs(np.ones(E, bool))
+        scrS.p = {kk: v for kk, v in zip(scrS.p, decode(seedsS[rng.choice(len(seedsS), E, p=wS)], S_PARAMS).values())}
+        reinit_scripted(scrS, env.obs(), cfg, np.ones(E, bool))
     t0 = time.time() - 60 * prev_min
     ep_wins, ep_count = [], 0
     while (time.time() - t0) / 60 < args.minutes:
@@ -409,7 +471,10 @@ def main():
                     pl = -torch.min(ratio * adv_, ratio.clamp(0.8, 1.2) * adv_).mean()
                     vl = ((critic(s_) - ret_) ** 2).mean()
                     ent = dist.entropy().sum(-1).mean()
-                    loss = pl + 0.5 * vl - 0.003 * ent
+                    if args.bc_steps > 0 and it < args.critic_warm:
+                        loss = 0.5 * vl                       # critic warm-up: keep the BC actor fixed
+                    else:
+                        loss = pl + 0.5 * vl - 0.003 * ent
                     opt.zero_grad(); loss.backward()
                     nn.utils.clip_grad_norm_(list(actor.parameters()) + list(critic.parameters()), 0.5)
                     opt.step()

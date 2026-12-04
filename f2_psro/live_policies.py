@@ -16,7 +16,7 @@ import numpy as np
 from .evalcore import make_policy, mix_spec
 from .policies import STRIKER_SEEDS, GUARD_SEEDS
 
-OUT = os.path.join(os.path.dirname(__file__), "out")
+OUT = os.environ.get("F2_OUT", os.path.join(os.path.dirname(__file__), "out"))
 
 
 def _final_specs():

@@ -30,7 +30,7 @@ from .evalcore import eval_task, mix_spec, make_policy
 from .policies import STRIKER_SEEDS, GUARD_SEEDS, DS, DG
 from .psro import solve_zero_sum, cem_best_response
 
-OUT = os.path.join(os.path.dirname(__file__), "out")
+OUT = os.environ.get("F2_OUT", os.path.join(os.path.dirname(__file__), "out"))
 
 
 def load_state():
@@ -78,6 +78,7 @@ def main():
     ap.add_argument("--ex_final_E", type=int, default=2048)
     ap.add_argument("--tag", default="final_eval")
     ap.add_argument("--mappo_restarts", type=int, default=1)
+    ap.add_argument("--mappo_gbr", default=os.path.join(OUT, "mappo_gbr.pt"))
     args = ap.parse_args()
     EX.update(iters=args.ex_iters, popsize=args.ex_pop, E=args.ex_E, restarts=args.ex_restarts, final_E=args.ex_final_E)
     logf = open(os.path.join(OUT, f"{args.tag}_log.txt"), "a")
@@ -91,6 +92,8 @@ def main():
     have_mappo = os.path.exists(args.mappo)
     mS = {"kind": "mappo", "team": "S", "path": args.mappo}
     mG = {"kind": "mappo", "team": "G", "path": args.mappo}
+    have_gbr = os.path.exists(args.mappo_gbr)
+    gG = {"kind": "mappo", "team": "G", "path": args.mappo_gbr}
     res_path = os.path.join(OUT, f"{args.tag}.json")
     res = json.load(open(res_path)) if os.path.exists(res_path) else {}
     res["meta"] = dict(v=v, sigmaS={names_S[i]: float(sS[i]) for i in np.nonzero(sS > 1e-3)[0]},
@@ -126,6 +129,18 @@ def main():
                 ex["sigmaS_vs_mappoG"] = float(np.mean([r["J"] for r in pool.map(eval_task, [(specS, mG, 128, 7_100_000 + k) for k in range(8)])]))
                 log(f"MAPPO: self J={J_mm:+.3f}, exploiter S {J_bS:+.3f}, exploiter G {J_bG:+.3f}, Expl={J_bS-J_bG:.3f}; "
                     f"MAPPO_S vs sigma_G* {ex['mappoS_vs_sigmaG']:+.3f}, sigma_S* vs MAPPO_G {ex['sigmaS_vs_mappoG']:+.3f}")
+            if have_gbr and "mappo_gbr" not in ex:
+                # MAPPO Guards trained as a best response to the PSRO Striker population (Guard side only)
+                t0 = time.time()
+                EX["restarts"] = 2
+                J_self = float(np.mean([r["J"] for r in pool.map(eval_task, [(specS, gG, 128, 7_200_000 + k) for k in range(16)])]))
+                _, J_bS = exploiter(pool, "S", gG, DS, 781, log, init_pop=initS)
+                ex["mappo_gbr"] = dict(J_vs_sigmaS=J_self, J_brS=J_bS)
+                log(f"MAPPO-G (BR to PSRO Strikers): J(sigma_S*, G)={J_self:+.3f}, exploiter S {J_bS:+.3f} "
+                    f"[compare sigma_G*: J={J_star:+.3f}, exploiter S {ex.get('psro', {}).get('J_brS', float('nan')):+.3f}] "
+                    f"({time.time()-t0:.0f}s)")
+                res["exploit"] = ex
+                _dump(res, res_path)
             res["exploit"] = ex
             _dump(res, res_path)
 
@@ -139,6 +154,8 @@ def main():
                 pair["MAPPO_S vs MAPPO_G"] = (mS, mG)
                 pair["MAPPO_S vs sigmaG*"] = (mS, specG)
                 pair["sigmaS* vs MAPPO_G"] = (specS, mG)
+            if have_gbr:
+                pair["sigmaS* vs MAPPO_Gbr"] = (specS, gG)
             chunk = 10
             nchunks = args.n_quad // chunk
             tasks, keys = [], []
