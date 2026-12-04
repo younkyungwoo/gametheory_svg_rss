@@ -1,0 +1,124 @@
+[hj k=1 N=41] it=20 t=0.182s  max|dV|/dt=6.000e+00  wall=0.2s
+[hj k=1 N=41] it=40 t=0.364s  max|dV|/dt=6.000e+00  wall=0.3s
+[hj k=1 N=41] it=60 t=0.545s  max|dV|/dt=5.867e+00  wall=0.3s
+[hj k=1 N=41] it=80 t=0.727s  max|dV|/dt=5.806e+00  wall=0.3s
+[hj k=1 N=41] it=100 t=0.909s  max|dV|/dt=5.591e+00  wall=0.3s
+[hj k=1 N=41] it=120 t=1.091s  max|dV|/dt=2.321e+00  wall=0.3s
+[hj k=1 N=41] it=140 t=1.273s  max|dV|/dt=9.612e-01  wall=0.3s
+[hj k=1 N=41] it=160 t=1.455s  max|dV|/dt=5.045e-01  wall=0.4s
+[hj k=1 N=41] it=180 t=1.636s  max|dV|/dt=2.927e-01  wall=0.4s
+[hj k=1 N=41] it=200 t=1.818s  max|dV|/dt=1.824e-01  wall=0.4s
+[hj k=1 N=41] it=220 t=2.000s  max|dV|/dt=1.210e-01  wall=0.4s
+[hj k=1 N=41] it=240 t=2.182s  max|dV|/dt=8.552e-02  wall=0.4s
+[hj k=1 N=41] it=260 t=2.364s  max|dV|/dt=6.612e-02  wall=0.5s
+[hj k=1 N=41] it=280 t=2.545s  max|dV|/dt=5.255e-02  wall=0.5s
+[hj k=1 N=41] it=300 t=2.727s  max|dV|/dt=4.354e-02  wall=0.5s
+[hj k=1 N=41] it=320 t=2.909s  max|dV|/dt=3.699e-02  wall=0.5s
+[hj k=1 N=41] it=340 t=3.091s  max|dV|/dt=3.178e-02  wall=0.5s
+[hj k=1 N=41] it=360 t=3.273s  max|dV|/dt=2.737e-02  wall=0.5s
+[hj k=1 N=41] it=380 t=3.455s  max|dV|/dt=2.367e-02  wall=0.6s
+[hj k=1 N=41] it=400 t=3.636s  max|dV|/dt=2.060e-02  wall=0.6s
+[hj k=1 N=41] it=420 t=3.818s  max|dV|/dt=1.804e-02  wall=0.6s
+[hj k=1 N=41] it=440 t=4.000s  max|dV|/dt=1.586e-02  wall=0.6s
+[hj k=1 N=41] it=460 t=4.182s  max|dV|/dt=1.401e-02  wall=0.6s
+[hj k=1 N=41] it=480 t=4.364s  max|dV|/dt=1.246e-02  wall=0.6s
+[hj k=1 N=41] it=500 t=4.545s  max|dV|/dt=1.108e-02  wall=0.7s
+[hj k=1 N=41] it=520 t=4.727s  max|dV|/dt=9.831e-03  wall=0.7s
+[hj k=1 N=41] it=540 t=4.909s  max|dV|/dt=8.746e-03  wall=0.7s
+[hj k=1 N=41] it=560 t=5.091s  max|dV|/dt=7.822e-03  wall=0.7s
+[hj k=1 N=41] it=580 t=5.273s  max|dV|/dt=6.999e-03  wall=0.7s
+[hj k=1 N=41] it=600 t=5.455s  max|dV|/dt=6.248e-03  wall=0.7s
+[hj k=1 N=41] it=620 t=5.636s  max|dV|/dt=5.560e-03  wall=0.8s
+[hj k=1 N=41] it=640 t=5.818s  max|dV|/dt=4.967e-03  wall=0.8s
+[hj k=1 N=41] it=660 t=6.000s  max|dV|/dt=4.475e-03  wall=0.8s
+[hj k=1 N=41] it=680 t=6.182s  max|dV|/dt=4.058e-03  wall=0.8s
+[hj k=1 N=41] it=700 t=6.364s  max|dV|/dt=3.695e-03  wall=0.8s
+[hj k=1 N=41] it=720 t=6.545s  max|dV|/dt=3.367e-03  wall=0.8s
+[hj k=1 N=41] it=740 t=6.727s  max|dV|/dt=3.055e-03  wall=0.9s
+[hj k=1 N=41] it=760 t=6.909s  max|dV|/dt=2.764e-03  wall=0.9s
+[hj k=1 N=41] it=780 t=7.091s  max|dV|/dt=2.495e-03  wall=0.9s
+[hj k=1 N=41] it=800 t=7.273s  max|dV|/dt=2.252e-03  wall=0.9s
+[hj k=1 N=41] it=820 t=7.455s  max|dV|/dt=2.039e-03  wall=0.9s
+[hj k=1 N=41] it=840 t=7.636s  max|dV|/dt=1.852e-03  wall=1.0s
+[hj k=1 N=41] it=860 t=7.818s  max|dV|/dt=1.698e-03  wall=1.0s
+[hj k=1 N=41] it=880 t=8.000s  max|dV|/dt=1.551e-03  wall=1.0s
+[hj k=1 N=41] it=900 t=8.182s  max|dV|/dt=1.410e-03  wall=1.0s
+[hj k=1 N=41] it=920 t=8.364s  max|dV|/dt=1.288e-03  wall=1.0s
+[hj k=1 N=41] it=940 t=8.545s  max|dV|/dt=1.183e-03  wall=1.0s
+[hj k=1 N=41] it=960 t=8.727s  max|dV|/dt=1.085e-03  wall=1.1s
+[hj k=1 N=41] it=980 t=8.909s  max|dV|/dt=9.933e-04  wall=1.1s
+[hj k=1 N=41] it=1000 t=9.091s  max|dV|/dt=8.917e-04  wall=1.1s
+[hj k=1 N=41] it=1020 t=9.273s  max|dV|/dt=7.901e-04  wall=1.1s
+[hj k=1 N=41] it=1040 t=9.455s  max|dV|/dt=7.114e-04  wall=1.1s
+[hj k=1 N=41] it=1060 t=9.636s  max|dV|/dt=6.458e-04  wall=1.1s
+[hj k=1 N=41] it=1080 t=9.818s  max|dV|/dt=5.835e-04  wall=1.2s
+[hj k=1 N=41] it=1100 t=10.000s  max|dV|/dt=5.278e-04  wall=1.2s
+[hj k=1 N=41] it=1120 t=10.182s  max|dV|/dt=4.753e-04  wall=1.2s
+[hj k=1 N=41] it=1140 t=10.364s  max|dV|/dt=4.196e-04  wall=1.2s
+[hj k=1 N=41] it=1160 t=10.545s  max|dV|/dt=3.704e-04  wall=1.2s
+[hj k=1 N=41] it=1180 t=10.727s  max|dV|/dt=3.245e-04  wall=1.2s
+[hj k=1 N=41] it=1200 t=10.909s  max|dV|/dt=2.819e-04  wall=1.3s
+{
+ "dt": 0.009090909090909092,
+ "iterations": 1200,
+ "horizon": 10.909090909091013,
+ "wall_s": 1.2604758739471436,
+ "final_rate": 0.0002819299697875976,
+ "ndim": 4,
+ "dx": 0.25,
+ "axes": [
+  "xS",
+  "yS",
+  "xG1",
+  "yG1"
+ ],
+ "lo": -5.0,
+ "hi": 5.0
+}
+frac V<=0: 0.8083259695352862
+ref_N151 {
+ "value_1v1": "V_1v1.npz",
+ "all": {
+  "n": 200000,
+  "pairwise_certified": 0.34645,
+  "coalition_certified": 0.409815,
+  "coalition_only": 0.063365,
+  "inconsistent_single_but_V2le0": 0.001555,
+  "guard_win_V2": 0.40826,
+  "gain_share_of_guard_wins": 0.15520746583059813
+ },
+ "striker_far_ge_3p5m": {
+  "n": 123643,
+  "pairwise_certified": 0.49236915959658045,
+  "coalition_certified": 0.5806798605663078,
+  "coalition_only": 0.08831070096972736,
+  "inconsistent_single_but_V2le0": 0.0015285944210347534,
+  "guard_win_V2": 0.5791512661452731,
+  "gain_share_of_guard_wins": 0.1524829627974528
+ }
+}
+matched_N41 {
+ "value_1v1": "V_1v1_N41_god5.npz",
+ "all": {
+  "n": 200000,
+  "pairwise_certified": 0.32633,
+  "coalition_certified": 0.40826,
+  "coalition_only": 0.08193,
+  "inconsistent_single_but_V2le0": 0.0,
+  "guard_win_V2": 0.40826,
+  "gain_share_of_guard_wins": 0.20068093861754766
+ },
+ "striker_far_ge_3p5m": {
+  "n": 123643,
+  "pairwise_certified": 0.46045469618174906,
+  "coalition_certified": 0.5791512661452731,
+  "coalition_only": 0.11869656996352401,
+  "inconsistent_single_but_V2le0": 0.0,
+  "guard_win_V2": 0.5791512661452731,
+  "gain_share_of_guard_wins": 0.2049491676907608
+ }
+}
+
+real	0m28.521s
+user	0m24.588s
+sys	0m8.820s

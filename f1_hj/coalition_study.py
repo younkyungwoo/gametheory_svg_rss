@@ -43,7 +43,7 @@ def main():
     v41 = os.path.join(out, "V_1v1_N41_god5.npz")
     if not os.path.exists(v41):
         subprocess.run([sys.executable, os.path.join(HERE, "hj_solver.py"), "--k", "1", "--N", "41", "--tol", "3e-4",
-                        "--max_time", "25", "--scheme", "godunov", "--g_scale", "5", "--out", v41], check=True)
+                        "--max_time", "14", "--scheme", "godunov", "--g_scale", "5", "--out", v41], check=True)
 
     rng = np.random.default_rng(a.seed)
     x = sample_states(a.n, 2, rng)                                   # (n, 6): S, G1, G2

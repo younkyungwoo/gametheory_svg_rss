@@ -112,6 +112,27 @@ All results are **preliminary**: no long GPU training, about 12 hours of total c
 
 Browser replay: `replay_1S_vs_1G_planar.html` and `replay_1S_vs_2G_planar.html`.
 
+### Coalition vs pairwise assignment (abstract item (c), Eq. coalition)
+**Question.** In 1 Striker vs 2 Guards, how many configurations can the Guards *certify* as wins? Two rules:
+- **pairwise:** some single Guard can stop the Striker alone (V_1v1(p_S, p_Gi) > 0 for some i);
+- **coalition:** singletons plus the pair (also counts V_2v1(p_S, p_G1, p_G2) > 0).
+
+**Run** (`f1_hj/coalition_study.py`, 28 s):
+- 200,000 uniformly sampled valid states.
+- The 2-Guard value is the N = 41 Godunov grid.
+- The 1-Guard value is evaluated two ways: a 1v1 grid solved at the same resolution and scheme (N = 41, Godunov, g = 5), so both rules share one discretization; and the fine N = 151 grid.
+
+| | pairwise certifies | coalition certifies | gain | share of Guard wins that need the pair | inconsistent (single wins, pair "loses") |
+|---|---|---|---|---|---|
+| matched grids, all states | 32.6 % | **40.8 %** | +8.2 pts (×1.25) | **20.1 %** | 0 |
+| matched grids, Striker ≥ 3.5 m from port center | 46.0 % | **57.9 %** | +11.9 pts | 20.5 % | 0 |
+| fine 1v1 grid (N = 151) for singletons, all states | 34.6 % | 41.0 % | +6.3 pts | 15.5 % | 0.16 % |
+
+**What it tells us.**
+- Coalition assignment certifies about a quarter more configurations than pairwise matching. One in five (15–20 %) Guard-winning configurations is won *only* by the pair: neither Guard can stop the Striker alone.
+- So pairwise decompositions in the style of Chen et al. undercount Guard wins exactly as Sec. III-B argues, and the gap is larger when the Striker starts far out.
+- On matched grids the values are perfectly monotone: adding a Guard never turns a Guard win into a loss. The 0.16 % inconsistency with the fine 1v1 grid is resolution error.
+
 ### What F1 tells us
 - **Prop. 1 is confirmed numerically.** Of the states where the Striker "arrives first" by the geometry, the exact HJ value says it wins:
   - 1v1: 99.8 % (8 exceptions in about 3900 states);
@@ -220,6 +241,35 @@ Pairings where the Strikers already win do not move. This is the same one-sided 
 - `feint`;
 - `coalition_interception`: a Guard win by pair interception;
 - `critical_guard_sweep`.
+
+### Sweep over ρ × N_G/N_S (abstract item (d))
+**What we ran** (`f2_psro/sweep.py`, 9 min on 36 CPU workers).
+- **Grid.** N_S = 3 and M = 1. The Guard speed is v_G ∈ {3.6, 4.2, 4.8, 5.0, 5.4} m/s with v_S = 6 m/s, so ρ ∈ {0.6, 0.7, 0.8, 0.83, 0.9}. The team size is N_G ∈ {3, 4, 5, 6}. That is 20 settings.
+- **Matches per setting.** A 9 × 9 cross-play matrix on the T1 tier, 256 matches per entry with the same initial states for every entry:
+  - Strikers: the 4 scripted seeds plus the 5 policies in the support of σ_S\*;
+  - Guards: the 4 scripted seeds plus the 5 in the support of σ_G\*.
+  
+  We also played σ_S\* vs σ_G\* on the MuJoCo quadrotors, 100 matches per setting.
+- **Reported quantities:**
+  - (a) the value of the 4 × 4 scripted-seed game;
+  - (b) the value of the 9 × 9 game, a restricted Nash over seeds plus equilibrium-support policies;
+  - σ\* vs σ\* with its weights frozen, on both tiers.
+- **Caveat.** The σ\* policies were trained only at ρ = 5/6 with 3 vs 5. Elsewhere they are fixed policies; PSRO was not rerun per setting.
+
+![F2 sweep](figs/F2_fig_sweep.png)
+
+**Figure F2-e (`F2_fig_sweep`): Striker win rate over ρ (x) and team size (y).** The black box is the setting PSRO was trained at. Every number is also in `tables/F2_table_sweep.tex`.
+- **(a) Scripted seeds only.** 0.86 (ρ = 0.6, 3 vs 3) down to 0.49 (ρ = 0.9, 3 vs 6).
+- **(b) Seeds + equilibrium support.** 0.98 down to 0.66, **monotone in both ρ and N_G**.
+  - At the trained setting it gives 0.72, which matches the PSRO value (0.71): a sanity check.
+  - The learned policies dominate the seeds everywhere. Guards put weight 0 on the seeds in every setting; Strikers put ≤ 0.11 on them (only at 3 vs 6).
+- **(c) σ\* vs σ\* on the quadrotors.** 0.87–0.99 everywhere, with no clear trend. On T1 the same pairing ranges from 0.66 to 0.98.
+
+**What it tells us.**
+- **Speed and numbers trade off, as Eq. (asym) suggests.** Making the Guards faster by Δρ = 0.1 is worth one to two additional Guards. For example, ρ = 0.7 with 3 vs 3 (0.92) ≈ ρ = 0.6 with 3 vs 5 (0.91), and ρ = 0.8 with 3 vs 3 (0.87) = ρ = 0.7 with 3 vs 4 (0.87). The exchange rate falls as ρ grows.
+- **With M = 1, the Strikers are favored in every setting tested** (≥ 0.66). Matches are decided on the first approach.
+- **On the quadrotor plant, the intercept gap (Sections 1 and 2) swamps both parameters.** Neither more Guards nor faster Guards help much until intercepts are planned for the real dynamics.
+- **Safety.** There were 0 boundary exits and 0 friendly fire in all 416,720 T1 matches. On the quadrotors, both stay ≤ 0.01 per match in every setting, with no deadlocks.
 
 ### What F2 tells us
 - **PSRO with the safety layer in the loop reaches an approximate equilibrium at 3 vs 5.** The final mixtures are unexploitable by independent exploiters within the sampling error (0.017, about 0.02). The equilibrium Strikers are favored (J = +0.42) at ρ = 5/6 with M = 1.
@@ -356,6 +406,8 @@ In all five, our side wins on the quadrotor plant.
    - The closed-form dominance-region certificate (Prop. 1) is a nearly tight inner approximation of the exact HJI winning region, for one and two Guards.
    - The "clear straight segment" condition matters: when the target is outside Ω_G but the path is blocked, the state is almost always a Guard win.
    - Union-of-bubbles blocking with two Guards is visible directly in the value slices.
+   - **Coalitions matter:** coalition assignment certifies 40.8 % of 1-Striker-vs-2-Guard states as Guard wins vs 32.6 % for pairwise matching. One in five Guard wins needs the pair.
+   - **Speed and numbers trade off:** in the ρ × N_G sweep, the Striker win rate falls monotonically in both, and Δρ = 0.1 is worth one to two Guards.
 2. **Equilibrium learning with the safety layer in the loop works at 3 vs 5, and naive self-play does not.**
    - PSRO reaches exploitability at the noise floor against independent exploiters (0.017, family-restricted).
    - MAPPO self-play under the same filter is exploitable by 1.11.
@@ -368,8 +420,7 @@ In all five, our side wins on the quadrotor plant.
    - In both F1 and F2, quadrotor Guards miss d_c-scale intercepts that the simplified models count as interdictions. Outcomes shift one-sidedly toward the Strikers (F1: 84 vs 7 flips; F2: Striker win 0.76 → 0.94).
    - Next steps: a T1 (double-integrator) HJI value or a speed/acceleration margin in Ω_G; PSRO best responses trained on the T2 plant or with domain randomization; and moving the braking limit into the shared CBF.
 
-**Not done yet** (left as TODO in the abstract):
-- (c) **Coalition vs pairwise certification.** The fraction of states certified as Guard wins when pairs of Guards may be assigned jointly, vs singletons only, computed from the 1v1 and 2v1 HJI values. `f1_hj/coalition_study.py` implements it but has not been run.
-- (d) Win rates over ρ × N_G/N_S.
+**Not done yet:**
+- PSRO re-run at each (ρ, N_G) setting; the sweep reuses the 3 vs 5 policies.
 - MAPPO as the PSRO oracle.
 - The robust GCBF and the inter-team constraint (Sec. IV); here only the teammate/boundary CBF exists.

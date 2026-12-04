@@ -27,6 +27,7 @@ Interdiction removes both drones, whether they are teammates or opponents. Only 
 | MAPPO-S vs σ_G* / σ_S* vs MAPPO-G | +0.18 / +1.00 |
 | MAPPO-G(BR): Guards trained against the PSRO Striker population | J(σ_S*, ·) = +0.75 (σ_G* gives +0.42); a CEM Striker exploiter reaches +0.98 |
 | quad vs kin, σ_S* vs σ_G* (200 matches each, same initial states) | Striker win 0.94 (quad) vs 0.76 (kin); exchanges per match 0.90 vs 1.69 |
+| ρ × N_G sweep (3 vs 3–6, ρ 0.6–0.9) | pool-game Striker win falls monotonically in both: 0.98 (ρ 0.6, 3v3) → 0.66 (ρ 0.9, 3v6); 0.72 at the trained setting; Δρ = 0.1 ≈ 1–2 Guards. On the quadrotors σ\* vs σ\* is 0.87–0.99 everywhere |
 | safety (all 13 pairings × 200 quad matches) | 0 friendly fire, 0 deadlocks. Boundary exits ≤ 0.01 per match for all scripted-vs-scripted pairings; for MAPPO pairings 0.68 (self-play), 0.17 (MAPPO-S vs σ_G*), 0.03 (σ_S* vs MAPPO-G) and 0.00 (σ_S* vs MAPPO-G(BR)). CBF intervention rate ≈ 0.5–0.7. |
 
 ## Files
@@ -43,6 +44,7 @@ Interdiction removes both drones, whether they are teammates or opponents. Only 
 | `live_policies.py` | Zero-argument wrappers for `python -m svg.viewer live`. |
 | `run_long.sh` | Detached (setsid/nohup), resumable launcher for PSRO and both MAPPO runs. Safe to re-run after a restart. |
 | `run_final.sh` | Detached chain: waits for the runs (and `out/HOLD`), then runs final_eval → figs → videos. |
+| `sweep.py`, `sweep_figs.py` | Abstract item (d): ρ × N_G/N_S sweep (ρ 0.6–0.9, 3 vs 3–6). Per setting, a 9×9 T1 matrix (4 seeds + 5 equilibrium-support policies per side, 256 matches per entry) → seed-game and pool-game values, plus σ\* vs σ\* on the quadrotors (100 matches) → `out/sweep.json`, `out/fig_sweep.*`, `out/table_sweep.tex` (9 min on 36 workers) |
 | `_t_*.py` | Diagnostic scripts: seed matrix and boundary-exit diagnosis. |
 
 ## Outputs (`out/`)
