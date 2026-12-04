@@ -18,7 +18,9 @@ Offscreen rendering needs `MUJOCO_GL=egl`; the interactive viewer needs a displa
 
 **Not in git (too large):** the HJ value grids in `f1_hj/out/` (`V_1v1.npz` 1.3 GB,
 `V_2v1.npy` 19 GB, `V_2v1_fp16.npy` 9.5 GB). Regenerate them with the solver commands in
-`f1_hj/README.md` (≈2 min for 1v1 and ≈2.5 min for 2v1 on the GPU). F3 needs them to rerun.
+`f1_hj/README.md` (checksums and a copy plan are in the Google Drive folder
+`gametheory_svg_rss_large_files`, My Drive of younkyuw@andrew.cmu.edu,
+https://drive.google.com/drive/folders/1e87vmKsK4a7WIDt3vnt_LiQNJQl9GEIk) (≈2 min for 1v1 and ≈2.5 min for 2v1 on the GPU). F3 needs them to rerun.
 `paper/` is also generated (`python make_paper.py`).
 
 ## Match rules (svg/config.py → `GameConfig`)
