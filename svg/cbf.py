@@ -22,8 +22,11 @@ from .config import GameConfig
 
 
 def team_filter(v_nom, pos, active, cfg: GameConfig, vmax: float, is_guard: bool,
-                iters: int = 25, return_info: bool = False):
-    """v_nom, pos: (E, n, 3); active: (E, n) bool. Returns filtered v (E, n, 3)."""
+                iters: int = 25, return_info: bool = False, extra=None):
+    """v_nom, pos: (E, n, 3); active: (E, n) bool. Returns filtered v (E, n, 3).
+
+    extra: optional (A_x, b_x) with shapes (E, n, K', 3) and (E, n, K'): additional halfspace
+    constraints a . v >= b solved in the same QP (e.g. robust opponent constraints)."""
     E, n, _ = v_nom.shape
     A, b = [], []  # constraints a . v >= b, each (E, n, 3) / (E, n)
 
@@ -60,6 +63,11 @@ def team_filter(v_nom, pos, active, cfg: GameConfig, vmax: float, is_guard: bool
         hp = np.einsum("enk,enk->en", dc, dc) - (cfg.r_port + cfg.r_drone) ** 2
         A.append(2.0 * dc)
         b.append(-cfg.cbf_alpha * hp)
+
+    if extra is not None:
+        A_x, b_x = extra
+        A += [np.asarray(A_x)[:, :, k] for k in range(np.shape(A_x)[2])]
+        b += [np.asarray(b_x)[:, :, k] for k in range(np.shape(b_x)[2])]
 
     A = np.stack(A, 2)                       # (E,n,K,3)
     b = np.stack(b, 2)                       # (E,n,K)

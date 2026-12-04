@@ -48,8 +48,11 @@ def sample_init(cfg: GameConfig, E: int, rng: np.random.Generator, min_sep: floa
 
 # ---------------------------------------------------------------- runner
 def run_match(sim, pol_s, pol_g, cfg: GameConfig, pos0, use_cbf: bool = True,
-              rng: np.random.Generator | None = None, stop_when_done: bool = True) -> dict:
-    """Runs a batch of matches. Returns per-env outcome and safety metrics."""
+              rng: np.random.Generator | None = None, stop_when_done: bool = True, filter_fn=None) -> dict:
+    """Runs a batch of matches. Returns per-env outcome and safety metrics.
+
+    filter_fn: optional replacement for the default within-team filter,
+    called as filter_fn(u_s, u_g, obs, active, cfg) -> (f_s, f_g)."""
     rng = np.random.default_rng() if rng is None else rng
     obs = sim.reset(pos0)
     E, n_s, N = sim.E, cfg.n_s, sim.N
@@ -67,7 +70,10 @@ def run_match(sim, pol_s, pol_g, cfg: GameConfig, pos0, use_cbf: bool = True,
         u_s = np.asarray(pol_s(obs, cfg), float).reshape(E, n_s, 3)
         u_g = np.asarray(pol_g(obs, cfg), float).reshape(E, N - n_s, 3)
         u_nom = np.concatenate([u_s, u_g], 1)
-        if use_cbf:
+        if use_cbf and filter_fn is not None:
+            f_s, f_g = filter_fn(u_s, u_g, obs, active, cfg)
+            u = np.concatenate([f_s, f_g], 1)
+        elif use_cbf:
             f_s = team_filter(u_s, obs["pos"][:, :n_s], active[:, :n_s], cfg, cfg.v_s, False)
             f_g = team_filter(u_g, obs["pos"][:, n_s:], active[:, n_s:], cfg, cfg.v_g, True)
             u = np.concatenate([f_s, f_g], 1)
