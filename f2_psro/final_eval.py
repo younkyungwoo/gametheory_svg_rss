@@ -69,9 +69,9 @@ def main():
     ap.add_argument("--workers", type=int, default=18)
     ap.add_argument("--skip_exploit", action="store_true")
     ap.add_argument("--skip_quad", action="store_true")
-    ap.add_argument("--n_quad", type=int, default=100)
+    ap.add_argument("--n_quad", type=int, default=200)
     ap.add_argument("--mappo", default=os.path.join(OUT, "mappo.pt"))
-    ap.add_argument("--ex_iters", type=int, default=10)
+    ap.add_argument("--ex_iters", type=int, default=14)
     ap.add_argument("--ex_pop", type=int, default=36)
     ap.add_argument("--ex_E", type=int, default=256)
     ap.add_argument("--ex_restarts", type=int, default=2)
@@ -93,7 +93,7 @@ def main():
     mS = {"kind": "mappo", "team": "S", "path": args.mappo}
     mG = {"kind": "mappo", "team": "G", "path": args.mappo}
     have_gbr = os.path.exists(args.mappo_gbr)
-    gG = {"kind": "mappo", "team": "G", "path": args.mappo_gbr}
+    gG = {"kind": "mappo", "team": "G", "path": args.mappo_gbr, "deterministic": True}
     res_path = os.path.join(OUT, f"{args.tag}.json")
     res = json.load(open(res_path)) if os.path.exists(res_path) else {}
     res["meta"] = dict(v=v, sigmaS={names_S[i]: float(sS[i]) for i in np.nonzero(sS > 1e-3)[0]},

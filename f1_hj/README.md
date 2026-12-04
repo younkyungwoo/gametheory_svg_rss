@@ -27,6 +27,7 @@ on the full MuJoCo quadrotor plant.
 | `analyze.py` | Geometry check, T0 rollouts and misclassification vs \|V\| → `out/results_{1v1,2v1}.json`, `out/samples_*.npz` |
 | `quad_transfer.py` | The same HJ policy driving the MuJoCo quadrotors (`svg.quad.QuadSim`, team CBF `svg.cbf.team_filter`) → `out/quad_*.json` |
 | `grid_study.py` | 1v1 at the 2v1 resolution (N = 41): scheme × g_scale vs. the N = 151 reference → `out/grid_study.json` |
+| `coalition_study.py` | **Not yet run.** Coalition vs pairwise certification (abstract item (c)): fraction of 1-Striker-vs-2-Guard states certified as Guard wins by singletons only (V_1v1 > 0 for some Guard) vs singletons + the pair (V_2v1 > 0) → `out/coalition_study.json`. Needs both value grids; about 5 min |
 | `diag_tau.py`, `diag_quad.py` | 2v1 lookahead-horizon diagnostic; quad-gap diagnostic (altitude, near misses) |
 | `figures.py` | Paper figures |
 | `make_media.py` | MP4s and HTML replay |

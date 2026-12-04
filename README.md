@@ -22,7 +22,8 @@ solver commands in `f1_hj/README.md` (≈2 min for 1v1, ≈3 min and ~29 GB GPU 
 tested on 2026-12-04 and reproduced both grids bit-identically. F3 needs them to rerun. Checksums of the originals
 are in the Google Drive folder `gametheory_svg_rss_large_files` in My Drive
 (https://drive.google.com/drive/folders/1e87vmKsK4a7WIDt3vnt_LiQNJQl9GEIk).
-`paper/` is also generated (`python make_paper.py`).
+`preliminary_results/` is the collected bundle (figures, tables, videos, trajectories, HTML replays, and the full results write-up);
+rebuild it with `python make_paper.py` after rerunning any formulation.
 
 ## Match rules (svg/config.py → `GameConfig`)
 

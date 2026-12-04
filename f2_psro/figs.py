@@ -23,6 +23,13 @@ plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.righ
                      "font.family": "serif", "figure.dpi": 150, "savefig.bbox": "tight"})
 
 
+def tex_name(n):
+    """Pairing name -> LaTeX/mathtext label."""
+    n = n.replace("MAPPO_Gbr", "MAPPO-G(BR)").replace("MAPPO_S", "MAPPO-S").replace("MAPPO_G", "MAPPO-G")
+    n = n.replace("_", " ")
+    return n.replace("sigmaS*", r"$\sigma_S^\star$").replace("sigmaG*", r"$\sigma_G^\star$")
+
+
 def save(fig, name):
     for ext in ("pdf", "png"):
         fig.savefig(os.path.join(OUT, f"{name}.{ext}"))
@@ -53,6 +60,11 @@ def main():
         ax[0].axhline(ex["mappo"]["expl"], color="#9467bd", ls=":", lw=1.5,
                       label=f"MAPPO self-play, indep. exploiters ({ex['mappo']['expl']:.2f})")
     ax[0].axhline(0, color="0.7", lw=0.6)
+    k_or = next((h["iter"] for h in hist if h.get("J_brG_restarts") and len(h["J_brG_restarts"]) > 1), None)
+    if k_or is not None:     # Guard oracle strengthened from this iteration on (2 restarts x 12 CEM iters)
+        ax[0].axvline(k_or - 0.5, color="0.6", ls="--", lw=0.8)
+        ax[0].text(k_or - 0.65, 0.8 * ax[0].get_ylim()[1], "stronger Guard\noracle from here",
+                   fontsize=6, va="top", ha="right", color="0.4")
     ax[0].set_xlabel("PSRO iteration $k$"); ax[0].set_ylabel("exploitability (payoff units, $J\\in[-1,1]$)")
     top = max([np.max(expl), np.max(gS), np.max(gG)] + [ex[k]["expl"] for k in ("psro", "mappo") if k in ex])
     ax[0].set_ylim(min(-0.05, np.min(np.r_[gS, gG]) - 0.05), 1.1 * top + 0.05)
@@ -85,8 +97,9 @@ def main():
 
     # ---------------- MAPPO training curve
     fig, ax = plt.subplots(figsize=(3.6, 2.3)); any_curve = False
-    for fn, col, lab in [("mappo_log.txt", "#9467bd", "MAPPO self-play"),
-                         ("mappo_gbr_log.txt", "#ff7f0e", "MAPPO Guards vs PSRO Striker pop.")]:
+    for fn, col, ls, lab in [("mappo_log.txt", "#9467bd", "-", "MAPPO self-play"),
+                             ("mappo_gbr_v1_log.txt", "#ff7f0e", ":", "MAPPO-G vs PSRO Strikers, DAgger(6)+PPO"),
+                             ("mappo_gbr_log.txt", "#ff7f0e", "-", "MAPPO-G vs PSRO Strikers, DAgger(14)+PPO+BC reg.")]:
         mlog = os.path.join(OUT, fn)
         if not os.path.exists(mlog):
             continue
@@ -94,9 +107,9 @@ def main():
         rows = [r for r in rows if "it" in r]
         if rows:
             x = [r["min"] for r in rows]; y = [r["selfplay_striker_win"] for r in rows]
-            ax.plot(x, y, color=col, lw=1, label=lab); any_curve = True
+            ax.plot(x, y, color=col, lw=1, ls=ls, label=lab); any_curve = True
     if any_curve:
-        ax.set_xlabel("wall-clock training time (min)"); ax.set_ylabel("Striker win rate (training)"); ax.set_ylim(0, 1.02)
+        ax.set_xlabel("wall-clock training time (min)"); ax.set_ylabel("Striker win rate (training rollouts)"); ax.set_ylim(0, 1.02)
         ax.legend(fontsize=6.5, frameon=False, loc="lower right")
         save(fig, "fig_mappo_training")
     else:
@@ -125,9 +138,10 @@ def main():
         fig, ax = plt.subplots(figsize=(7.0, 2.4))
         x = np.arange(len(names))
         eq = [1.96 * np.sqrt(p * (1 - p) / max(n, 1)) for p, n in zip(q, nq)]
-        ax.bar(x - 0.2, k, 0.4, label="kinematic (T1) training tier", color="0.65")
+        ek = [1.96 * np.sqrt(p * (1 - p) / max(val[n]["kin"]["n"], 1)) for p, n in zip(k, names)]
+        ax.bar(x - 0.2, k, 0.4, yerr=ek, capsize=2, ecolor="0.35", label="kinematic (T1) training tier", color="0.65")
         ax.bar(x + 0.2, q, 0.4, yerr=eq, capsize=2, label="MuJoCo full quadrotor", color="#2ca02c")
-        ax.set_xticks(x); ax.set_xticklabels(names, rotation=30, ha="right", fontsize=6.5)
+        ax.set_xticks(x); ax.set_xticklabels([tex_name(n) for n in names], rotation=30, ha="right", fontsize=6.5)
         ax.set_ylabel("Striker win rate"); ax.set_ylim(0, 1); ax.legend(fontsize=7, frameon=False)
         save(fig, "fig_quad_vs_kin")
         lines = [r"\begin{tabular}{lcccccc}", r"\toprule",
@@ -135,16 +149,16 @@ def main():
                  r"\midrule"]
         for n in names:
             a, b = val[n]["kin"], val[n]["quad"]
-            lines.append(f"{n.replace('_', ' ')} & {a['striker_win']:.2f} & {b['striker_win']:.2f} & "
+            lines.append(f"{tex_name(n)} & {a['striker_win']:.2f} & {b['striker_win']:.2f} & "
                          f"{b['exchanges_per_match']:.2f} & {b['friendly_fire_per_match']:.2f} & "
                          f"{b['boundary_exits_per_match']:.2f} & {b['cbf_intervention_rate']:.2f} \\\\")
         lines += [r"\bottomrule", r"\end{tabular}"]
         open(os.path.join(OUT, "table_validation.tex"), "w").write("\n".join(lines))
         key = "sigmaS* vs sigmaG*"
-        rows = [(key, val[key]["quad"])] + ([("MAPPO vs MAPPO", val["MAPPO_S vs MAPPO_G"]["quad"])]
+        rows = [(key, val[key]["quad"])] + ([("MAPPO_S vs MAPPO_G", val["MAPPO_S vs MAPPO_G"]["quad"])]
                                             if "MAPPO_S vs MAPPO_G" in val else [])
         L = [r"\begin{tabular}{lcc}" if len(rows) == 2 else r"\begin{tabular}{lc}", r"\toprule",
-             "Metric (MuJoCo quadrotor) & " + " & ".join(r[0].replace("*", "$^\\star$") for r in rows) + r" \\", r"\midrule"]
+             "Metric (MuJoCo quadrotor) & " + " & ".join(tex_name(r[0]) for r in rows) + r" \\", r"\midrule"]
         for mk, lab in [("guard_depth_m", "Guard mean distance to port (m)"),
                         ("intercept_dist_port_m", "Interdiction distance to port (m)"),
                         ("intercept_headon_frac", "Interdictions head-on/crossing (frac.)"),

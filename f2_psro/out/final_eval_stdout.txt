@@ -1,0 +1,140 @@
+final meta value v=+0.419  supports S={'BR_S4': 0.12062595128860178, 'BR_S8': 0.3234064121780401, 'BR_S9': 0.10933391552837698, 'BR_S10': 0.10168594905920407, 'BR_S11': 0.344947771945777} G={'BR_G5': 0.010333885976646215, 'BR_G6': 0.025564555487615534, 'BR_G7': 0.11886913980923848, 'BR_G8': 0.3399778874678144, 'BR_G12': 0.5052545312586854}
+J(sigma_S*, sigma_G*) fresh = +0.419
+    CEM[S] it=0 best=+0.422 mean=+0.248 sd=0.194
+    CEM[S] it=1 best=+0.492 mean=+0.345 sd=0.158
+    CEM[S] it=2 best=+0.555 mean=+0.390 sd=0.146
+    CEM[S] it=3 best=+0.523 mean=+0.331 sd=0.122
+    CEM[S] it=4 best=+0.500 mean=+0.339 sd=0.108
+    CEM[S] it=5 best=+0.430 mean=+0.328 sd=0.102
+    CEM[S] it=6 best=+0.562 mean=+0.471 sd=0.090
+    CEM[S] it=7 best=+0.516 mean=+0.421 sd=0.088
+    CEM[S] it=8 best=+0.508 mean=+0.438 sd=0.093
+    CEM[S] it=9 best=+0.492 mean=+0.418 sd=0.080
+    CEM[S] it=10 best=+0.500 mean=+0.404 sd=0.079
+    CEM[S] it=11 best=+0.484 mean=+0.390 sd=0.072
+    CEM[S] it=12 best=+0.531 mean=+0.439 sd=0.064
+    CEM[S] it=13 best=+0.531 mean=+0.461 sd=0.064
+  exploiter[S] restart0: J=+0.406
+    CEM[S] it=0 best=+0.320 mean=-0.056 sd=0.267
+    CEM[S] it=1 best=+0.352 mean=+0.115 sd=0.231
+    CEM[S] it=2 best=+0.336 mean=+0.102 sd=0.208
+    CEM[S] it=3 best=+0.344 mean=+0.151 sd=0.181
+    CEM[S] it=4 best=+0.367 mean=+0.223 sd=0.170
+    CEM[S] it=5 best=+0.414 mean=+0.276 sd=0.162
+    CEM[S] it=6 best=+0.375 mean=+0.218 sd=0.139
+    CEM[S] it=7 best=+0.359 mean=+0.266 sd=0.128
+    CEM[S] it=8 best=+0.469 mean=+0.316 sd=0.115
+    CEM[S] it=9 best=+0.422 mean=+0.338 sd=0.103
+    CEM[S] it=10 best=+0.516 mean=+0.381 sd=0.091
+    CEM[S] it=11 best=+0.469 mean=+0.372 sd=0.089
+    CEM[S] it=12 best=+0.312 mean=+0.246 sd=0.085
+    CEM[S] it=13 best=+0.367 mean=+0.256 sd=0.088
+  exploiter[S] restart1: J=+0.423
+    CEM[G] it=0 best=+0.359 mean=+0.665 sd=0.221
+    CEM[G] it=1 best=+0.352 mean=+0.589 sd=0.155
+    CEM[G] it=2 best=+0.344 mean=+0.514 sd=0.123
+    CEM[G] it=3 best=+0.250 mean=+0.393 sd=0.103
+    CEM[G] it=4 best=+0.359 mean=+0.457 sd=0.096
+    CEM[G] it=5 best=+0.320 mean=+0.439 sd=0.088
+    CEM[G] it=6 best=+0.367 mean=+0.482 sd=0.076
+    CEM[G] it=7 best=+0.352 mean=+0.430 sd=0.072
+    CEM[G] it=8 best=+0.352 mean=+0.397 sd=0.066
+    CEM[G] it=9 best=+0.305 mean=+0.377 sd=0.058
+    CEM[G] it=10 best=+0.250 mean=+0.350 sd=0.053
+    CEM[G] it=11 best=+0.391 mean=+0.476 sd=0.048
+    CEM[G] it=12 best=+0.375 mean=+0.443 sd=0.047
+    CEM[G] it=13 best=+0.406 mean=+0.466 sd=0.050
+  exploiter[G] restart0: J=+0.406
+    CEM[G] it=0 best=+0.625 mean=+0.844 sd=0.244
+    CEM[G] it=1 best=+0.570 mean=+0.755 sd=0.221
+    CEM[G] it=2 best=+0.602 mean=+0.756 sd=0.196
+    CEM[G] it=3 best=+0.492 mean=+0.683 sd=0.182
+    CEM[G] it=4 best=+0.414 mean=+0.607 sd=0.166
+    CEM[G] it=5 best=+0.484 mean=+0.625 sd=0.139
+    CEM[G] it=6 best=+0.320 mean=+0.506 sd=0.123
+    CEM[G] it=7 best=+0.398 mean=+0.520 sd=0.110
+    CEM[G] it=8 best=+0.359 mean=+0.493 sd=0.099
+    CEM[G] it=9 best=+0.461 mean=+0.533 sd=0.089
+    CEM[G] it=10 best=+0.391 mean=+0.499 sd=0.074
+    CEM[G] it=11 best=+0.336 mean=+0.429 sd=0.067
+    CEM[G] it=12 best=+0.289 mean=+0.416 sd=0.063
+    CEM[G] it=13 best=+0.375 mean=+0.435 sd=0.060
+  exploiter[G] restart1: J=+0.419
+PSRO final: exploiter S +0.423, exploiter G +0.406, Expl=0.017 (1536s)
+    CEM[S] it=0 best=+1.000 mean=+1.000 sd=0.234
+    CEM[S] it=1 best=+1.000 mean=+1.000 sd=0.183
+    CEM[S] it=2 best=+1.000 mean=+1.000 sd=0.161
+    CEM[S] it=3 best=+1.000 mean=+1.000 sd=0.140
+    CEM[S] it=4 best=+1.000 mean=+0.999 sd=0.126
+    CEM[S] it=5 best=+1.000 mean=+1.000 sd=0.112
+    CEM[S] it=6 best=+1.000 mean=+1.000 sd=0.106
+    CEM[S] it=7 best=+1.000 mean=+1.000 sd=0.100
+    CEM[S] it=8 best=+1.000 mean=+1.000 sd=0.095
+    CEM[S] it=9 best=+1.000 mean=+1.000 sd=0.094
+    CEM[S] it=10 best=+1.000 mean=+1.000 sd=0.098
+    CEM[S] it=11 best=+1.000 mean=+1.000 sd=0.096
+    CEM[S] it=12 best=+1.000 mean=+1.000 sd=0.090
+    CEM[S] it=13 best=+1.000 mean=+1.000 sd=0.077
+  exploiter[S] restart0: J=+1.000
+    CEM[G] it=0 best=-0.148 mean=+0.476 sd=0.189
+    CEM[G] it=1 best=-0.070 mean=+0.306 sd=0.148
+    CEM[G] it=2 best=-0.133 mean=+0.101 sd=0.125
+    CEM[G] it=3 best=-0.180 mean=-0.014 sd=0.125
+    CEM[G] it=4 best=-0.141 mean=-0.035 sd=0.098
+    CEM[G] it=5 best=-0.250 mean=-0.102 sd=0.083
+    CEM[G] it=6 best=-0.094 mean=-0.013 sd=0.071
+    CEM[G] it=7 best=-0.203 mean=-0.131 sd=0.063
+    CEM[G] it=8 best=-0.219 mean=-0.113 sd=0.059
+    CEM[G] it=9 best=-0.164 mean=-0.075 sd=0.060
+    CEM[G] it=10 best=-0.172 mean=-0.088 sd=0.054
+    CEM[G] it=11 best=-0.141 mean=-0.089 sd=0.049
+    CEM[G] it=12 best=-0.094 mean=-0.010 sd=0.046
+    CEM[G] it=13 best=-0.086 mean=-0.010 sd=0.044
+  exploiter[G] restart0: J=-0.114
+MAPPO: self J=+1.000, exploiter S +1.000, exploiter G -0.114, Expl=1.114; MAPPO_S vs sigma_G* +0.178, sigma_S* vs MAPPO_G +1.000
+    CEM[S] it=0 best=+0.984 mean=+0.496 sd=0.226
+    CEM[S] it=1 best=+0.992 mean=+0.564 sd=0.170
+    CEM[S] it=2 best=+0.992 mean=+0.754 sd=0.140
+    CEM[S] it=3 best=+0.992 mean=+0.878 sd=0.122
+    CEM[S] it=4 best=+1.000 mean=+0.962 sd=0.110
+    CEM[S] it=5 best=+0.992 mean=+0.953 sd=0.094
+    CEM[S] it=6 best=+1.000 mean=+0.965 sd=0.088
+    CEM[S] it=7 best=+0.992 mean=+0.946 sd=0.084
+    CEM[S] it=8 best=+0.992 mean=+0.962 sd=0.079
+    CEM[S] it=9 best=+1.000 mean=+0.976 sd=0.071
+    CEM[S] it=10 best=+1.000 mean=+0.965 sd=0.063
+    CEM[S] it=11 best=+0.992 mean=+0.967 sd=0.066
+    CEM[S] it=12 best=+1.000 mean=+0.957 sd=0.060
+    CEM[S] it=13 best=+1.000 mean=+0.956 sd=0.055
+  exploiter[S] restart0: J=+0.984
+    CEM[S] it=0 best=+0.484 mean=+0.164 sd=0.241
+    CEM[S] it=1 best=+0.664 mean=+0.308 sd=0.226
+    CEM[S] it=2 best=+0.633 mean=+0.434 sd=0.202
+    CEM[S] it=3 best=+0.641 mean=+0.452 sd=0.175
+    CEM[S] it=4 best=+0.656 mean=+0.488 sd=0.150
+    CEM[S] it=5 best=+0.727 mean=+0.555 sd=0.122
+    CEM[S] it=6 best=+0.758 mean=+0.627 sd=0.102
+    CEM[S] it=7 best=+0.742 mean=+0.624 sd=0.096
+    CEM[S] it=8 best=+0.852 mean=+0.641 sd=0.082
+    CEM[S] it=9 best=+0.852 mean=+0.739 sd=0.078
+    CEM[S] it=10 best=+0.820 mean=+0.737 sd=0.071
+    CEM[S] it=11 best=+0.875 mean=+0.745 sd=0.065
+    CEM[S] it=12 best=+0.883 mean=+0.782 sd=0.060
+    CEM[S] it=13 best=+0.883 mean=+0.786 sd=0.059
+  exploiter[S] restart1: J=+0.817
+MAPPO-G (BR to PSRO Strikers): J(sigma_S*, G)=+0.746, exploiter S +0.984 [compare sigma_G*: J=+0.419, exploiter S +0.423] (763s)
+quad/kin validation: 520 tasks in 66s
+  sigmaS* vs sigmaG*         quad win=0.94 kin win=0.76 ff=0.00 bnd=0.00
+  sigmaS* vs layered         quad win=0.93 kin win=0.90 ff=0.00 bnd=0.00
+  sigmaS* vs coalition       quad win=0.88 kin win=0.91 ff=0.00 bnd=0.00
+  sigmaS* vs interceptor     quad win=0.89 kin win=0.93 ff=0.00 bnd=0.00
+  sigmaS* vs goal_tender     quad win=0.93 kin win=0.88 ff=0.00 bnd=0.01
+  direct_split vs sigmaG*    quad win=0.93 kin win=0.70 ff=0.00 bnd=0.00
+  feint_split vs sigmaG*     quad win=0.87 kin win=0.40 ff=0.00 bnd=0.00
+  bubble_skirt vs sigmaG*    quad win=0.73 kin win=0.40 ff=0.00 bnd=0.00
+  sweeper vs sigmaG*         quad win=0.41 kin win=0.29 ff=0.00 bnd=0.01
+  MAPPO_S vs MAPPO_G         quad win=1.00 kin win=1.00 ff=0.00 bnd=0.68
+  MAPPO_S vs sigmaG*         quad win=0.85 kin win=0.61 ff=0.00 bnd=0.17
+  sigmaS* vs MAPPO_G         quad win=1.00 kin win=1.00 ff=0.00 bnd=0.03
+  sigmaS* vs MAPPO_Gbr       quad win=0.89 kin win=0.89 ff=0.00 bnd=0.00
+final_eval done

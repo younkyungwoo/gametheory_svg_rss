@@ -256,6 +256,8 @@ def main():
                     "sigma_G* for this many env steps before PPO (0 = off)")
     ap.add_argument("--bc_epochs", type=int, default=15)
     ap.add_argument("--bc_rounds", type=int, default=3, help="1 BC round + (bc_rounds-1) DAgger rounds")
+    ap.add_argument("--bc_epochs_dagger", type=int, default=8)
+    ap.add_argument("--bc_coef", type=float, default=0.0, help="PPO + BC regularizer on the aggregated DAgger data")
     ap.add_argument("--log_std0", type=float, default=-1.5, help="actor log-std after BC")
     ap.add_argument("--critic_warm", type=int, default=40, help="PPO iterations with critic-only updates after BC")
     args = ap.parse_args()
@@ -322,6 +324,7 @@ def main():
         prev_min = hist[-1]["min"] if hist else 0.0
         print(f"resumed {ck_path} at it={it}, {prev_min:.1f} min", flush=True)
     log = open(os.path.join(OUT, f"{args.tag}_log.txt"), "a")
+    bcX = None
     if args.mode == "gbr" and args.bc_steps > 0 and it == 0:
         from .psro import solve_zero_sum
         tb = time.time()
@@ -360,15 +363,18 @@ def main():
                     reinit_scripted(polG, obs2, cfg, done)
             X = torch.as_tensor(np.concatenate(O), device=DEV, dtype=torch.float32)
             Y = torch.as_tensor(np.concatenate(A), device=DEV, dtype=torch.float32)
-            for ep in range(args.bc_epochs):
+            for ep in range(args.bc_epochs if rd == 0 else args.bc_epochs_dagger):
                 perm = torch.randperm(len(X), device=DEV); tot = 0.0
                 for mb in perm.split(4096):
                     loss = ((actor.net(X[mb]) - Y[mb]) ** 2).sum(-1).mean()
-                    opt_bc.zero_grad(); loss.backward(); opt_bc.step(); tot += float(loss) * len(mb)
+                    opt_bc.zero_grad(); loss.backward(); opt_bc.step(); tot += float(loss.detach()) * len(mb)
             rounds.append(dict(round=rd, executed="expert" if rd == 0 else "learner", striker_win=float(np.mean(wins)) if wins else None,
                                episodes=len(wins), samples=len(X), mse=tot / len(X)))
             print(json.dumps(rounds[-1]), flush=True)
-            del X, Y
+            if rd < args.bc_rounds - 1 or args.bc_coef <= 0:
+                del X, Y
+            else:
+                bcX, bcY = X, Y          # kept on the GPU for the PPO + BC regularizer
         with torch.no_grad():
             actor.log_std.fill_(args.log_std0)
         msg = json.dumps(dict(bc_rounds=rounds, bc_sec=time.time() - tb,
@@ -475,6 +481,9 @@ def main():
                         loss = 0.5 * vl                       # critic warm-up: keep the BC actor fixed
                     else:
                         loss = pl + 0.5 * vl - 0.003 * ent
+                        if tm == "G" and args.bc_coef > 0 and bcX is not None:
+                            ib = torch.randint(0, len(bcX), (4096,), device=DEV)
+                            loss = loss + args.bc_coef * ((actor.net(bcX[ib]) - bcY[ib]) ** 2).sum(-1).mean()
                     opt.zero_grad(); loss.backward()
                     nn.utils.clip_grad_norm_(list(actor.parameters()) + list(critic.parameters()), 0.5)
                     opt.step()

@@ -1,0 +1,94 @@
+{
+ "equilibrium_match": {
+  "desc": "sigma_S* vs sigma_G* (final PSRO meta-strategies)",
+  "seed": 1,
+  "striker_win": true,
+  "t_end": 1.8000000000000014,
+  "events": [
+   [
+    0.56,
+    "cross"
+   ],
+   [
+    0.65,
+    "cross"
+   ],
+   [
+    1.79,
+    "arrival"
+   ]
+  ]
+ },
+ "split_attack": {
+  "desc": "split penetration beats the equilibrium Guards",
+  "seed": 1,
+  "striker_win": true,
+  "t_end": 0.7600000000000006,
+  "events": [
+   [
+    0.53,
+    "cross"
+   ],
+   [
+    0.74,
+    "arrival"
+   ]
+  ]
+ },
+ "feint": {
+  "desc": "feint: axis switch induces Guard reassignment",
+  "seed": 0,
+  "striker_win": true,
+  "t_end": 1.5800000000000012,
+  "events": [
+   [
+    1.03,
+    "cross"
+   ],
+   [
+    1.36,
+    "cross"
+   ],
+   [
+    1.57,
+    "arrival"
+   ]
+  ]
+ },
+ "coalition_interception": {
+  "desc": "pair (coalition) interception, Guard win",
+  "seed": 18,
+  "striker_win": false,
+  "t_end": 1.280000000000001,
+  "events": [
+   [
+    0.45,
+    "cross"
+   ],
+   [
+    0.71,
+    "cross"
+   ],
+   [
+    1.28,
+    "cross"
+   ]
+  ]
+ },
+ "critical_guard_sweep": {
+  "desc": "Striker sweeps a critical Guard",
+  "seed": 1,
+  "striker_win": true,
+  "t_end": 3.3399999999998538,
+  "events": [
+   [
+    1.46,
+    "cross"
+   ],
+   [
+    3.34,
+    "arrival"
+   ]
+  ]
+ }
+}

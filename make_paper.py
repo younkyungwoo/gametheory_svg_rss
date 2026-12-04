@@ -1,12 +1,12 @@
-"""Collect the three formulations' outputs into ~/svg_sim/paper/.
+"""Collect the three formulations' outputs into ~/svg_sim/preliminary_results/ (tracked in git).
 
     python make_paper.py
 
-paper/figs/      selected figures (PDF + PNG) from f1_hj/out, f2_psro/out, f3_exploit/out
-paper/videos/    all MuJoCo quadrotor MP4s
-paper/traj/      all saved trajectories (.npz) -> replay with  DISPLAY=:0 python -m svg.viewer replay paper/traj/*.npz
-paper/replay_gallery.html   one self-contained browser replay of every saved match
-paper/tables/    LaTeX table snippets
+preliminary_results/figs/      selected figures (PDF + PNG) from f1_hj/out, f2_psro/out, f3_exploit/out
+preliminary_results/videos/    all MuJoCo quadrotor MP4s
+preliminary_results/traj/      all saved trajectories (.npz) -> replay with  DISPLAY=:0 python -m svg.viewer replay preliminary_results/traj/*.npz
+preliminary_results/replay_*.html  self-contained browser replays (one per team size)
+preliminary_results/tables/    LaTeX table snippets
 """
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ from svg.runner import load_traj
 from svg.render import export_html
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-P = os.path.join(ROOT, "paper")
+P = os.path.join(ROOT, "preliminary_results")
 
 SOURCES = {
     "F1": dict(traj=["f1_hj/out/traj/*.npz"], vid=["f1_hj/out/videos/*.mp4"],

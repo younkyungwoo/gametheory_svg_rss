@@ -1,0 +1,5 @@
+[05:00:57] final_eval start
+[05:43:59] final_eval exit 0
+[05:44:00] figs exit 0
+[05:44:16] videos exit 0
+[05:44:18] chain done

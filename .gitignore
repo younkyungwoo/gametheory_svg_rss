@@ -8,8 +8,6 @@ __pycache__/
 f1_hj/out/V_*.npz
 f1_hj/out/old/
 
-# generated bundle (rebuild with: python make_paper.py)
-paper/
 
 # scratch
 demo/

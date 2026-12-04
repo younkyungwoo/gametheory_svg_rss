@@ -42,9 +42,10 @@ def make_policy(spec, E, rng):
         return pol
     if spec["kind"] == "mappo":
         from .mappo import load_policy
-        key = (spec["path"], spec["team"])
+        det = bool(spec.get("deterministic", False))
+        key = (spec["path"], spec["team"], det)
         if key not in _MAPPO_CACHE:
-            _MAPPO_CACHE[key] = load_policy(spec["path"], spec["team"])
+            _MAPPO_CACHE[key] = load_policy(spec["path"], spec["team"], stochastic=not det)
         return _MAPPO_CACHE[key]
     raise ValueError(spec["kind"])
 

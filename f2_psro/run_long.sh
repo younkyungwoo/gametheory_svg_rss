@@ -14,7 +14,8 @@ if ! pgrep -f "m f2_psro[.]mappo --minutes" >/dev/null; then
 fi
 if [ -z "$NO_GBR" ] && ! pgrep -f "m f2_psro[.]mappo --mode gbr" >/dev/null; then
   OMP_NUM_THREADS=2 setsid nohup python -m f2_psro.mappo --mode gbr --tag mappo_gbr --resume --E 256 --T 64 \
-      --minutes ${GBR_MIN:-75} --lr 1e-4 --bc_steps 800 --bc_rounds 6 --bc_epochs 20 --critic_warm 40 \
+      --minutes ${GBR_MIN:-45} --lr 3e-5 --bc_steps 800 --bc_rounds 14 --bc_epochs 20 --bc_epochs_dagger 6 \
+      --critic_warm 40 --bc_coef 1.0 \
       >> $OUT/mappo_gbr_stdout.txt 2>&1 < /dev/null &
 fi
 sleep 2; pgrep -af "f2_psro\.(psro|mappo)" | grep -v pgrep | head -3
