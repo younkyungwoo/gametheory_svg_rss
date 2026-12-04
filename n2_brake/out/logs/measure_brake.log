@@ -1,0 +1,44 @@
+wall (+x)     cruise   d_stop=[0.18 0.4  0.64 0.9  1.2  1.56]  fit a= 30.8 tau=0.161  a_env(tau=.2)=50.2
+wall (+x)     accel    d_stop=[0.65 0.96 1.21 1.6  1.81 1.95]  fit a=  inf tau=0.547  a_env(tau=.2)=1.1
+wall (+x)     lateral  d_stop=[0.37 0.75 1.14 1.55 1.99 2.46]  fit a= 53.8 tau=0.352  a_env(tau=.2)=2.9
+floor (-z)    cruise   d_stop=[0.17 0.33 0.51 0.74 1.04 1.41]  fit a= 25.5 tau=0.113  a_env(tau=.2)=87.5
+floor (-z)    accel    d_stop=[0.19 0.34 0.51 0.74 1.08 1.42]  fit a= 26.4 tau=0.120  a_env(tau=.2)=83.6
+floor (-z)    lateral  d_stop=[0.08 0.34 0.53 0.86 1.26 1.72]  fit a= 14.4 tau=0.078  a_env(tau=.2)=34.4
+ceiling (+z)  cruise   d_stop=[0.17 0.36 0.67 1.11 1.67 2.36]  fit a=  9.2 tau=0.066  a_env(tau=.2)=15.5
+ceiling (+z)  accel    d_stop=[0.2  0.39 0.79 1.21 1.7  2.4 ]  fit a= 10.7 tau=0.114  a_env(tau=.2)=15.0
+ceiling (+z)  lateral  d_stop=[0.32 0.67 1.15 1.77 2.53 3.42]  fit a=  8.4 tau=0.210  a_env(tau=.2)=4.2
+dive 45 deg   cruise   d_stop=[0.17 0.36 0.56 0.78 1.05 1.36]  fit a= 38.7 tau=0.147  a_env(tau=.2)=109.8
+dive 45 deg   accel    d_stop=[0.8  1.09 1.32 1.56 1.75 1.73]  fit a=  inf tau=0.656  a_env(tau=.2)=0.8
+dive 45 deg   lateral  d_stop=[0.26 0.53 0.8  1.09 1.42 1.8 ]  fit a= 47.4 tau=0.235  a_env(tau=.2)=9.0
+off                no jitter: min clearance -0.310 m, exits 1/8; jitter: exits 48/64  floor_j0:+0.09 ceiling_j0:-0.31 wall_j0:+0.16
+a=2,tau=0.1        no jitter: min clearance +0.262 m, exits 0/8; jitter: exits 36/64  floor_j0:+0.26 ceiling_j0:+0.41 wall_j0:+0.41
+a=2,tau=0.2        no jitter: min clearance +0.271 m, exits 0/8; jitter: exits 33/64  floor_j0:+0.27 ceiling_j0:+0.42 wall_j0:+0.42
+a=2,tau=0.3        no jitter: min clearance +0.285 m, exits 0/8; jitter: exits 34/64  floor_j0:+0.28 ceiling_j0:+0.43 wall_j0:+0.44
+a=3,tau=0.1        no jitter: min clearance +0.244 m, exits 0/8; jitter: exits 40/64  floor_j0:+0.24 ceiling_j0:+0.39 wall_j0:+0.39
+a=3,tau=0.2        no jitter: min clearance +0.257 m, exits 0/8; jitter: exits 37/64  floor_j0:+0.26 ceiling_j0:+0.41 wall_j0:+0.41
+a=3,tau=0.3        no jitter: min clearance +0.277 m, exits 0/8; jitter: exits 35/64  floor_j0:+0.28 ceiling_j0:+0.43 wall_j0:+0.44
+a=4,tau=0.1        no jitter: min clearance +0.227 m, exits 0/8; jitter: exits 41/64  floor_j0:+0.23 ceiling_j0:+0.36 wall_j0:+0.37
+a=4,tau=0.2        no jitter: min clearance +0.244 m, exits 0/8; jitter: exits 39/64  floor_j0:+0.24 ceiling_j0:+0.39 wall_j0:+0.40
+a=4,tau=0.3        no jitter: min clearance +0.270 m, exits 0/8; jitter: exits 38/64  floor_j0:+0.27 ceiling_j0:+0.42 wall_j0:+0.43
+a=6,tau=0.1        no jitter: min clearance +0.200 m, exits 0/8; jitter: exits 40/64  floor_j0:+0.20 ceiling_j0:+0.33 wall_j0:+0.33
+a=6,tau=0.2        no jitter: min clearance +0.220 m, exits 0/8; jitter: exits 37/64  floor_j0:+0.22 ceiling_j0:+0.36 wall_j0:+0.37
+a=6,tau=0.3        no jitter: min clearance +0.258 m, exits 0/8; jitter: exits 39/64  floor_j0:+0.26 ceiling_j0:+0.41 wall_j0:+0.42
+a=8,tau=0.1        no jitter: min clearance +0.178 m, exits 0/8; jitter: exits 40/64  floor_j0:+0.18 ceiling_j0:+0.23 wall_j0:+0.30
+a=8,tau=0.2        no jitter: min clearance +0.201 m, exits 0/8; jitter: exits 38/64  floor_j0:+0.20 ceiling_j0:+0.33 wall_j0:+0.34
+a=8,tau=0.3        no jitter: min clearance +0.247 m, exits 0/8; jitter: exits 37/64  floor_j0:+0.25 ceiling_j0:+0.40 wall_j0:+0.41
+a=12,tau=0.1       no jitter: min clearance -0.070 m, exits 1/8; jitter: exits 44/64  floor_j0:+0.15 ceiling_j0:-0.07 wall_j0:+0.25
+a=12,tau=0.2       no jitter: min clearance +0.172 m, exits 0/8; jitter: exits 40/64  floor_j0:+0.17 ceiling_j0:+0.30 wall_j0:+0.30
+a=12,tau=0.3       no jitter: min clearance +0.230 m, exits 0/8; jitter: exits 39/64  floor_j0:+0.23 ceiling_j0:+0.38 wall_j0:+0.39
+jitter horizontal 0.00: climb in 2 s +0.00 m  collective asked  9.81 delivered  9.81 m/s^2 (vertical: asked  9.81, got  9.81)
+jitter horizontal 0.05: climb in 2 s +0.62 m  collective asked  7.89 delivered 10.16 m/s^2 (vertical: asked  7.94, got 10.09)
+jitter horizontal 0.10: climb in 2 s +1.72 m  collective asked  4.51 delivered 11.67 m/s^2 (vertical: asked  4.86, got 10.33)
+jitter horizontal 0.20: climb in 2 s +1.97 m  collective asked  4.04 delivered 12.73 m/s^2 (vertical: asked  4.32, got 10.28)
+jitter horizontal 0.30: climb in 2 s +2.31 m  collective asked  4.53 delivered 13.27 m/s^2 (vertical: asked  4.45, got 10.26)
+jitter horizontal 0.45: climb in 2 s +2.20 m  collective asked  5.18 delivered 13.54 m/s^2 (vertical: asked  4.73, got 10.33)
+jitter all        0.00: climb in 2 s +0.00 m  collective asked  9.81 delivered  9.81 m/s^2 (vertical: asked  9.81, got  9.81)
+jitter all        0.05: climb in 2 s +0.78 m  collective asked  7.44 delivered 10.26 m/s^2 (vertical: asked  7.50, got 10.17)
+jitter all        0.10: climb in 2 s +1.97 m  collective asked  4.24 delivered 11.78 m/s^2 (vertical: asked  4.65, got 10.13)
+jitter all        0.20: climb in 2 s +3.12 m  collective asked  3.91 delivered 13.04 m/s^2 (vertical: asked  4.04, got 10.56)
+jitter all        0.30: climb in 2 s +3.04 m  collective asked  5.07 delivered 13.47 m/s^2 (vertical: asked  5.09, got 10.34)
+jitter all        0.45: climb in 2 s +3.93 m  collective asked  5.87 delivered 13.94 m/s^2 (vertical: asked  5.48, got 10.88)
+done in 674s

@@ -1,0 +1,38 @@
+{
+  "cfg": {
+    "k_guards": 2,
+    "N": 41,
+    "half_arena": 5.0,
+    "r_port": 1.0,
+    "vS": 6.0,
+    "vG": 5.0,
+    "dc": 0.25,
+    "guards_in_port": true,
+    "cfl": 0.8,
+    "tol": 0.0003,
+    "max_time": 14.0,
+    "check_every": 20,
+    "g_scale": 5.0,
+    "scheme": "godunov",
+    "dv": 0.0,
+    "ddc": 0.0,
+    "dc_gg": 0.55
+  },
+  "dt": 0.00625,
+  "iterations": 640,
+  "horizon": 4.00000000000004,
+  "wall_s": 304.13466477394104,
+  "final_rate": 0.000286102294921875,
+  "ndim": 6,
+  "dx": 0.25,
+  "axes": [
+    "xS",
+    "yS",
+    "xG1",
+    "yG1",
+    "xG2",
+    "yG2"
+  ],
+  "lo": -5.0,
+  "hi": 5.0
+}

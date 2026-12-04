@@ -1,0 +1,40 @@
+[quad k=1] t=0.0s live=400 wall=1s
+[quad k=1] t=2.0s live=22 wall=27s
+[quad k=1] t=4.0s live=13 wall=30s
+[quad k=1] t=6.0s live=13 wall=33s
+[quad k=1] t=8.0s live=11 wall=35s
+[quad k=1] t=10.0s live=11 wall=37s
+[quad k=1] t=12.0s live=8 wall=39s
+[quad k=1] t=14.0s live=8 wall=41s
+[quad k=1] t=16.0s live=8 wall=43s
+[quad k=1] t=18.0s live=8 wall=44s
+{
+ "game": "1v1",
+ "n": 400,
+ "wall_s": 52.3162624835968,
+ "cbf": true,
+ "t_pred": 0.0,
+ "tau": 0.05,
+ "n_head": 32,
+ "frac_striker_win_quad": 0.8175,
+ "frac_striker_win_t0": 0.8375,
+ "agreement_quad_vs_t0": 0.88,
+ "misclassification_quad_vs_V": 0.0975,
+ "misclassification_t0_vs_V": 0.0525,
+ "agreement_quad_vs_t0_absV_ge_0p2": 0.9303621169916435,
+ "misclassification_quad_vs_V_absV_ge_0p2": 0.06685236768802229,
+ "quad_striker_won_t0_guard_won": 20,
+ "quad_guard_won_t0_striker_won": 28,
+ "tag": "old",
+ "cfg_kw": {},
+ "boundary_exits_per_match": 0.005,
+ "boundary_exits_striker": 1,
+ "boundary_exits_guard": 1,
+ "matches_with_exit": 2,
+ "exchanges_per_match": 0.16,
+ "friendly_fire_per_match": 0.0,
+ "min_wall_clearance_min": 0.0345089467652846,
+ "min_wall_clearance_p01": 0.10219096592973397,
+ "max_altitude_dev_median": 0.1761825699209303,
+ "max_altitude_dev_max": 0.6641885298699686
+}

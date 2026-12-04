@@ -38,6 +38,23 @@ H(avg grad) + sum_d alpha_d (p+_d - p-_d)/2 (alpha_d = vS / vG), which on coarse
 thin interdiction set and inflates the Guards' capture radius.
 Iterated to convergence (no time limit). The update is chunked along axis 0 (one xS-slice at a
 time, Jacobi, single in-place buffer) so the 6-D grid fits on the GPU.
+
+(D) Margin options (added for n1_gap/, default off; with the defaults dv = ddc = 0 the solver performs the
+    identical floating-point operations and reproduces the published grids bit-for-bit):
+      dv  : Guard speed margin. The Hamiltonian (and the LF dissipation coefficient) use vG - dv.
+      ddc : capture-radius margin. The Striker-Guard avoid term uses dc - ddc; the Guard-Guard collision
+            term in l keeps the true dc.
+      dc_gg : Guard-Guard exclusion radius in l (k = 2). Default None = dc. Setting it to the team-CBF
+            separation (GameConfig.cbf_d_safe = 0.55 m) gives the value of the game the deployed stack
+            actually plays: the within-team CBF never lets the Guards come closer than that, so a Guard
+            strategy that needs them closer is not available (state constraint on the maximizer, encoded
+            as a Striker win, like the Guard-Guard collision itself).
+    These model a Guard that cannot realize single-integrator manoeuvres exactly (velocity lag,
+    acceleration limit): a slower effective Guard, or one that must come closer than d_c on the T0 model
+    to be sure of the interdiction on the real plant.
+    solve(..., query=X) additionally returns the multilinear interpolant of V at the points X (B, nd)
+    in info["query_values"] (evaluated on the device), and return_array=False skips the host copy of
+    the full grid (used by n1_gap/margin_scan.py for the 19 GB 6-D grid).
 """
 from __future__ import annotations
 
@@ -66,6 +83,9 @@ class HJConfig:
     check_every: int = 20
     g_scale: float = 16.0      # positive rescaling of the avoid function (see note C)
     scheme: str = "godunov"    # "godunov" (upwind, low dissipation) or "lf" (Lax-Friedrichs)
+    dv: float = 0.0            # Guard speed margin: effective Guard speed vG - dv (see note D)
+    ddc: float = 0.0           # capture-radius margin: Striker-Guard avoid term uses dc - ddc (note D)
+    dc_gg: float | None = None # Guard-Guard exclusion radius in l (None = dc), e.g. the team-CBF distance (note D)
 
     @property
     def ndim(self):
@@ -76,7 +96,25 @@ class HJConfig:
         return 2 * self.half_arena / (self.N - 1)
 
 
-def solve(cfg: HJConfig, out_path: str | None = None, verbose=True):
+def _interp_nd(V, x, lo, dx, N):
+    """Multilinear interpolant of the full grid V (shape (N,)*nd, on the device) at x (B, nd); same
+    clamping as hj_value.HJValue.interp."""
+    import jax.numpy as jnp
+    nd = V.ndim
+    s = jnp.clip((x - lo) / dx, 0.0, N - 1 - 1e-4)
+    i0 = jnp.floor(s).astype(jnp.int32)
+    f = s - i0
+    out = jnp.zeros(x.shape[0], jnp.float32)
+    for c in np.array(np.meshgrid(*[[0, 1]] * nd, indexing="ij")).reshape(nd, -1).T:
+        w = jnp.ones(x.shape[0], jnp.float32)
+        for d in range(nd):
+            w = w * (f[:, d] if c[d] else (1.0 - f[:, d]))
+        out = out + w * V[tuple(i0[:, d] + int(c[d]) for d in range(nd))].astype(jnp.float32)
+    return out
+
+
+def solve(cfg: HJConfig, out_path: str | None = None, verbose=True, query=None, return_array=True,
+          out_dtype="float32"):
     import jax
     import jax.numpy as jnp
     from jax import lax
@@ -84,7 +122,9 @@ def solve(cfg: HJConfig, out_path: str | None = None, verbose=True):
     jax.config.update("jax_enable_x64", False)
     N, nd, dx = cfg.N, cfg.ndim, cfg.dx
     xs = jnp.linspace(-cfg.half_arena, cfg.half_arena, N, dtype=jnp.float32)
-    alpha = np.array([cfg.vS, cfg.vS] + [cfg.vG, cfg.vG] * cfg.k_guards, dtype=np.float32)
+    vG = cfg.vG - cfg.dv if cfg.dv else cfg.vG          # effective Guard speed (note D)
+    dc_cap = cfg.dc - cfg.ddc if cfg.ddc else cfg.dc     # effective Striker-Guard capture radius (note D)
+    alpha = np.array([cfg.vS, cfg.vS] + [vG, vG] * cfg.k_guards, dtype=np.float32)
     dt = cfg.cfl / float(np.sum(alpha / dx))
     BIG = 1e3
 
@@ -118,8 +158,8 @@ def solve(cfg: HJConfig, out_path: str | None = None, verbose=True):
                 l = jnp.minimum(l, jnp.where(rG < cfg.r_port, rG - cfg.r_port, BIG))
         if cfg.k_guards == 2:
             dGG = jnp.sqrt((c[2] - c[4]) ** 2 + (c[3] - c[5]) ** 2)
-            l = jnp.minimum(l, dGG - cfg.dc)
-        g = jnp.maximum(cfg.g_scale * (cfg.dc - gmin),
+            l = jnp.minimum(l, dGG - (cfg.dc if cfg.dc_gg is None else cfg.dc_gg))
+        g = jnp.maximum(cfg.g_scale * (dc_cap - gmin),
                         jnp.maximum(jnp.abs(xS), jnp.abs(yS)) - cfg.half_arena)
         full = (1,) + (N,) * (nd - 1)
         return jnp.broadcast_to(l, full), jnp.broadcast_to(g, full)
@@ -149,7 +189,7 @@ def solve(cfg: HJConfig, out_path: str | None = None, verbose=True):
             diss = sum(float(alpha[d]) * 0.5 * (PP[d] - PM[d]) for d in range(nd))
             H = -cfg.vS * jnp.sqrt(avg[0] ** 2 + avg[1] ** 2)
             for i in range(cfg.k_guards):
-                H = H + cfg.vG * jnp.sqrt(avg[2 + 2 * i] ** 2 + avg[3 + 2 * i] ** 2)
+                H = H + vG * jnp.sqrt(avg[2 + 2 * i] ** 2 + avg[3 + 2 * i] ** 2)
             rate = H + diss
         else:
             # Godunov upwind for the separable Hamiltonian. In forward (time-to-go) form
@@ -164,7 +204,7 @@ def solve(cfg: HJConfig, out_path: str | None = None, verbose=True):
                 return jnp.maximum(jnp.minimum(PM[d], 0.0) ** 2, jnp.maximum(PP[d], 0.0) ** 2)
             rate = -cfg.vS * jnp.sqrt(up_pos(0) + up_pos(1))
             for i in range(cfg.k_guards):
-                rate = rate + cfg.vG * jnp.sqrt(up_neg(2 + 2 * i) + up_neg(3 + 2 * i))
+                rate = rate + vG * jnp.sqrt(up_neg(2 + 2 * i) + up_neg(3 + 2 * i))
         l, g = lg_slab(i0)
         Vn = jnp.maximum(g, jnp.minimum(l, core + dt * rate))
         return Vn, jnp.max(jnp.abs(Vn - core))
@@ -215,6 +255,27 @@ def solve(cfg: HJConfig, out_path: str | None = None, verbose=True):
                 final_rate=hist[-1][1] if hist else None, ndim=nd, dx=dx,
                 axes=["xS", "yS"] + sum([[f"xG{i+1}", f"yG{i+1}"] for i in range(cfg.k_guards)], []),
                 lo=-cfg.half_arena, hi=cfg.half_arena)
+    if query is not None:
+        q = jnp.asarray(np.asarray(query, np.float32))
+        info["query_values"] = np.concatenate(
+            [np.asarray(_interp_nd(V, q[i:i + 8192], -cfg.half_arena, dx, N)) for i in range(0, len(q), 8192)])
+    if out_dtype != "float32":
+        # write a reduced-precision .npy slice by slice from the device (no full host copy of the grid)
+        assert out_path and out_path.endswith(".npy") and not return_array
+        os.makedirs(os.path.dirname(out_path), exist_ok=True)
+        mm = np.lib.format.open_memmap(out_path, mode="w+", dtype=out_dtype, shape=V.shape)
+        for i in range(N):
+            mm[i] = np.asarray(V[i].astype(out_dtype))
+        mm.flush()
+        del mm
+        with open(os.path.splitext(out_path)[0] + "_grid.json", "w") as f:
+            json.dump({k: v for k, v in info.items() if k != "query_values"}, f, indent=2)
+        return None, info
+    if not return_array:
+        if out_path:
+            raise ValueError("return_array=False cannot be combined with out_path (unless out_dtype != float32)")
+        del V
+        return None, info
     Vnp = np.asarray(V)
     if out_path:
         os.makedirs(os.path.dirname(out_path), exist_ok=True)
@@ -223,7 +284,7 @@ def solve(cfg: HJConfig, out_path: str | None = None, verbose=True):
         else:
             np.save(out_path, Vnp)
         with open(os.path.splitext(out_path)[0] + "_grid.json", "w") as f:
-            json.dump(info, f, indent=2)
+            json.dump({k: v for k, v in info.items() if k != "query_values"}, f, indent=2)
     return Vnp, info
 
 
@@ -237,9 +298,18 @@ if __name__ == "__main__":
     ap.add_argument("--no_guards_in_port", action="store_true")
     ap.add_argument("--g_scale", type=float, default=16.0)
     ap.add_argument("--scheme", type=str, default="godunov")
+    ap.add_argument("--dv", type=float, default=0.0, help="Guard speed margin (effective vG - dv), note D")
+    ap.add_argument("--ddc", type=float, default=0.0, help="capture-radius margin (effective dc - ddc), note D")
+    ap.add_argument("--dc_gg", type=float, default=None, help="Guard-Guard exclusion radius (default dc), note D")
+    ap.add_argument("--fp16", action="store_true", help="save the .npy grid in float16 (slice-wise from the GPU)")
     a = ap.parse_args()
     cfg = HJConfig(k_guards=a.k, N=a.N, tol=a.tol, max_time=a.max_time,
-                   guards_in_port=not a.no_guards_in_port, g_scale=a.g_scale, scheme=a.scheme)
+                   guards_in_port=not a.no_guards_in_port, g_scale=a.g_scale, scheme=a.scheme,
+                   dv=a.dv, ddc=a.ddc, dc_gg=a.dc_gg)
+    if a.fp16:
+        V, info = solve(cfg, a.out, return_array=False, out_dtype="float16")
+        print(json.dumps({k: v for k, v in info.items() if k != "cfg"}, indent=1))
+        raise SystemExit
     V, info = solve(cfg, a.out)
     print(json.dumps({k: v for k, v in info.items() if k != "cfg"}, indent=1))
     print("frac V<=0:", float((V <= 0).mean()))

@@ -1,0 +1,5 @@
+[old] guard_budget_vs_fixed_axis_striker: quad we-win 0.250 over 16 candidates (first 8: 0.125); exits 0; min wall clearance 1.16; demo cand 1  [24s]
+[old] striker_budget_vs_lagged_interpose_guard: quad we-win 0.812 over 16 candidates (first 8: 0.750); exits 0; min wall clearance 1.10; demo cand 1  [40s]
+[old] guard_gto_vs_hj_striker: quad we-win 0.562 over 16 candidates (first 8: 0.500); exits 1; min wall clearance 0.01; demo cand 1  [72s]
+[old] guards2_budget_vs_greedy_striker: quad we-win 0.750 over 4 candidates (first 8: 0.750); exits 0; min wall clearance 1.86; demo cand 0  [99s]
+[old] striker_budget_vs_pursuit_guards2: quad we-win 0.938 over 16 candidates (first 8: 1.000); exits 0; min wall clearance 1.07; demo cand 0  [124s]

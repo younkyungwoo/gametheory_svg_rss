@@ -1,0 +1,192 @@
+{
+ "quad": {
+  "new sigma* vs sigma*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.94,
+    "exchanges_per_match": 0.83,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.6156501167920239,
+    "guard_depth_m": 2.0247474374097503,
+    "intercept_headon_frac": 0.8072289156626506,
+    "intercept_pair_frac": 0.18072289156626506,
+    "guard_lost_critical_frac": 0.6686746987951807,
+    "guard_lost_redundant_frac": 0.8313253012048193,
+    "striker_initiated_ram_frac": 0.030120481927710843,
+    "intercept_dist_port_m": 2.089292466299215,
+    "entry_axis_entropy": 0.7861108516980765,
+    "entry_daz_std_rad": 0.9927414473776422,
+    "feint_used": 0.02,
+    "mean_t_end": 1.801800000000007
+   },
+   "kin": {
+    "n": 200,
+    "striker_win": 0.775,
+    "exchanges_per_match": 1.69,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.6239637908321588,
+    "guard_depth_m": 1.906132363803922,
+    "intercept_headon_frac": 0.8814814814814815,
+    "intercept_pair_frac": 0.18518518518518517,
+    "guard_lost_critical_frac": 0.5592592592592592,
+    "guard_lost_redundant_frac": 0.8777777777777778,
+    "striker_initiated_ram_frac": 0.011111111111111112,
+    "intercept_dist_port_m": 2.2904221033249423,
+    "entry_axis_entropy": 0.6678440186155387,
+    "entry_daz_std_rad": 0.7866727474224143,
+    "feint_used": 0.06166666666666668,
+    "mean_t_end": 2.4650999999998846
+   }
+  },
+  "old sigma* vs sigma*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.945,
+    "exchanges_per_match": 0.895,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.6148857525177318,
+    "guard_depth_m": 2.0478669746912495,
+    "intercept_headon_frac": 0.8268156424581006,
+    "intercept_pair_frac": 0.18435754189944134,
+    "guard_lost_critical_frac": 0.6536312849162011,
+    "guard_lost_redundant_frac": 0.8435754189944135,
+    "striker_initiated_ram_frac": 0.01675977653631285,
+    "intercept_dist_port_m": 2.1468777117162516,
+    "entry_axis_entropy": 0.7718576323212508,
+    "entry_daz_std_rad": 1.0390496951197337,
+    "feint_used": 0.021666666666666667,
+    "mean_t_end": 1.7400000000000113
+   },
+   "kin": {
+    "n": 200,
+    "striker_win": 0.755,
+    "exchanges_per_match": 1.69,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.6234285249480158,
+    "guard_depth_m": 1.9344408891772111,
+    "intercept_headon_frac": 0.8703703703703703,
+    "intercept_pair_frac": 0.15555555555555556,
+    "guard_lost_critical_frac": 0.5481481481481482,
+    "guard_lost_redundant_frac": 0.8666666666666667,
+    "striker_initiated_ram_frac": 0.007407407407407408,
+    "intercept_dist_port_m": 2.3604225914127035,
+    "entry_axis_entropy": 0.6734616771986678,
+    "entry_daz_std_rad": 0.8675597481478197,
+    "feint_used": 0.05166666666666667,
+    "mean_t_end": 2.1959999999999065
+   }
+  },
+  "new sigma_S* vs old sigma_G*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.94,
+    "exchanges_per_match": 0.855,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.6135473281287981,
+    "guard_depth_m": 2.038586847129807,
+    "intercept_headon_frac": 0.8128654970760234,
+    "intercept_pair_frac": 0.18128654970760233,
+    "guard_lost_critical_frac": 0.6666666666666666,
+    "guard_lost_redundant_frac": 0.8304093567251462,
+    "striker_initiated_ram_frac": 0.029239766081871343,
+    "intercept_dist_port_m": 2.1125119254007307,
+    "entry_axis_entropy": 0.7908025916596967,
+    "entry_daz_std_rad": 1.0048129022178118,
+    "feint_used": 0.02,
+    "mean_t_end": 1.7117000000000004
+   },
+   "kin": {
+    "n": 200,
+    "striker_win": 0.78,
+    "exchanges_per_match": 1.68,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.6242234551646787,
+    "guard_depth_m": 1.9233762369564775,
+    "intercept_headon_frac": 0.8888888888888888,
+    "intercept_pair_frac": 0.16296296296296298,
+    "guard_lost_critical_frac": 0.5555555555555556,
+    "guard_lost_redundant_frac": 0.8740740740740741,
+    "striker_initiated_ram_frac": 0.011111111111111112,
+    "intercept_dist_port_m": 2.3419971848140015,
+    "entry_axis_entropy": 0.6628215593149595,
+    "entry_daz_std_rad": 0.780608957112955,
+    "feint_used": 0.05833333333333336,
+    "mean_t_end": 2.3904999999998893
+   }
+  },
+  "old sigma_S* vs new sigma_G*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.945,
+    "exchanges_per_match": 0.855,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.6173418392676586,
+    "guard_depth_m": 2.0391406756047146,
+    "intercept_headon_frac": 0.8128654970760234,
+    "intercept_pair_frac": 0.1695906432748538,
+    "guard_lost_critical_frac": 0.6608187134502924,
+    "guard_lost_redundant_frac": 0.8421052631578947,
+    "striker_initiated_ram_frac": 0.017543859649122806,
+    "intercept_dist_port_m": 2.1217564491849026,
+    "entry_axis_entropy": 0.7628153762199325,
+    "entry_daz_std_rad": 1.0175949353606202,
+    "feint_used": 0.021666666666666667,
+    "mean_t_end": 1.7242000000000115
+   },
+   "kin": {
+    "n": 200,
+    "striker_win": 0.75,
+    "exchanges_per_match": 1.68,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.6209467503752815,
+    "guard_depth_m": 1.915556534452598,
+    "intercept_headon_frac": 0.8689138576779026,
+    "intercept_pair_frac": 0.1797752808988764,
+    "guard_lost_critical_frac": 0.5543071161048689,
+    "guard_lost_redundant_frac": 0.8689138576779026,
+    "striker_initiated_ram_frac": 0.00749063670411985,
+    "intercept_dist_port_m": 2.3111960748088336,
+    "entry_axis_entropy": 0.6813025803349863,
+    "entry_daz_std_rad": 0.8740114811055241,
+    "feint_used": 0.05666666666666668,
+    "mean_t_end": 2.2696999999999017
+   }
+  }
+ },
+ "neural_share": {
+  "new sigma* vs sigma*": {
+   "neural_S_frac": 0.475,
+   "neural_G_frac": 0.0
+  },
+  "old sigma* vs sigma*": {
+   "neural_S_frac": 0.0,
+   "neural_G_frac": 0.0
+  },
+  "new sigma_S* vs old sigma_G*": {
+   "neural_S_frac": 0.475,
+   "neural_G_frac": 0.0
+  },
+  "old sigma_S* vs new sigma_G*": {
+   "neural_S_frac": 0.0,
+   "neural_G_frac": 0.0
+  }
+ },
+ "n": 200,
+ "sec": 65.82193493843079
+}

@@ -1,0 +1,134 @@
+[B] dodge own=G t0 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 4.02 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.25: capture 0.000 boundary 0.000 min_d med 0.69 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.50: capture 0.000 boundary 0.000 min_d med 0.67 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.60: capture 0.000 boundary 0.000 min_d med 0.65 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.70: capture 0.000 boundary 0.000 min_d med 0.63 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.75: capture 0.000 boundary 0.000 min_d med 0.62 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.80: capture 0.000 boundary 0.000 min_d med 0.55 clip 0.633 slack 0.870
+[B] dodge own=G t0 n_p=1 kappa=0.85: capture 0.000 boundary 0.000 min_d med 0.52 clip 0.123 slack 0.212
+[B] dodge own=G t0 n_p=1 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.287 slack 0.345
+[B] dodge own=G t0 n_p=1 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.295 slack 0.346
+[B] dodge own=G t0 n_p=1 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.308 slack 0.355
+[B] dodge own=G t1 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 4.02 clip 0.000 slack 0.000
+[B] dodge own=G t1 n_p=1 kappa=0.25: capture 0.005 boundary 0.000 min_d med 0.60 clip 0.004 slack 0.007
+[B] dodge own=G t1 n_p=1 kappa=0.50: capture 0.015 boundary 0.000 min_d med 0.60 clip 0.096 slack 0.176
+[B] dodge own=G t1 n_p=1 kappa=0.60: capture 0.005 boundary 0.000 min_d med 0.47 clip 0.230 slack 0.264
+[B] dodge own=G t1 n_p=1 kappa=0.70: capture 0.650 boundary 0.000 min_d med 0.25 clip 0.482 slack 0.575
+[B] dodge own=G t1 n_p=1 kappa=0.75: capture 0.990 boundary 0.000 min_d med 0.25 clip 0.763 slack 0.800
+[B] dodge own=G t1 n_p=1 kappa=0.80: capture 0.995 boundary 0.000 min_d med 0.25 clip 0.865 slack 0.882
+[B] dodge own=G t1 n_p=1 kappa=0.85: capture 0.990 boundary 0.000 min_d med 0.25 clip 0.914 slack 0.923
+[B] dodge own=G t1 n_p=1 kappa=0.90: capture 0.985 boundary 0.000 min_d med 0.25 clip 0.917 slack 0.926
+[B] dodge own=G t1 n_p=1 kappa=0.95: capture 0.985 boundary 0.000 min_d med 0.25 clip 0.922 slack 0.931
+[B] dodge own=G t1 n_p=1 kappa=1.00: capture 0.975 boundary 0.000 min_d med 0.25 clip 0.926 slack 0.933
+[B] dodge own=S t0 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.86 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.25: capture 0.000 boundary 0.000 min_d med 0.72 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.50: capture 0.000 boundary 0.000 min_d med 0.71 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.60: capture 0.000 boundary 0.000 min_d med 0.70 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.70: capture 0.000 boundary 0.000 min_d med 0.69 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.75: capture 0.000 boundary 0.000 min_d med 0.69 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.80: capture 0.000 boundary 0.000 min_d med 0.68 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.85: capture 0.000 boundary 0.000 min_d med 0.68 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.90: capture 0.000 boundary 0.000 min_d med 0.67 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.95: capture 0.000 boundary 0.000 min_d med 0.66 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=1.00: capture 0.000 boundary 0.000 min_d med 0.65 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.86 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.25: capture 0.000 boundary 0.000 min_d med 2.58 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.50: capture 0.000 boundary 0.000 min_d med 1.82 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.60: capture 0.000 boundary 0.000 min_d med 1.73 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.70: capture 0.000 boundary 0.000 min_d med 1.54 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.75: capture 0.000 boundary 0.000 min_d med 1.58 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.80: capture 0.000 boundary 0.000 min_d med 3.27 clip 0.000 slack 0.001
+[B] dodge own=S t1 n_p=1 kappa=0.85: capture 0.000 boundary 0.000 min_d med 3.62 clip 0.175 slack 0.444
+[B] dodge own=S t1 n_p=1 kappa=0.90: capture 0.000 boundary 0.000 min_d med 3.63 clip 0.290 slack 0.579
+[B] dodge own=S t1 n_p=1 kappa=0.95: capture 0.000 boundary 0.000 min_d med 3.65 clip 0.408 slack 0.722
+[B] dodge own=S t1 n_p=1 kappa=1.00: capture 0.000 boundary 0.000 min_d med 3.66 clip 0.533 slack 0.866
+part B done in 51s
+[quad] S|sigma|t1|0.0|assign        win 0.950 own_unint 0.400 G_lost 0.40 S_lost 0.40 bnd 0.020 ff 0.000 dl 0.000 clip 0.050 slack 0.063
+[quad] S|ram|t1|0.0|assign          win 0.960 own_unint 0.510 G_lost 0.51 S_lost 0.51 bnd 0.000 ff 0.010 dl 0.000 clip 0.130 slack 0.150
+[quad] G|ram|t1|0.0|assign          win 0.770 own_unint 0.100 G_lost 1.34 S_lost 1.34 bnd 0.000 ff 0.000 dl 0.000 clip 0.012 slack 0.011
+[quad] G|ram|t0|0.5|assign          win 0.790 own_unint 0.160 G_lost 1.26 S_lost 1.26 bnd 0.000 ff 0.000 dl 0.000 clip 0.001 slack 0.016
+quad validation done in 48s
+== base
+  J(sigma_S*, G_base) = +0.434 +- 0.028, Guard unintended losses 0.020
+    CEM it=0 best=+0.422 mean=+0.282 sd=0.179
+    CEM it=1 best=+0.445 mean=+0.330 sd=0.155
+    CEM it=2 best=+0.406 mean=+0.287 sd=0.121
+    CEM it=3 best=+0.500 mean=+0.370 sd=0.100
+    CEM it=4 best=+0.516 mean=+0.415 sd=0.083
+    CEM it=5 best=+0.523 mean=+0.451 sd=0.079
+  restart 0: search best +0.523, fresh J = +0.439 +- 0.028
+    CEM it=0 best=+0.359 mean=+0.085 sd=0.226
+    CEM it=1 best=+0.359 mean=+0.132 sd=0.194
+    CEM it=2 best=+0.453 mean=+0.254 sd=0.157
+    CEM it=3 best=+0.359 mean=+0.225 sd=0.126
+    CEM it=4 best=+0.414 mean=+0.295 sd=0.098
+    CEM it=5 best=+0.477 mean=+0.380 sd=0.087
+  restart 1: search best +0.477, fresh J = +0.309 +- 0.030
+  BR vs G_base: J = +0.439; params conc=0.90, axis_noise=2.59, elev=0.57, p_feint=0.18, t_feint=0.86, feint_ang=1.10, r_stage=1.80, margin=-0.15, d_evade=1.85, p_ram=0.03, orbit=0.40, p_skirt=0.57, patience=10.30
+== t1|0.25
+  J(sigma_S*, G_0.25) = +0.590 +- 0.025, Guard unintended losses 0.015
+    CEM it=0 best=+0.641 mean=+0.434 sd=0.191
+    CEM it=1 best=+0.672 mean=+0.496 sd=0.169
+    CEM it=2 best=+0.562 mean=+0.463 sd=0.143
+    CEM it=3 best=+0.711 mean=+0.536 sd=0.112
+    CEM it=4 best=+0.719 mean=+0.590 sd=0.095
+    CEM it=5 best=+0.789 mean=+0.663 sd=0.085
+  restart 0: search best +0.789, fresh J = +0.662 +- 0.023
+    CEM it=0 best=+0.438 mean=+0.179 sd=0.220
+    CEM it=1 best=+0.477 mean=+0.243 sd=0.182
+    CEM it=2 best=+0.594 mean=+0.419 sd=0.142
+    CEM it=3 best=+0.555 mean=+0.434 sd=0.107
+    CEM it=4 best=+0.562 mean=+0.467 sd=0.107
+    CEM it=5 best=+0.594 mean=+0.485 sd=0.099
+  restart 1: search best +0.594, fresh J = +0.436 +- 0.028
+  BR vs G_0.25: J = +0.662; params conc=0.82, axis_noise=1.91, elev=0.05, p_feint=0.20, t_feint=0.30, feint_ang=0.94, r_stage=1.80, margin=-0.17, d_evade=1.96, p_ram=0.01, orbit=0.44, p_skirt=0.85, patience=7.25
+  cross: BR_0.25 vs unfiltered G +0.422; BR_base vs G_0.25 +0.541
+== t1|0.5
+  J(sigma_S*, G_0.5) = +0.861 +- 0.016, Guard unintended losses 0.010
+    CEM it=0 best=+0.898 mean=+0.786 sd=0.191
+    CEM it=1 best=+0.922 mean=+0.852 sd=0.142
+    CEM it=2 best=+0.844 mean=+0.793 sd=0.128
+    CEM it=3 best=+0.953 mean=+0.847 sd=0.098
+    CEM it=4 best=+0.938 mean=+0.886 sd=0.091
+    CEM it=5 best=+0.969 mean=+0.921 sd=0.082
+  restart 0: search best +0.969, fresh J = +0.891 +- 0.014
+    CEM it=0 best=+0.781 mean=+0.523 sd=0.215
+    CEM it=1 best=+0.781 mean=+0.560 sd=0.162
+    CEM it=2 best=+0.812 mean=+0.746 sd=0.127
+    CEM it=3 best=+0.844 mean=+0.766 sd=0.103
+    CEM it=4 best=+0.867 mean=+0.807 sd=0.094
+    CEM it=5 best=+0.906 mean=+0.865 sd=0.087
+  restart 1: search best +0.906, fresh J = +0.822 +- 0.018
+  BR vs G_0.5: J = +0.891; params conc=0.65, axis_noise=2.50, elev=0.27, p_feint=0.11, t_feint=2.05, feint_ang=1.27, r_stage=1.85, margin=-0.11, d_evade=2.05, p_ram=0.00, orbit=0.37, p_skirt=0.76, patience=9.00
+  cross: BR_0.5 vs unfiltered G +0.396; BR_base vs G_0.5 +0.877
+exploit done
+== t0|1.0
+  J(sigma_S*, G_1.0) = +0.666 +- 0.023, Guard unintended losses 0.012
+    CEM it=0 best=+0.867 mean=+0.569 sd=0.180
+    CEM it=1 best=+0.883 mean=+0.688 sd=0.138
+    CEM it=2 best=+0.859 mean=+0.667 sd=0.113
+    CEM it=3 best=+0.867 mean=+0.734 sd=0.100
+    CEM it=4 best=+0.883 mean=+0.793 sd=0.092
+    CEM it=5 best=+0.906 mean=+0.848 sd=0.079
+  restart 0: search best +0.906, fresh J = +0.855 +- 0.016
+    CEM it=0 best=+0.578 mean=+0.290 sd=0.219
+    CEM it=1 best=+0.516 mean=+0.345 sd=0.176
+    CEM it=2 best=+0.742 mean=+0.525 sd=0.142
+    CEM it=3 best=+0.625 mean=+0.492 sd=0.114
+    CEM it=4 best=+0.672 mean=+0.550 sd=0.097
+    CEM it=5 best=+0.711 mean=+0.634 sd=0.084
+  restart 1: search best +0.742, fresh J = +0.572 +- 0.026
+  BR vs G_1.0: J = +0.855; params conc=0.74, axis_noise=2.80, elev=0.26, p_feint=0.32, t_feint=1.74, feint_ang=0.91, r_stage=1.80, margin=-0.19, d_evade=1.91, p_ram=0.03, orbit=0.29, p_skirt=0.99, patience=9.79
+  cross: BR_1.0 vs unfiltered G +0.354; BR_base vs G_1.0 +0.652
+exploit done
+saved rammer_vs_unfiltered_guard {'win': 1.0, 't_end': 0.9800000000000008, 'dl': 0.0, 'cbf': 0.7805555555555556, 'dv': 1.6709149020036607, 'bnd_S': 0.0, 'bnd_G': 0.0, 'ff': 0.0, 'G_lost': 1.0, 'S_lost': 1.0, 'G_unint': 1.0, 'S_unint': 1.0, 'both_unint': 1.0, 'G_steps': 0.0, 'G_n_edges': 0.0, 'G_clipped': 0.0, 'G_slack': 0.0, 'G_active': 0.0, 'G_dv_rob': 0.0, 'S_steps': 0.0, 'S_n_edges': 0.0, 'S_clipped': 0.0, 'S_slack': 0.0, 'S_active': 0.0, 'S_dv_rob': 0.0}
+saved rammer_vs_robust_guard {'win': 1.0, 't_end': 0.9000000000000007, 'dl': 0.0, 'cbf': 0.775, 'dv': 5.454735067125068, 'bnd_S': 0.0, 'bnd_G': 0.0, 'ff': 0.0, 'G_lost': 0.0, 'S_lost': 0.0, 'G_unint': 0.0, 'S_unint': 0.0, 'both_unint': 0.0, 'G_steps': 225.0, 'G_n_edges': 540.0, 'G_clipped': 88.0, 'G_slack': 163.0, 'G_active': 225.0, 'G_dv_rob': 1809.1301987561753, 'S_steps': 0.0, 'S_n_edges': 0.0, 'S_clipped': 0.0, 'S_slack': 0.0, 'S_active': 0.0, 'S_dv_rob': 0.0}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/ubuntu/svg_sim/n4_robust/videos.py", line 105, in <module>
+    main()
+  File "/home/ubuntu/svg_sim/n4_robust/videos.py", line 81, in main
+    keys = [k for k in ex if k.split("|")[1] != "base" and "brS" in ex[k]]
+                             ~~~~~~~~~~~~^^^
+IndexError: list index out of range

@@ -1,0 +1,15 @@
+[new_a2_t0.3] cfg={'cbf_brake': True, 'cbf_brake_a': 2.0, 'cbf_brake_tau': 0.3} governor=False: 520 tasks in 268s
+  sigmaS* vs sigmaG*       quad win=0.915 kin win=0.730 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.829 clr_p01=0.54 team_min=0.27 kin_bnd=0.000
+  sigmaS* vs layered       quad win=0.900 kin win=0.895 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.819 clr_p01=0.70 team_min=0.51 kin_bnd=0.000
+  sigmaS* vs coalition     quad win=0.870 kin win=0.865 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.850 clr_p01=0.57 team_min=0.44 kin_bnd=0.000
+  sigmaS* vs interceptor   quad win=0.905 kin win=0.920 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.865 clr_p01=0.70 team_min=0.43 kin_bnd=0.000
+  sigmaS* vs goal_tender   quad win=0.950 kin win=0.870 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.845 clr_p01=0.43 team_min=0.43 kin_bnd=0.000
+  direct_split vs sigmaG*  quad win=0.910 kin win=0.630 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.808 clr_p01=0.70 team_min=0.46 kin_bnd=0.000
+  feint_split vs sigmaG*   quad win=0.830 kin win=0.335 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.775 clr_p01=0.70 team_min=0.47 kin_bnd=0.000
+  bubble_skirt vs sigmaG*  quad win=0.725 kin win=0.365 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.857 clr_p01=0.39 team_min=0.33 kin_bnd=0.000
+  sweeper vs sigmaG*       quad win=0.415 kin win=0.215 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.851 clr_p01=0.37 team_min=0.27 kin_bnd=0.000
+  MAPPO_S vs MAPPO_G       quad win=1.000 kin win=1.000 bnd=0.295 (fl 0.000 wa 0.000 ce 0.295) ff=0.000 dl=0.000 cbf=0.934 clr_p01=0.00 team_min=0.48 kin_bnd=0.000
+  MAPPO_S vs sigmaG*       quad win=0.870 kin win=0.600 bnd=0.065 (fl 0.000 wa 0.000 ce 0.065) ff=0.000 dl=0.000 cbf=0.875 clr_p01=0.00 team_min=0.38 kin_bnd=0.000
+  sigmaS* vs MAPPO_G       quad win=1.000 kin win=1.000 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.882 clr_p01=0.12 team_min=0.53 kin_bnd=0.000
+  sigmaS* vs MAPPO_Gbr     quad win=0.875 kin win=0.855 bnd=0.000 (fl 0.000 wa 0.000 ce 0.000) ff=0.000 dl=0.000 cbf=0.759 clr_p01=0.42 team_min=0.37 kin_bnd=0.000
+done

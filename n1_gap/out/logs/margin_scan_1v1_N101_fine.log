@@ -1,0 +1,9 @@
+{"game": "1v1", "N": 101, "dv": 0.1, "ddc": 0.0, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 3260, "horizon": 11.963302752293247, "wall_s": 10.980487823486328, "frac_V_le_0": 0.8058}
+{"game": "1v1", "N": 101, "dv": 0.2, "ddc": 0.0, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 3900, "horizon": 14.444444444443619, "wall_s": 11.126943111419678, "frac_V_le_0": 0.8284}
+{"game": "1v1", "N": 101, "dv": 0.3, "ddc": 0.0, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 5620, "horizon": 21.009345794389677, "wall_s": 16.504441499710083, "frac_V_le_0": 0.8586}
+{"game": "1v1", "N": 101, "dv": 0.4, "ddc": 0.0, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 6625, "horizon": 24.999999999997108, "wall_s": 19.381094932556152, "frac_V_le_0": 0.985}
+{"game": "1v1", "N": 101, "dv": 0.0, "ddc": 0.025, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 3140, "horizon": 11.41818181818222, "wall_s": 10.4766104221344, "frac_V_le_0": 0.807}
+{"game": "1v1", "N": 101, "dv": 0.0, "ddc": 0.05, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 3520, "horizon": 12.800000000000495, "wall_s": 10.452533721923828, "frac_V_le_0": 0.8356}
+{"game": "1v1", "N": 101, "dv": 0.0, "ddc": 0.075, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 4340, "horizon": 15.781818181818878, "wall_s": 13.01356053352356, "frac_V_le_0": 0.914}
+{"game": "1v1", "N": 101, "dv": 0.0, "ddc": -0.05, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 2540, "horizon": 9.23636363636389, "wall_s": 8.281204223632812, "frac_V_le_0": 0.7664}
+{"game": "1v1", "N": 101, "dv": -0.1, "ddc": 0.0, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 2640, "horizon": 9.513513513513795, "wall_s": 9.206928968429565, "frac_V_le_0": 0.7744}

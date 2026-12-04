@@ -1,0 +1,245 @@
+[A] single|G|t0|open             n=  4000 empty: 0.00:0.000 0.25:0.000 0.50:0.000 0.75:0.000 0.80:0.000 0.85:0.008 0.90:0.033 1.00:0.079
+[A] onpolicy|G|t0|open           n= 83757 empty: 0.00:0.000 0.25:0.000 0.50:0.002 0.75:0.029 0.80:0.044 0.85:0.066 0.90:0.093 1.00:0.151
+[A] onpolicy|G|t0|walls          n= 83757 empty: 0.00:0.000 0.25:0.000 0.50:0.003 0.75:0.034 0.80:0.048 0.85:0.070 0.90:0.097 1.00:0.156
+[A] single|G|t1|open             n=  4000 empty: 0.00:0.023 0.25:0.032 0.50:0.045 0.75:0.084 0.80:0.102 0.85:0.133 0.90:0.150 1.00:0.176
+[A] onpolicy|G|t1|open           n= 83757 empty: 0.00:0.028 0.25:0.041 0.50:0.080 0.75:0.175 0.80:0.214 0.85:0.287 0.90:0.313 1.00:0.371
+[A] onpolicy|G|t1|walls          n= 83757 empty: 0.00:0.028 0.25:0.041 0.50:0.080 0.75:0.176 0.80:0.215 0.85:0.289 0.90:0.314 1.00:0.373
+[A] single|S|t0|open             n=  4000 empty: 0.00:0.000 0.25:0.000 0.50:0.000 0.75:0.000 0.80:0.000 0.85:0.000 0.90:0.000 1.00:0.000
+[A] onpolicy|S|t0|open           n= 35577 empty: 0.00:0.000 0.25:0.002 0.50:0.008 0.75:0.020 0.80:0.024 0.85:0.028 0.90:0.032 1.00:0.051
+[A] onpolicy|S|t0|walls          n= 35577 empty: 0.00:0.000 0.25:0.003 0.50:0.015 0.75:0.041 0.80:0.050 0.85:0.059 0.90:0.070 1.00:0.101
+[A] single|S|t1|open             n=  4000 empty: 0.00:0.023 0.25:0.032 0.50:0.045 0.75:0.084 0.80:0.102 0.85:0.129 0.90:0.142 1.00:0.169
+[A] onpolicy|S|t1|open           n= 35577 empty: 0.00:0.062 0.25:0.080 0.50:0.121 0.75:0.221 0.80:0.262 0.85:0.320 0.90:0.346 1.00:0.409
+[A] onpolicy|S|t1|walls          n= 35577 empty: 0.00:0.063 0.25:0.083 0.50:0.126 0.75:0.231 0.80:0.274 0.85:0.343 0.90:0.373 1.00:0.443
+[A] boundary_h0|G|t0|open        empty: 0.00:0.000 0.25:0.000 0.50:0.000 0.75:0.000 0.80:0.000 0.85:1.000 0.90:1.000 0.95:1.000 1.00:1.000
+[A] boundary_h0|G|t1|open        empty: 0.00:0.003 0.25:0.003 0.50:0.005 0.75:0.013 0.80:0.022 0.85:0.041 0.90:0.048 0.95:0.074 1.00:0.148
+[A] boundary_h0|S|t0|open        empty: 0.00:0.000 0.25:0.000 0.50:0.000 0.75:0.000 0.80:0.000 0.85:0.000 0.90:0.000 0.95:0.000 1.00:0.000
+[A] boundary_h0|S|t1|open        empty: 0.00:0.000 0.25:0.000 0.50:0.000 0.75:0.001 0.80:0.002 0.85:0.003 0.90:0.005 0.95:0.034 1.00:0.112
+[A-check] t0 kappa=0.5: Dykstra empty 0.000 vs SLSQP 0.000, agreement 1.000
+[A-check] t0 kappa=0.9: Dykstra empty 0.067 vs SLSQP 0.067, agreement 1.000
+[A-check] t0 kappa=1.0: Dykstra empty 0.127 vs SLSQP 0.127, agreement 1.000
+[A-check] t1 kappa=0.5: Dykstra empty 0.080 vs SLSQP 0.080, agreement 1.000
+[A-check] t1 kappa=0.9: Dykstra empty 0.277 vs SLSQP 0.277, agreement 1.000
+[A-check] t1 kappa=1.0: Dykstra empty 0.343 vs SLSQP 0.337, agreement 0.993
+part A done in 196s
+[B] open  own=G t0 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 4.02 clip 0.000 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=0.25: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=0.50: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=0.60: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=0.70: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=0.75: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=0.80: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.673 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.515 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.465 slack 0.000
+[B] open  own=G t0 n_p=1 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.445 slack 0.000
+[B] open  own=G t0 n_p=3 kappa=0.00: capture 0.000 boundary 0.000 min_d med 2.99 clip 0.000 slack 0.000
+[B] open  own=G t0 n_p=3 kappa=0.25: capture 0.000 boundary 0.000 min_d med 0.62 clip 0.000 slack 0.000
+[B] open  own=G t0 n_p=3 kappa=0.50: capture 0.000 boundary 0.000 min_d med 0.71 clip 0.000 slack 0.001
+[B] open  own=G t0 n_p=3 kappa=0.60: capture 0.000 boundary 0.000 min_d med 0.75 clip 0.000 slack 0.001
+[B] open  own=G t0 n_p=3 kappa=0.70: capture 0.000 boundary 0.000 min_d med 0.80 clip 0.000 slack 0.001
+[B] open  own=G t0 n_p=3 kappa=0.75: capture 0.000 boundary 0.000 min_d med 0.81 clip 0.000 slack 0.001
+[B] open  own=G t0 n_p=3 kappa=0.80: capture 0.000 boundary 0.000 min_d med 0.84 clip 0.000 slack 0.001
+[B] open  own=G t0 n_p=3 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.454 slack 0.733
+[B] open  own=G t0 n_p=3 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.372 slack 0.561
+[B] open  own=G t0 n_p=3 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.353 slack 0.507
+[B] open  own=G t0 n_p=3 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.351 slack 0.487
+[B] open  own=G t1 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 4.02 clip 0.000 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=0.25: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.310 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=0.50: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.552 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=0.60: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.660 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=0.70: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.783 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=0.75: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.840 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=0.80: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.887 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.926 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.934 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.941 slack 0.000
+[B] open  own=G t1 n_p=1 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.947 slack 0.000
+[B] open  own=G t1 n_p=3 kappa=0.00: capture 0.000 boundary 0.000 min_d med 2.99 clip 0.000 slack 0.000
+[B] open  own=G t1 n_p=3 kappa=0.25: capture 0.700 boundary 0.000 min_d med 0.25 clip 0.118 slack 0.046
+[B] open  own=G t1 n_p=3 kappa=0.50: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.486 slack 0.425
+[B] open  own=G t1 n_p=3 kappa=0.60: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.579 slack 0.584
+[B] open  own=G t1 n_p=3 kappa=0.70: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.681 slack 0.743
+[B] open  own=G t1 n_p=3 kappa=0.75: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.744 slack 0.824
+[B] open  own=G t1 n_p=3 kappa=0.80: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.809 slack 0.901
+[B] open  own=G t1 n_p=3 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.872 slack 0.955
+[B] open  own=G t1 n_p=3 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.887 slack 0.962
+[B] open  own=G t1 n_p=3 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.899 slack 0.966
+[B] open  own=G t1 n_p=3 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.913 slack 0.972
+[B] open  own=S t0 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.86 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=0.25: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=0.50: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=0.60: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=0.70: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=0.75: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=0.80: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=0.85: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=0.90: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=0.95: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=1 kappa=1.00: capture 0.000 boundary 0.000 min_d med 0.60 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=5 kappa=0.00: capture 0.000 boundary 0.000 min_d med 2.73 clip 0.000 slack 0.000
+[B] open  own=S t0 n_p=5 kappa=0.25: capture 0.030 boundary 0.000 min_d med 0.62 clip 0.000 slack 0.004
+[B] open  own=S t0 n_p=5 kappa=0.50: capture 0.120 boundary 0.000 min_d med 0.69 clip 0.000 slack 0.011
+[B] open  own=S t0 n_p=5 kappa=0.60: capture 0.135 boundary 0.000 min_d med 0.72 clip 0.000 slack 0.011
+[B] open  own=S t0 n_p=5 kappa=0.70: capture 0.135 boundary 0.000 min_d med 0.75 clip 0.000 slack 0.012
+[B] open  own=S t0 n_p=5 kappa=0.75: capture 0.155 boundary 0.000 min_d med 0.77 clip 0.000 slack 0.019
+[B] open  own=S t0 n_p=5 kappa=0.80: capture 0.165 boundary 0.000 min_d med 0.78 clip 0.000 slack 0.014
+[B] open  own=S t0 n_p=5 kappa=0.85: capture 0.170 boundary 0.000 min_d med 0.79 clip 0.000 slack 0.014
+[B] open  own=S t0 n_p=5 kappa=0.90: capture 0.175 boundary 0.000 min_d med 0.80 clip 0.000 slack 0.020
+[B] open  own=S t0 n_p=5 kappa=0.95: capture 0.170 boundary 0.000 min_d med 0.82 clip 0.000 slack 0.015
+[B] open  own=S t0 n_p=5 kappa=1.00: capture 0.180 boundary 0.000 min_d med 0.84 clip 0.001 slack 0.016
+[B] open  own=S t1 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.86 clip 0.000 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=0.25: capture 0.000 boundary 0.000 min_d med 0.66 clip 0.000 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=0.50: capture 0.000 boundary 0.000 min_d med 0.99 clip 0.000 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=0.60: capture 0.000 boundary 0.000 min_d med 1.35 clip 0.000 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=0.70: capture 0.000 boundary 0.000 min_d med 2.13 clip 0.000 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=0.75: capture 0.000 boundary 0.000 min_d med 2.68 clip 0.000 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=0.80: capture 0.000 boundary 0.000 min_d med 3.14 clip 0.015 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=0.85: capture 0.000 boundary 0.000 min_d med 3.52 clip 0.268 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=0.90: capture 0.000 boundary 0.000 min_d med 3.57 clip 0.356 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=0.95: capture 0.000 boundary 0.000 min_d med 3.61 clip 0.449 slack 0.000
+[B] open  own=S t1 n_p=1 kappa=1.00: capture 0.000 boundary 0.000 min_d med 3.65 clip 0.550 slack 0.000
+[B] open  own=S t1 n_p=5 kappa=0.00: capture 0.000 boundary 0.000 min_d med 2.73 clip 0.000 slack 0.000
+[B] open  own=S t1 n_p=5 kappa=0.25: capture 0.040 boundary 0.000 min_d med 0.60 clip 0.003 slack 0.029
+[B] open  own=S t1 n_p=5 kappa=0.50: capture 0.040 boundary 0.000 min_d med 0.96 clip 0.004 slack 0.021
+[B] open  own=S t1 n_p=5 kappa=0.60: capture 0.050 boundary 0.000 min_d med 1.30 clip 0.005 slack 0.026
+[B] open  own=S t1 n_p=5 kappa=0.70: capture 0.045 boundary 0.000 min_d med 1.75 clip 0.006 slack 0.036
+[B] open  own=S t1 n_p=5 kappa=0.75: capture 0.030 boundary 0.000 min_d med 1.94 clip 0.013 slack 0.042
+[B] open  own=S t1 n_p=5 kappa=0.80: capture 0.025 boundary 0.000 min_d med 2.09 clip 0.053 slack 0.055
+[B] open  own=S t1 n_p=5 kappa=0.85: capture 0.030 boundary 0.000 min_d med 2.10 clip 0.384 slack 0.092
+[B] open  own=S t1 n_p=5 kappa=0.90: capture 0.030 boundary 0.000 min_d med 2.08 clip 0.483 slack 0.100
+[B] open  own=S t1 n_p=5 kappa=0.95: capture 0.030 boundary 0.000 min_d med 2.05 clip 0.590 slack 0.106
+[B] open  own=S t1 n_p=5 kappa=1.00: capture 0.035 boundary 0.000 min_d med 2.03 clip 0.705 slack 0.113
+[B] arena own=G t0 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.38 clip 0.000 slack 0.000
+[B] arena own=G t0 n_p=1 kappa=0.25: capture 0.410 boundary 0.000 min_d med 0.47 clip 0.032 slack 0.130
+[B] arena own=G t0 n_p=1 kappa=0.50: capture 0.925 boundary 0.000 min_d med 0.25 clip 0.120 slack 0.247
+[B] arena own=G t0 n_p=1 kappa=0.60: capture 0.995 boundary 0.000 min_d med 0.25 clip 0.192 slack 0.309
+[B] arena own=G t0 n_p=1 kappa=0.70: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.249 slack 0.351
+[B] arena own=G t0 n_p=1 kappa=0.75: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.272 slack 0.358
+[B] arena own=G t0 n_p=1 kappa=0.80: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.290 slack 0.364
+[B] arena own=G t0 n_p=1 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.312 slack 0.373
+[B] arena own=G t0 n_p=1 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.338 slack 0.380
+[B] arena own=G t0 n_p=1 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.360 slack 0.387
+[B] arena own=G t0 n_p=1 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.379 slack 0.393
+[B] arena own=G t0 n_p=3 kappa=0.00: capture 0.000 boundary 0.000 min_d med 2.66 clip 0.000 slack 0.000
+[B] arena own=G t0 n_p=3 kappa=0.25: capture 0.675 boundary 0.000 min_d med 0.25 clip 0.045 slack 0.192
+[B] arena own=G t0 n_p=3 kappa=0.50: capture 0.975 boundary 0.000 min_d med 0.25 clip 0.132 slack 0.361
+[B] arena own=G t0 n_p=3 kappa=0.60: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.190 slack 0.444
+[B] arena own=G t0 n_p=3 kappa=0.70: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.234 slack 0.481
+[B] arena own=G t0 n_p=3 kappa=0.75: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.262 slack 0.487
+[B] arena own=G t0 n_p=3 kappa=0.80: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.291 slack 0.496
+[B] arena own=G t0 n_p=3 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.311 slack 0.507
+[B] arena own=G t0 n_p=3 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.335 slack 0.522
+[B] arena own=G t0 n_p=3 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.358 slack 0.537
+[B] arena own=G t0 n_p=3 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.383 slack 0.554
+[B] arena own=G t1 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.38 clip 0.000 slack 0.000
+[B] arena own=G t1 n_p=1 kappa=0.25: capture 0.985 boundary 0.000 min_d med 0.25 clip 0.251 slack 0.215
+[B] arena own=G t1 n_p=1 kappa=0.50: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.466 slack 0.430
+[B] arena own=G t1 n_p=1 kappa=0.60: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.560 slack 0.525
+[B] arena own=G t1 n_p=1 kappa=0.70: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.664 slack 0.613
+[B] arena own=G t1 n_p=1 kappa=0.75: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.721 slack 0.649
+[B] arena own=G t1 n_p=1 kappa=0.80: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.778 slack 0.691
+[B] arena own=G t1 n_p=1 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.836 slack 0.735
+[B] arena own=G t1 n_p=1 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.850 slack 0.739
+[B] arena own=G t1 n_p=1 kappa=0.95: capture 0.995 boundary 0.000 min_d med 0.24 clip 0.857 slack 0.739
+[B] arena own=G t1 n_p=1 kappa=1.00: capture 0.985 boundary 0.000 min_d med 0.24 clip 0.873 slack 0.756
+[B] arena own=G t1 n_p=3 kappa=0.00: capture 0.000 boundary 0.000 min_d med 2.66 clip 0.000 slack 0.000
+[B] arena own=G t1 n_p=3 kappa=0.25: capture 0.865 boundary 0.000 min_d med 0.25 clip 0.138 slack 0.170
+[B] arena own=G t1 n_p=3 kappa=0.50: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.433 slack 0.524
+[B] arena own=G t1 n_p=3 kappa=0.60: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.532 slack 0.635
+[B] arena own=G t1 n_p=3 kappa=0.70: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.637 slack 0.738
+[B] arena own=G t1 n_p=3 kappa=0.75: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.695 slack 0.786
+[B] arena own=G t1 n_p=3 kappa=0.80: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.770 slack 0.841
+[B] arena own=G t1 n_p=3 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.837 slack 0.885
+[B] arena own=G t1 n_p=3 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.857 slack 0.893
+[B] arena own=G t1 n_p=3 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.874 slack 0.902
+[B] arena own=G t1 n_p=3 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.890 slack 0.911
+[B] arena own=S t0 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.37 clip 0.000 slack 0.000
+[B] arena own=S t0 n_p=1 kappa=0.25: capture 0.345 boundary 0.000 min_d med 0.50 clip 0.024 slack 0.113
+[B] arena own=S t0 n_p=1 kappa=0.50: capture 0.780 boundary 0.000 min_d med 0.25 clip 0.074 slack 0.195
+[B] arena own=S t0 n_p=1 kappa=0.60: capture 0.905 boundary 0.000 min_d med 0.25 clip 0.111 slack 0.251
+[B] arena own=S t0 n_p=1 kappa=0.70: capture 0.970 boundary 0.000 min_d med 0.25 clip 0.158 slack 0.302
+[B] arena own=S t0 n_p=1 kappa=0.75: capture 0.990 boundary 0.000 min_d med 0.25 clip 0.190 slack 0.331
+[B] arena own=S t0 n_p=1 kappa=0.80: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.214 slack 0.349
+[B] arena own=S t0 n_p=1 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.234 slack 0.365
+[B] arena own=S t0 n_p=1 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.253 slack 0.374
+[B] arena own=S t0 n_p=1 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.266 slack 0.380
+[B] arena own=S t0 n_p=1 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.282 slack 0.390
+[B] arena own=S t0 n_p=5 kappa=0.00: capture 0.000 boundary 0.000 min_d med 2.40 clip 0.000 slack 0.000
+[B] arena own=S t0 n_p=5 kappa=0.25: capture 0.685 boundary 0.000 min_d med 0.25 clip 0.031 slack 0.201
+[B] arena own=S t0 n_p=5 kappa=0.50: capture 0.965 boundary 0.000 min_d med 0.25 clip 0.077 slack 0.373
+[B] arena own=S t0 n_p=5 kappa=0.60: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.101 slack 0.460
+[B] arena own=S t0 n_p=5 kappa=0.70: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.126 slack 0.512
+[B] arena own=S t0 n_p=5 kappa=0.75: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.133 slack 0.531
+[B] arena own=S t0 n_p=5 kappa=0.80: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.140 slack 0.560
+[B] arena own=S t0 n_p=5 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.154 slack 0.575
+[B] arena own=S t0 n_p=5 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.165 slack 0.582
+[B] arena own=S t0 n_p=5 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.191 slack 0.598
+[B] arena own=S t0 n_p=5 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.213 slack 0.610
+[B] arena own=S t1 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.37 clip 0.000 slack 0.000
+[B] arena own=S t1 n_p=1 kappa=0.25: capture 0.745 boundary 0.000 min_d med 0.25 clip 0.137 slack 0.162
+[B] arena own=S t1 n_p=1 kappa=0.50: capture 0.985 boundary 0.000 min_d med 0.25 clip 0.344 slack 0.417
+[B] arena own=S t1 n_p=1 kappa=0.60: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.444 slack 0.517
+[B] arena own=S t1 n_p=1 kappa=0.70: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.568 slack 0.630
+[B] arena own=S t1 n_p=1 kappa=0.75: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.650 slack 0.691
+[B] arena own=S t1 n_p=1 kappa=0.80: capture 0.995 boundary 0.000 min_d med 0.25 clip 0.742 slack 0.742
+[B] arena own=S t1 n_p=1 kappa=0.85: capture 0.990 boundary 0.000 min_d med 0.25 clip 0.831 slack 0.774
+[B] arena own=S t1 n_p=1 kappa=0.90: capture 0.990 boundary 0.000 min_d med 0.24 clip 0.849 slack 0.785
+[B] arena own=S t1 n_p=1 kappa=0.95: capture 0.990 boundary 0.000 min_d med 0.25 clip 0.864 slack 0.795
+[B] arena own=S t1 n_p=1 kappa=1.00: capture 0.990 boundary 0.000 min_d med 0.24 clip 0.877 slack 0.806
+[B] arena own=S t1 n_p=5 kappa=0.00: capture 0.000 boundary 0.000 min_d med 2.40 clip 0.000 slack 0.000
+[B] arena own=S t1 n_p=5 kappa=0.25: capture 0.745 boundary 0.000 min_d med 0.25 clip 0.125 slack 0.237
+[B] arena own=S t1 n_p=5 kappa=0.50: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.389 slack 0.660
+[B] arena own=S t1 n_p=5 kappa=0.60: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.482 slack 0.752
+[B] arena own=S t1 n_p=5 kappa=0.70: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.599 slack 0.836
+[B] arena own=S t1 n_p=5 kappa=0.75: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.656 slack 0.884
+[B] arena own=S t1 n_p=5 kappa=0.80: capture 1.000 boundary 0.000 min_d med 0.24 clip 0.740 slack 0.923
+[B] arena own=S t1 n_p=5 kappa=0.85: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.826 slack 0.951
+[B] arena own=S t1 n_p=5 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.849 slack 0.952
+[B] arena own=S t1 n_p=5 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.869 slack 0.961
+[B] arena own=S t1 n_p=5 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.887 slack 0.964
+part B done in 253s
+[B] dodge own=G t0 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 4.02 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.25: capture 0.000 boundary 0.000 min_d med 0.69 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.50: capture 0.000 boundary 0.000 min_d med 0.67 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.60: capture 0.000 boundary 0.000 min_d med 0.65 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.70: capture 0.000 boundary 0.000 min_d med 0.63 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.75: capture 0.000 boundary 0.000 min_d med 0.62 clip 0.000 slack 0.000
+[B] dodge own=G t0 n_p=1 kappa=0.80: capture 0.000 boundary 0.000 min_d med 0.55 clip 0.633 slack 0.870
+[B] dodge own=G t0 n_p=1 kappa=0.85: capture 0.000 boundary 0.000 min_d med 0.52 clip 0.123 slack 0.212
+[B] dodge own=G t0 n_p=1 kappa=0.90: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.287 slack 0.345
+[B] dodge own=G t0 n_p=1 kappa=0.95: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.295 slack 0.346
+[B] dodge own=G t0 n_p=1 kappa=1.00: capture 1.000 boundary 0.000 min_d med 0.25 clip 0.308 slack 0.355
+[B] dodge own=G t1 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 4.02 clip 0.000 slack 0.000
+[B] dodge own=G t1 n_p=1 kappa=0.25: capture 0.005 boundary 0.000 min_d med 0.60 clip 0.004 slack 0.007
+[B] dodge own=G t1 n_p=1 kappa=0.50: capture 0.015 boundary 0.000 min_d med 0.60 clip 0.096 slack 0.176
+[B] dodge own=G t1 n_p=1 kappa=0.60: capture 0.005 boundary 0.000 min_d med 0.47 clip 0.230 slack 0.264
+[B] dodge own=G t1 n_p=1 kappa=0.70: capture 0.650 boundary 0.000 min_d med 0.25 clip 0.482 slack 0.575
+[B] dodge own=G t1 n_p=1 kappa=0.75: capture 0.990 boundary 0.000 min_d med 0.25 clip 0.763 slack 0.800
+[B] dodge own=G t1 n_p=1 kappa=0.80: capture 0.995 boundary 0.000 min_d med 0.25 clip 0.865 slack 0.882
+[B] dodge own=G t1 n_p=1 kappa=0.85: capture 0.990 boundary 0.000 min_d med 0.25 clip 0.914 slack 0.923
+[B] dodge own=G t1 n_p=1 kappa=0.90: capture 0.985 boundary 0.000 min_d med 0.25 clip 0.917 slack 0.926
+[B] dodge own=G t1 n_p=1 kappa=0.95: capture 0.985 boundary 0.000 min_d med 0.25 clip 0.922 slack 0.931
+[B] dodge own=G t1 n_p=1 kappa=1.00: capture 0.975 boundary 0.000 min_d med 0.25 clip 0.926 slack 0.933
+[B] dodge own=S t0 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.86 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.25: capture 0.000 boundary 0.000 min_d med 0.72 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.50: capture 0.000 boundary 0.000 min_d med 0.71 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.60: capture 0.000 boundary 0.000 min_d med 0.70 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.70: capture 0.000 boundary 0.000 min_d med 0.69 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.75: capture 0.000 boundary 0.000 min_d med 0.69 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.80: capture 0.000 boundary 0.000 min_d med 0.68 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.85: capture 0.000 boundary 0.000 min_d med 0.68 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.90: capture 0.000 boundary 0.000 min_d med 0.67 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=0.95: capture 0.000 boundary 0.000 min_d med 0.66 clip 0.000 slack 0.000
+[B] dodge own=S t0 n_p=1 kappa=1.00: capture 0.000 boundary 0.000 min_d med 0.65 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.00: capture 0.000 boundary 0.000 min_d med 3.86 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.25: capture 0.000 boundary 0.000 min_d med 2.58 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.50: capture 0.000 boundary 0.000 min_d med 1.82 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.60: capture 0.000 boundary 0.000 min_d med 1.73 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.70: capture 0.000 boundary 0.000 min_d med 1.54 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.75: capture 0.000 boundary 0.000 min_d med 1.58 clip 0.000 slack 0.000
+[B] dodge own=S t1 n_p=1 kappa=0.80: capture 0.000 boundary 0.000 min_d med 3.27 clip 0.000 slack 0.001
+[B] dodge own=S t1 n_p=1 kappa=0.85: capture 0.000 boundary 0.000 min_d med 3.62 clip 0.175 slack 0.444
+[B] dodge own=S t1 n_p=1 kappa=0.90: capture 0.000 boundary 0.000 min_d med 3.63 clip 0.290 slack 0.579
+[B] dodge own=S t1 n_p=1 kappa=0.95: capture 0.000 boundary 0.000 min_d med 3.65 clip 0.408 slack 0.722
+[B] dodge own=S t1 n_p=1 kappa=1.00: capture 0.000 boundary 0.000 min_d med 3.66 clip 0.533 slack 0.866
+part B done in 51s

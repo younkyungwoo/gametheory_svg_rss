@@ -1,0 +1,2158 @@
+{
+ "brake": {
+  "new_a2_t0.3": {
+   "cfg": {
+    "cbf_brake": true,
+    "cbf_brake_a": 2.0,
+    "cbf_brake_tau": 0.3
+   },
+   "governor": false,
+   "plant": "quad"
+  }
+ },
+ "new_a2_t0.3": {
+  "sigmaS* vs sigmaG*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.915,
+    "exchanges_per_match": 0.895,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8288080734797436,
+    "guard_depth_m": 2.0094271230959286,
+    "intercept_headon_frac": 0.8379888268156425,
+    "intercept_pair_frac": 0.22346368715083798,
+    "guard_lost_critical_frac": 0.664804469273743,
+    "guard_lost_redundant_frac": 0.8547486033519553,
+    "striker_initiated_ram_frac": 0.01675977653631285,
+    "intercept_dist_port_m": 2.0802159337235224,
+    "entry_axis_entropy": 0.7408833290232147,
+    "entry_daz_std_rad": 0.92738895487448,
+    "feint_used": 0.034999999999999996,
+    "mean_t_end": 1.887100000000031,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.5391633103816575,
+    "min_clearance_p05": 0.7008027495958797,
+    "min_clearance_median": 0.8049753391147103,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.2721964089487456,
+    "min_team_dist_p01": 0.4376340608227489,
+    "min_team_dist_median": 0.8488798240021893
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.73,
+    "exchanges_per_match": 1.705,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8013688919638604,
+    "guard_depth_m": 1.8942164812184301,
+    "intercept_headon_frac": 0.8913043478260869,
+    "intercept_pair_frac": 0.16666666666666666,
+    "guard_lost_critical_frac": 0.5688405797101449,
+    "guard_lost_redundant_frac": 0.8659420289855072,
+    "striker_initiated_ram_frac": 0.010869565217391304,
+    "intercept_dist_port_m": 2.1556616954942975,
+    "entry_axis_entropy": 0.6287287397496684,
+    "entry_daz_std_rad": 0.6954143194842894,
+    "feint_used": 0.05500000000000001,
+    "mean_t_end": 2.460799999999894,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.700811694828787,
+    "min_clearance_p05": 0.7099535874911573,
+    "min_clearance_median": 0.8192978595894878,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.4890492104006054,
+    "min_team_dist_p01": 0.49814871195361626,
+    "min_team_dist_median": 0.8442538316001393
+   }
+  },
+  "sigmaS* vs layered": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.9,
+    "exchanges_per_match": 0.92,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8192810520719368,
+    "guard_depth_m": 2.066755506448464,
+    "intercept_headon_frac": 0.9130434782608695,
+    "intercept_pair_frac": 0.059782608695652176,
+    "guard_lost_critical_frac": 0.9347826086956522,
+    "guard_lost_redundant_frac": 0.06521739130434782,
+    "striker_initiated_ram_frac": 0.016304347826086956,
+    "intercept_dist_port_m": 2.271056338224792,
+    "entry_axis_entropy": 0.7392747398634117,
+    "entry_daz_std_rad": 0.8717301706878117,
+    "feint_used": 0.023333333333333334,
+    "mean_t_end": 1.1741999999999986,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.7001973716110924,
+    "min_clearance_p05": 0.7058456407745425,
+    "min_clearance_median": 0.8174229509771513,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.5051194636340762,
+    "min_team_dist_p01": 0.5266763356073866,
+    "min_team_dist_median": 0.9276236610338215
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.895,
+    "exchanges_per_match": 1.215,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.7876230563203623,
+    "guard_depth_m": 2.0314451986435107,
+    "intercept_headon_frac": 0.8863636363636364,
+    "intercept_pair_frac": 0.04090909090909091,
+    "guard_lost_critical_frac": 0.9090909090909091,
+    "guard_lost_redundant_frac": 0.09090909090909091,
+    "striker_initiated_ram_frac": 0.004545454545454545,
+    "intercept_dist_port_m": 2.3538028297718143,
+    "entry_axis_entropy": 0.7272751833022976,
+    "entry_daz_std_rad": 0.8572010353420508,
+    "feint_used": 0.04833333333333333,
+    "mean_t_end": 1.141599999999999,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.700811694828787,
+    "min_clearance_p05": 0.7064831370964522,
+    "min_clearance_median": 0.8192978595894878,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.5687585439433964,
+    "min_team_dist_p01": 0.59758179325585,
+    "min_team_dist_median": 0.9760310106251897
+   }
+  },
+  "sigmaS* vs coalition": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.87,
+    "exchanges_per_match": 1.09,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8499962188611516,
+    "guard_depth_m": 2.1389439380593886,
+    "intercept_headon_frac": 0.8807339449541285,
+    "intercept_pair_frac": 0.11009174311926606,
+    "guard_lost_critical_frac": 0.7201834862385321,
+    "guard_lost_redundant_frac": 0.9357798165137615,
+    "striker_initiated_ram_frac": 0.01834862385321101,
+    "intercept_dist_port_m": 2.3216855212647958,
+    "entry_axis_entropy": 0.7614489186660679,
+    "entry_daz_std_rad": 0.9276384772732092,
+    "feint_used": 0.021666666666666667,
+    "mean_t_end": 1.2420999999999933,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.5715194433584267,
+    "min_clearance_p05": 0.7040656546689105,
+    "min_clearance_median": 0.8185166943320765,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.4426368067340296,
+    "min_team_dist_p01": 0.5157657911866059,
+    "min_team_dist_median": 0.9053234970395411
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.865,
+    "exchanges_per_match": 1.47,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8571842095804454,
+    "guard_depth_m": 2.1101973907950753,
+    "intercept_headon_frac": 0.8367346938775511,
+    "intercept_pair_frac": 0.11836734693877551,
+    "guard_lost_critical_frac": 0.6122448979591837,
+    "guard_lost_redundant_frac": 0.9387755102040817,
+    "striker_initiated_ram_frac": 0.004081632653061225,
+    "intercept_dist_port_m": 2.4866005385740886,
+    "entry_axis_entropy": 0.7460426364297766,
+    "entry_daz_std_rad": 0.9023576975657052,
+    "feint_used": 0.04833333333333333,
+    "mean_t_end": 1.292199999999996,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.7002543602113979,
+    "min_clearance_p05": 0.703694850194022,
+    "min_clearance_median": 0.8174229509771513,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.4698060672000554,
+    "min_team_dist_p01": 0.5418775555924195,
+    "min_team_dist_median": 0.9307979483434048
+   }
+  },
+  "sigmaS* vs interceptor": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.905,
+    "exchanges_per_match": 1.105,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8654977363413326,
+    "guard_depth_m": 2.2796336483072333,
+    "intercept_headon_frac": 0.918552036199095,
+    "intercept_pair_frac": 0.07239819004524888,
+    "guard_lost_critical_frac": 0.45248868778280543,
+    "guard_lost_redundant_frac": 0.7239819004524887,
+    "striker_initiated_ram_frac": 0.02262443438914027,
+    "intercept_dist_port_m": 2.6020786537306058,
+    "entry_axis_entropy": 0.666892107554775,
+    "entry_daz_std_rad": 0.7949901501990684,
+    "feint_used": 0.016666666666666666,
+    "mean_t_end": 1.1209999999999993,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.7000656423538669,
+    "min_clearance_p05": 0.7058456407745425,
+    "min_clearance_median": 0.8180533440896429,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.4260347120575869,
+    "min_team_dist_p01": 0.5053508713469951,
+    "min_team_dist_median": 0.9701879671275652
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.92,
+    "exchanges_per_match": 1.135,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8919582637299787,
+    "guard_depth_m": 2.219685145354182,
+    "intercept_headon_frac": 0.9054726368159204,
+    "intercept_pair_frac": 0.0945273631840796,
+    "guard_lost_critical_frac": 0.4427860696517413,
+    "guard_lost_redundant_frac": 0.7313432835820896,
+    "striker_initiated_ram_frac": 0.004975124378109453,
+    "intercept_dist_port_m": 2.7739914446301883,
+    "entry_axis_entropy": 0.6150452280194741,
+    "entry_daz_std_rad": 0.674140706184783,
+    "feint_used": 0.034999999999999996,
+    "mean_t_end": 1.0486999999999995,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.697917785695855,
+    "min_clearance_p05": 0.7050402475466413,
+    "min_clearance_median": 0.816426981192024,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.48370642878077125,
+    "min_team_dist_p01": 0.5857951104717536,
+    "min_team_dist_median": 0.9715361006665539
+   }
+  },
+  "sigmaS* vs goal_tender": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.95,
+    "exchanges_per_match": 0.625,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8450112794072713,
+    "guard_depth_m": 1.7902581878505435,
+    "intercept_headon_frac": 0.76,
+    "intercept_pair_frac": 0.176,
+    "guard_lost_critical_frac": 0.72,
+    "guard_lost_redundant_frac": 0.912,
+    "striker_initiated_ram_frac": 0.024,
+    "intercept_dist_port_m": 1.937561973482664,
+    "entry_axis_entropy": 0.84367613305344,
+    "entry_daz_std_rad": 1.1553579496825679,
+    "feint_used": 0.03833333333333333,
+    "mean_t_end": 1.5729999999999946,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.4313853080788495,
+    "min_clearance_p05": 0.700579093981362,
+    "min_clearance_median": 0.8049753391147103,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.4278648839263679,
+    "min_team_dist_p01": 0.4390243483614002,
+    "min_team_dist_median": 0.7377648768940204
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.87,
+    "exchanges_per_match": 1.33,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8678620399887681,
+    "guard_depth_m": 1.7469161015320622,
+    "intercept_headon_frac": 0.8272251308900523,
+    "intercept_pair_frac": 0.21465968586387435,
+    "guard_lost_critical_frac": 0.743455497382199,
+    "guard_lost_redundant_frac": 0.9424083769633508,
+    "striker_initiated_ram_frac": 0.005235602094240838,
+    "intercept_dist_port_m": 1.8037771754736518,
+    "entry_axis_entropy": 0.8115998923063583,
+    "entry_daz_std_rad": 1.1397052528804101,
+    "feint_used": 0.06166666666666667,
+    "mean_t_end": 2.360199999999919,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.6657945261128279,
+    "min_clearance_p05": 0.7020052440766198,
+    "min_clearance_median": 0.8019529972860608,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.44910859422903543,
+    "min_team_dist_p01": 0.49318974754413386,
+    "min_team_dist_median": 0.7691027089872611
+   }
+  },
+  "direct_split vs sigmaG*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.91,
+    "exchanges_per_match": 0.93,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8081824570475616,
+    "guard_depth_m": 2.118918998546137,
+    "intercept_headon_frac": 0.978494623655914,
+    "intercept_pair_frac": 0.11827956989247312,
+    "guard_lost_critical_frac": 0.5806451612903226,
+    "guard_lost_redundant_frac": 0.8279569892473119,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.2531242516723586,
+    "entry_axis_entropy": 0.3326807779903635,
+    "entry_daz_std_rad": 0.20081374552989648,
+    "feint_used": 0.0,
+    "mean_t_end": 0.9114000000000005,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.700811694828787,
+    "min_clearance_p05": 0.7099535874911573,
+    "min_clearance_median": 0.8235183694284336,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.4560394751562246,
+    "min_team_dist_p01": 0.5138896752289456,
+    "min_team_dist_median": 0.895842297018495
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.63,
+    "exchanges_per_match": 2.04,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8326063386335427,
+    "guard_depth_m": 2.0238411052287084,
+    "intercept_headon_frac": 0.9828080229226361,
+    "intercept_pair_frac": 0.14613180515759314,
+    "guard_lost_critical_frac": 0.5530085959885387,
+    "guard_lost_redundant_frac": 0.9025787965616046,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.127973371144796,
+    "entry_axis_entropy": 0.332960540029058,
+    "entry_daz_std_rad": 0.17541621861078108,
+    "feint_used": 0.0,
+    "mean_t_end": 0.8547000000000006,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.700811694828787,
+    "min_clearance_p05": 0.7099535874911573,
+    "min_clearance_median": 0.8235183694284336,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.5262995602871218,
+    "min_team_dist_p01": 0.5816772506479808,
+    "min_team_dist_median": 0.9237242765403012
+   }
+  },
+  "feint_split vs sigmaG*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.83,
+    "exchanges_per_match": 1.245,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.7754246197344552,
+    "guard_depth_m": 2.0415681799083245,
+    "intercept_headon_frac": 0.9076305220883534,
+    "intercept_pair_frac": 0.18072289156626506,
+    "guard_lost_critical_frac": 0.5823293172690763,
+    "guard_lost_redundant_frac": 0.8232931726907631,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.2938686648344784,
+    "entry_axis_entropy": 0.5858232487608797,
+    "entry_daz_std_rad": 0.6281723984229807,
+    "feint_used": 0.8566666666666665,
+    "mean_t_end": 1.2586000000000008,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.7005880590477377,
+    "min_clearance_p05": 0.7064831370964522,
+    "min_clearance_median": 0.8235183694284336,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.47165419596108826,
+    "min_team_dist_p01": 0.5175397758979576,
+    "min_team_dist_median": 0.8395194036427311
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.335,
+    "exchanges_per_match": 2.46,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.7614663900005763,
+    "guard_depth_m": 1.9597255209036029,
+    "intercept_headon_frac": 0.9138321995464853,
+    "intercept_pair_frac": 0.16326530612244897,
+    "guard_lost_critical_frac": 0.5986394557823129,
+    "guard_lost_redundant_frac": 0.9115646258503401,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.32751750275429,
+    "entry_axis_entropy": 0.47441309454840236,
+    "entry_daz_std_rad": 0.44496980841515005,
+    "feint_used": 0.8983333333333332,
+    "mean_t_end": 1.1056000000000008,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.700811694828787,
+    "min_clearance_p05": 0.7099535874911573,
+    "min_clearance_median": 0.8235183694284336,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.4399915377330894,
+    "min_team_dist_p01": 0.4531851011097456,
+    "min_team_dist_median": 0.8621359436717162
+   }
+  },
+  "bubble_skirt vs sigmaG*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.725,
+    "exchanges_per_match": 1.495,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8568328430409741,
+    "guard_depth_m": 1.9828801410433083,
+    "intercept_headon_frac": 0.7993311036789298,
+    "intercept_pair_frac": 0.34448160535117056,
+    "guard_lost_critical_frac": 0.6421404682274248,
+    "guard_lost_redundant_frac": 0.8695652173913043,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.210006226704979,
+    "entry_axis_entropy": 0.9894378353126824,
+    "entry_daz_std_rad": 1.7390613662851169,
+    "feint_used": 0.295,
+    "mean_t_end": 3.402399999999841,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.3940057730413793,
+    "min_clearance_p05": 0.5042105446915212,
+    "min_clearance_median": 0.7464610358100074,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.33494901386171083,
+    "min_team_dist_p01": 0.3749864738718425,
+    "min_team_dist_median": 0.5977700842095619
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.365,
+    "exchanges_per_match": 2.555,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8552992566710037,
+    "guard_depth_m": 1.9640778512556987,
+    "intercept_headon_frac": 0.9045553145336226,
+    "intercept_pair_frac": 0.38177874186550975,
+    "guard_lost_critical_frac": 0.648590021691974,
+    "guard_lost_redundant_frac": 0.8633405639913232,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.3258988785275707,
+    "entry_axis_entropy": 0.9859228211576955,
+    "entry_daz_std_rad": 1.6191216139379665,
+    "feint_used": 0.2933333333333333,
+    "mean_t_end": 3.3487000000000022,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.42636067712853615,
+    "min_clearance_p05": 0.6134478104338836,
+    "min_clearance_median": 0.7691218444972105,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.4184060425021145,
+    "min_team_dist_p01": 0.4654589834658871,
+    "min_team_dist_median": 0.59755938911584
+   }
+  },
+  "sweeper vs sigmaG*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.415,
+    "exchanges_per_match": 2.26,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8505358955452111,
+    "guard_depth_m": 1.885452868460482,
+    "intercept_headon_frac": 0.8185840707964602,
+    "intercept_pair_frac": 0.35398230088495575,
+    "guard_lost_critical_frac": 0.7367256637168141,
+    "guard_lost_redundant_frac": 0.8628318584070797,
+    "striker_initiated_ram_frac": 0.3805309734513274,
+    "intercept_dist_port_m": 2.235760298588703,
+    "entry_axis_entropy": 0.9428685703980418,
+    "entry_daz_std_rad": 1.6189597877483617,
+    "feint_used": 0.195,
+    "mean_t_end": 4.453999999999725,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.3731843575476878,
+    "min_clearance_p05": 0.4841098918109786,
+    "min_clearance_median": 0.7674460521261799,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.26945361303935694,
+    "min_team_dist_p01": 0.3952939287283524,
+    "min_team_dist_median": 0.5643850925876728
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.215,
+    "exchanges_per_match": 2.76,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8454121761382426,
+    "guard_depth_m": 1.8906877945576375,
+    "intercept_headon_frac": 0.8619402985074627,
+    "intercept_pair_frac": 0.44216417910447764,
+    "guard_lost_critical_frac": 0.6809701492537313,
+    "guard_lost_redundant_frac": 0.9011194029850746,
+    "striker_initiated_ram_frac": 0.27798507462686567,
+    "intercept_dist_port_m": 2.189353916814724,
+    "entry_axis_entropy": 0.9500657714652965,
+    "entry_daz_std_rad": 1.6590576082550568,
+    "feint_used": 0.2,
+    "mean_t_end": 5.154399999999855,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.48062008926018895,
+    "min_clearance_p05": 0.6627553406907156,
+    "min_clearance_median": 0.7848007192758453,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.443287368726094,
+    "min_team_dist_p01": 0.46925564100926154,
+    "min_team_dist_median": 0.5646770838945263
+   }
+  },
+  "MAPPO_S vs MAPPO_G": {
+   "quad": {
+    "n": 200,
+    "striker_win": 1.0,
+    "exchanges_per_match": 0.045,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.295,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.9343815377968274,
+    "guard_depth_m": 2.7612306563393667,
+    "intercept_headon_frac": 1.0,
+    "intercept_pair_frac": 0.0,
+    "guard_lost_critical_frac": 0.0,
+    "guard_lost_redundant_frac": 0.0,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.258437857266204,
+    "entry_axis_entropy": 0.6698603099637754,
+    "entry_daz_std_rad": 0.7830978912778273,
+    "feint_used": 0.0,
+    "mean_t_end": 1.2213999999999967,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.295,
+    "matches_with_exit": 0.21,
+    "min_clearance_p01": 0.0011850253987988246,
+    "min_clearance_p05": 0.004018098036054996,
+    "min_clearance_median": 0.42062599199698125,
+    "near_exits_lt_0p1": 0.25,
+    "min_team_dist_min": 0.47910955980176423,
+    "min_team_dist_p01": 0.5756290275919346,
+    "min_team_dist_median": 1.0110579181815709
+   },
+   "quad_exit_list": [
+    {
+     "env": 4,
+     "i": 3,
+     "t": 1.264000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -1.1281093364331898,
+      -0.9051727901701353,
+      4.9937837016021165
+     ],
+     "vel_pre": [
+      -1.743912865869731,
+      0.07580259640253907,
+      2.7106724849333785
+     ],
+     "seed": 901000
+    },
+    {
+     "env": 6,
+     "i": 4,
+     "t": 1.256000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.3724435002017134,
+      1.3762235449339815,
+      4.98434961972906
+     ],
+     "vel_pre": [
+      3.4393375146158838,
+      -3.0775510431939135,
+      1.063204592134775
+     ],
+     "seed": 901000
+    },
+    {
+     "env": 0,
+     "i": 4,
+     "t": 1.0760000000000007,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.6577744410680282,
+      1.7080640821246016,
+      4.975167876253796
+     ],
+     "vel_pre": [
+      1.9488525018325231,
+      -0.25328357832141535,
+      1.74298261334591
+     ],
+     "seed": 902000
+    },
+    {
+     "env": 2,
+     "i": 5,
+     "t": 1.410000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.6970083743697256,
+      2.0438689558166994,
+      4.979850689359875
+     ],
+     "vel_pre": [
+      3.2764250206589143,
+      0.3328198361056771,
+      2.3657613937924986
+     ],
+     "seed": 902000
+    },
+    {
+     "env": 2,
+     "i": 7,
+     "t": 1.9900000000000015,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      2.075451699736195,
+      0.8669212622655259,
+      4.9931138716015
+     ],
+     "vel_pre": [
+      2.823830077203929,
+      -0.014143026097243359,
+      0.7714274422644988
+     ],
+     "seed": 902000
+    },
+    {
+     "env": 3,
+     "i": 5,
+     "t": 0.9880000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -2.4406229041163097,
+      0.5306588883422334,
+      4.987508015842528
+     ],
+     "vel_pre": [
+      0.8452427159676522,
+      -0.38784570924430056,
+      1.800689111434297
+     ],
+     "seed": 902000
+    },
+    {
+     "env": 3,
+     "i": 7,
+     "t": 1.0500000000000007,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -2.885501272052261,
+      -1.0169167386132767,
+      4.975507220474033
+     ],
+     "vel_pre": [
+      -0.3776506976836717,
+      -1.9623395758678452,
+      2.4925741162187602
+     ],
+     "seed": 902000
+    },
+    {
+     "env": 6,
+     "i": 6,
+     "t": 1.2180000000000009,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      2.3085639222722945,
+      0.595030470877361,
+      4.976441688515869
+     ],
+     "vel_pre": [
+      2.219335547020752,
+      -1.1355524745658654,
+      1.463174402635569
+     ],
+     "seed": 902000
+    },
+    {
+     "env": 6,
+     "i": 5,
+     "t": 1.0560000000000007,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -1.8778672948055029,
+      -2.0586234771074063,
+      4.971923675884871
+     ],
+     "vel_pre": [
+      0.5852268316948189,
+      -0.27257262407424643,
+      1.803494123890279
+     ],
+     "seed": 903000
+    },
+    {
+     "env": 5,
+     "i": 5,
+     "t": 1.1020000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.791487424834322,
+      -0.7490829188158732,
+      4.999804402750178
+     ],
+     "vel_pre": [
+      2.0418292360466173,
+      0.19508525101508073,
+      2.5629880225272434
+     ],
+     "seed": 904000
+    },
+    {
+     "env": 9,
+     "i": 4,
+     "t": 1.0080000000000007,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      2.459598143738982,
+      4.008698411321816,
+      4.9834495068604925
+     ],
+     "vel_pre": [
+      2.541439901829748,
+      0.8627183479895563,
+      2.7497742001976
+     ],
+     "seed": 904000
+    },
+    {
+     "env": 0,
+     "i": 4,
+     "t": 1.364000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.2988369609553591,
+      2.9523748030119705,
+      4.9974250107241645
+     ],
+     "vel_pre": [
+      1.7035248293295004,
+      1.4286366965241744,
+      0.7251187016815702
+     ],
+     "seed": 905000
+    },
+    {
+     "env": 0,
+     "i": 5,
+     "t": 1.6320000000000012,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      2.176747555435577,
+      2.1238334438455637,
+      4.98271064840886
+     ],
+     "vel_pre": [
+      2.4329049741075903,
+      0.6458489447146161,
+      1.5336531785932077
+     ],
+     "seed": 905000
+    },
+    {
+     "env": 2,
+     "i": 2,
+     "t": 1.1600000000000008,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.5079697718317123,
+      -1.208750204644317,
+      4.969128963159752
+     ],
+     "vel_pre": [
+      3.10019251894698,
+      4.496207991589166,
+      1.7254944340868423
+     ],
+     "seed": 905000
+    },
+    {
+     "env": 3,
+     "i": 7,
+     "t": 1.252000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -0.6901924778668241,
+      -0.5628517681447162,
+      4.988685126377501
+     ],
+     "vel_pre": [
+      1.8556895687163586,
+      -0.46300038146075156,
+      1.084844428230953
+     ],
+     "seed": 905000
+    },
+    {
+     "env": 3,
+     "i": 1,
+     "t": 2.349999999999963,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -1.7237530847050113,
+      -1.3982400919558697,
+      4.964052116912904
+     ],
+     "vel_pre": [
+      0.5936041656218466,
+      0.06523569204077717,
+      4.38213956336062
+     ],
+     "seed": 905000
+    },
+    {
+     "env": 6,
+     "i": 5,
+     "t": 1.264000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      1.1302447601206398,
+      2.898117874287495,
+      4.995075375326219
+     ],
+     "vel_pre": [
+      2.6309781538687873,
+      0.6861539394052926,
+      1.5093799416279512
+     ],
+     "seed": 905000
+    },
+    {
+     "env": 6,
+     "i": 3,
+     "t": 1.5900000000000012,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.20255228436709025,
+      1.8433738110880842,
+      4.996361756478597
+     ],
+     "vel_pre": [
+      2.2134375149714525,
+      3.3471059427878767,
+      0.4176658687812731
+     ],
+     "seed": 905000
+    },
+    {
+     "env": 6,
+     "i": 1,
+     "t": 1.8240000000000014,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.46690759541410093,
+      -0.6062965627762126,
+      4.996100298683027
+     ],
+     "vel_pre": [
+      -2.3345911165564117,
+      1.8934615200824345,
+      1.789119009950145
+     ],
+     "seed": 905000
+    },
+    {
+     "env": 9,
+     "i": 4,
+     "t": 1.446000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -1.0797568752330597,
+      1.8415674553277501,
+      4.993285254426069
+     ],
+     "vel_pre": [
+      2.2786755773537637,
+      1.7746323262041177,
+      1.5372064968888808
+     ],
+     "seed": 905000
+    },
+    {
+     "env": 5,
+     "i": 4,
+     "t": 1.418000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      1.2358619284875265,
+      2.545083345211296,
+      4.979757395922966
+     ],
+     "vel_pre": [
+      2.7517799382811385,
+      0.3689307352750677,
+      1.2664304169041045
+     ],
+     "seed": 906000
+    },
+    {
+     "env": 8,
+     "i": 4,
+     "t": 1.1040000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.5111412960708022,
+      0.14684473100107726,
+      4.993519057598502
+     ],
+     "vel_pre": [
+      3.4989510051057167,
+      0.541639958662886,
+      2.0828986751464047
+     ],
+     "seed": 906000
+    },
+    {
+     "env": 9,
+     "i": 3,
+     "t": 1.0400000000000007,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.8057494305108229,
+      -2.326486411957537,
+      4.946085542179671
+     ],
+     "vel_pre": [
+      2.8761985661726737,
+      -0.35203667775967723,
+      2.745473645575601
+     ],
+     "seed": 907000
+    },
+    {
+     "env": 9,
+     "i": 4,
+     "t": 1.304000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      1.1386305018028617,
+      0.7512124570560539,
+      4.990087206423183
+     ],
+     "vel_pre": [
+      3.8909789434082547,
+      0.5465644308215621,
+      3.3259818604143434
+     ],
+     "seed": 907000
+    },
+    {
+     "env": 4,
+     "i": 4,
+     "t": 0.9680000000000007,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -2.911285858483241,
+      -2.420399628229811,
+      4.984767005124228
+     ],
+     "vel_pre": [
+      -0.9187452108475441,
+      0.2155168012349453,
+      2.2299037279175327
+     ],
+     "seed": 908000
+    },
+    {
+     "env": 4,
+     "i": 7,
+     "t": 0.9960000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -2.1599630537010364,
+      0.08647698750670259,
+      4.958500738632701
+     ],
+     "vel_pre": [
+      -0.8886705614319319,
+      -1.369476668448637,
+      2.891111151664457
+     ],
+     "seed": 908000
+    },
+    {
+     "env": 5,
+     "i": 0,
+     "t": 1.408000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.3229495602908507,
+      1.4354631662475599,
+      4.983088805240596
+     ],
+     "vel_pre": [
+      -0.7366711954122762,
+      2.9303597062001385,
+      2.1752069521784776
+     ],
+     "seed": 908000
+    },
+    {
+     "env": 6,
+     "i": 3,
+     "t": 1.1020000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -2.487914438115252,
+      -2.101569112438508,
+      4.998805813737651
+     ],
+     "vel_pre": [
+      1.105839087493388,
+      -0.22300694279283526,
+      1.4818314357750573
+     ],
+     "seed": 908000
+    },
+    {
+     "env": 7,
+     "i": 2,
+     "t": 1.358000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -1.908406979173779,
+      -1.3107200324068562,
+      4.97061419639476
+     ],
+     "vel_pre": [
+      3.0727557450818965,
+      -1.2639256932144556,
+      1.8224691653260134
+     ],
+     "seed": 909000
+    },
+    {
+     "env": 8,
+     "i": 5,
+     "t": 1.1740000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -1.5922189288934185,
+      -2.9896315286313344,
+      4.988977105626951
+     ],
+     "vel_pre": [
+      -2.1103737748579015,
+      -0.9602005289534534,
+      0.9476548113743457
+     ],
+     "seed": 909000
+    },
+    {
+     "env": 8,
+     "i": 7,
+     "t": 1.2240000000000009,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -3.286136183787693,
+      -1.4086772870254745,
+      4.99762048387266
+     ],
+     "vel_pre": [
+      -1.8108993622011647,
+      -0.46455749361589893,
+      0.9798440470357725
+     ],
+     "seed": 909000
+    },
+    {
+     "env": 9,
+     "i": 1,
+     "t": 1.1040000000000008,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.330777128199734,
+      -1.474588485575288,
+      4.991247264976354
+     ],
+     "vel_pre": [
+      2.6533747215517294,
+      4.575837772952721,
+      4.181482739566598
+     ],
+     "seed": 909000
+    },
+    {
+     "env": 6,
+     "i": 5,
+     "t": 1.260000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -0.6332220788627959,
+      -1.8216141954783214,
+      4.948328358569269
+     ],
+     "vel_pre": [
+      0.41958103477195763,
+      1.4310121587847198,
+      2.7270905578927453
+     ],
+     "seed": 910000
+    },
+    {
+     "env": 0,
+     "i": 0,
+     "t": 1.0760000000000007,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -1.4091171517551693,
+      -2.2229031536745145,
+      4.958935228555388
+     ],
+     "vel_pre": [
+      2.3957933788469634,
+      1.8745015754775456,
+      2.6338486274062816
+     ],
+     "seed": 911000
+    },
+    {
+     "env": 7,
+     "i": 3,
+     "t": 1.2420000000000009,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      2.2733352017809527,
+      2.033976848313769,
+      4.9973021397880535
+     ],
+     "vel_pre": [
+      1.9613962901105386,
+      -0.9102824305297111,
+      1.6665107715533867
+     ],
+     "seed": 912000
+    },
+    {
+     "env": 7,
+     "i": 5,
+     "t": 1.274000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      3.290341863898571,
+      3.1994350157586156,
+      4.9529287960236115
+     ],
+     "vel_pre": [
+      2.6533563476237587,
+      1.2709118209365,
+      3.440887721827839
+     ],
+     "seed": 912000
+    },
+    {
+     "env": 7,
+     "i": 6,
+     "t": 1.308000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      2.5454377025278996,
+      4.22616131448129,
+      4.992970894927343
+     ],
+     "vel_pre": [
+      2.6479321652992933,
+      0.6527828113815322,
+      0.9327830936700929
+     ],
+     "seed": 912000
+    },
+    {
+     "env": 8,
+     "i": 3,
+     "t": 1.2000000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -2.2130506875984244,
+      -0.234658427063945,
+      4.984369751589672
+     ],
+     "vel_pre": [
+      1.2240817362313652,
+      0.7997945569093559,
+      0.8710858621967138
+     ],
+     "seed": 912000
+    },
+    {
+     "env": 8,
+     "i": 0,
+     "t": 1.330000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.46206700339797746,
+      0.05705129543713449,
+      4.9861213752699465
+     ],
+     "vel_pre": [
+      -2.2201994233553615,
+      1.8171981114516467,
+      1.5606051705369055
+     ],
+     "seed": 912000
+    },
+    {
+     "env": 0,
+     "i": 4,
+     "t": 1.2120000000000009,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -0.12046216097499322,
+      0.9292495854883169,
+      4.966086204955635
+     ],
+     "vel_pre": [
+      2.2736948284081135,
+      1.2943252261917495,
+      3.1179405377789466
+     ],
+     "seed": 913000
+    },
+    {
+     "env": 7,
+     "i": 7,
+     "t": 1.0120000000000007,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -2.8247957907327335,
+      -1.685883207718498,
+      4.98099976250027
+     ],
+     "vel_pre": [
+      -2.265386397085601,
+      2.0115692269159804,
+      1.874961883055407
+     ],
+     "seed": 913000
+    },
+    {
+     "env": 1,
+     "i": 7,
+     "t": 1.2040000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.8088636793890613,
+      -1.8755691656693156,
+      4.997491788607916
+     ],
+     "vel_pre": [
+      2.3224198893340087,
+      -0.6078609502888265,
+      0.92899333332892
+     ],
+     "seed": 914000
+    },
+    {
+     "env": 1,
+     "i": 3,
+     "t": 1.352000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      1.9974123488786524,
+      1.0599592421160018,
+      4.966829604371665
+     ],
+     "vel_pre": [
+      2.962657056596403,
+      1.3897524927502796,
+      3.115590435321947
+     ],
+     "seed": 914000
+    },
+    {
+     "env": 3,
+     "i": 6,
+     "t": 1.1380000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -0.8225193172964821,
+      -0.28660182087655023,
+      4.960202272503641
+     ],
+     "vel_pre": [
+      2.5912971391563784,
+      0.33428396164611685,
+      2.393116000852597
+     ],
+     "seed": 914000
+    },
+    {
+     "env": 7,
+     "i": 6,
+     "t": 0.9840000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      0.8246999717849933,
+      0.41169033529884846,
+      4.991142253578613
+     ],
+     "vel_pre": [
+      1.150510021246449,
+      0.7636948033908192,
+      3.0968530904592857
+     ],
+     "seed": 915000
+    },
+    {
+     "env": 9,
+     "i": 0,
+     "t": 1.6320000000000012,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.47014706001898254,
+      -1.5254384385548543,
+      4.970431216730686
+     ],
+     "vel_pre": [
+      -1.3571681866100587,
+      -0.28775779443405225,
+      2.5776022274086734
+     ],
+     "seed": 915000
+    },
+    {
+     "env": 2,
+     "i": 4,
+     "t": 1.1680000000000008,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -0.5698387066885499,
+      1.274308571079614,
+      4.983321963546023
+     ],
+     "vel_pre": [
+      3.4524407019579373,
+      0.7025656195165714,
+      2.180589675534283
+     ],
+     "seed": 916000
+    },
+    {
+     "env": 9,
+     "i": 3,
+     "t": 1.474000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      2.329406485045756,
+      2.7452807052435384,
+      4.995961909621069
+     ],
+     "vel_pre": [
+      2.7108080348714876,
+      -0.18576576925365548,
+      0.3659608294835423
+     ],
+     "seed": 916000
+    },
+    {
+     "env": 6,
+     "i": 3,
+     "t": 1.296000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -1.5645896421486087,
+      2.012036736185568,
+      4.9542056327727355
+     ],
+     "vel_pre": [
+      1.9489845561221537,
+      1.4593252013569773,
+      2.956604760218879
+     ],
+     "seed": 917000
+    },
+    {
+     "env": 6,
+     "i": 7,
+     "t": 2.2979999999999685,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -2.0951509246884004,
+      -1.4393167235243438,
+      4.980646555104903
+     ],
+     "vel_pre": [
+      -3.005261607983251,
+      0.06003141523779371,
+      1.123312898395726
+     ],
+     "seed": 917000
+    },
+    {
+     "env": 0,
+     "i": 6,
+     "t": 1.308000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      1.0274365666953928,
+      -0.12749589289735364,
+      4.988437136530384
+     ],
+     "vel_pre": [
+      2.7395902801590344,
+      0.2038678979513692,
+      1.7458978877540563
+     ],
+     "seed": 918000
+    },
+    {
+     "env": 0,
+     "i": 4,
+     "t": 1.6580000000000013,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      -0.1542851048232678,
+      0.5085227332635708,
+      4.9750903284467
+     ],
+     "vel_pre": [
+      2.9174691375612563,
+      -0.17958155507624937,
+      1.4842336918539913
+     ],
+     "seed": 918000
+    },
+    {
+     "env": 1,
+     "i": 2,
+     "t": 1.388000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      0.16764279986812483,
+      -0.11621011067611474,
+      4.986285213439862
+     ],
+     "vel_pre": [
+      -0.0020824897480602317,
+      0.733545809506555,
+      1.803128727270171
+     ],
+     "seed": 918000
+    },
+    {
+     "env": 1,
+     "i": 1,
+     "t": 2.157999999999984,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.30550830675766516,
+      -1.266589832393658,
+      4.975931246473334
+     ],
+     "vel_pre": [
+      1.077175688808736,
+      2.160249640466277,
+      1.3569988284590542
+     ],
+     "seed": 918000
+    },
+    {
+     "env": 2,
+     "i": 3,
+     "t": 1.494000000000001,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      2.4846696600869813,
+      1.1737200546153865,
+      4.990565744351627
+     ],
+     "vel_pre": [
+      1.8313301769766155,
+      1.7413399767057531,
+      0.7878553455939534
+     ],
+     "seed": 918000
+    },
+    {
+     "env": 2,
+     "i": 5,
+     "t": 1.6420000000000012,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      3.0524468041186372,
+      0.32724799734112037,
+      4.999721900092626
+     ],
+     "vel_pre": [
+      1.3650326307305043,
+      0.49651259738127,
+      0.3596340407527463
+     ],
+     "seed": 918000
+    },
+    {
+     "env": 3,
+     "i": 0,
+     "t": 1.8500000000000014,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      0.45455007257231633,
+      -1.159359628839016,
+      4.993803008282207
+     ],
+     "vel_pre": [
+      3.667877462720181,
+      0.38495473440390204,
+      0.7040505495976429
+     ],
+     "seed": 918000
+    },
+    {
+     "env": 0,
+     "i": 3,
+     "t": 0.9420000000000007,
+     "kind": "ceiling",
+     "team": "G",
+     "pos_pre": [
+      1.5811881819298954,
+      -1.5907446884725003,
+      4.997287793404818
+     ],
+     "vel_pre": [
+      3.193811093646724,
+      0.27162191958494286,
+      2.7709041101006124
+     ],
+     "seed": 919000
+    },
+    {
+     "env": 2,
+     "i": 1,
+     "t": 1.278000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -2.423124632664871,
+      0.7094694789303332,
+      4.981595551208701
+     ],
+     "vel_pre": [
+      -1.5135784403457715,
+      3.8022112980624594,
+      1.0620331322995031
+     ],
+     "seed": 919000
+    }
+   ],
+   "kin": {
+    "n": 200,
+    "striker_win": 1.0,
+    "exchanges_per_match": 0.05,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.9145809785425343,
+    "guard_depth_m": 2.587644092759732,
+    "intercept_headon_frac": 1.0,
+    "intercept_pair_frac": 0.125,
+    "guard_lost_critical_frac": 0.0,
+    "guard_lost_redundant_frac": 0.0,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.2344006646967345,
+    "entry_axis_entropy": 0.5820256734309908,
+    "entry_daz_std_rad": 0.6357818291542479,
+    "feint_used": 0.0,
+    "mean_t_end": 0.9947000000000006,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.43907346611962184,
+    "min_clearance_p05": 0.5602045721820063,
+    "min_clearance_median": 0.7690137618200015,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.6630494053996665,
+    "min_team_dist_p01": 0.6820070760393152,
+    "min_team_dist_median": 1.0571284841948119
+   }
+  },
+  "MAPPO_S vs sigmaG*": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.87,
+    "exchanges_per_match": 0.9,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.065,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8745394119775511,
+    "guard_depth_m": 1.9742082466272126,
+    "intercept_headon_frac": 0.9055555555555556,
+    "intercept_pair_frac": 0.26666666666666666,
+    "guard_lost_critical_frac": 0.6722222222222223,
+    "guard_lost_redundant_frac": 0.8388888888888889,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 1.9569440252200783,
+    "entry_axis_entropy": 0.7429429096583299,
+    "entry_daz_std_rad": 0.9708079972881584,
+    "feint_used": 0.0,
+    "mean_t_end": 1.5759999999999772,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.065,
+    "matches_with_exit": 0.06,
+    "min_clearance_p01": 0.0030904974369069115,
+    "min_clearance_p05": 0.023640317074849246,
+    "min_clearance_median": 0.7295217114322834,
+    "near_exits_lt_0p1": 0.075,
+    "min_team_dist_min": 0.3813225758009846,
+    "min_team_dist_p01": 0.4438881847506964,
+    "min_team_dist_median": 0.7839105519081213
+   },
+   "quad_exit_list": [
+    {
+     "env": 3,
+     "i": 1,
+     "t": 1.1720000000000008,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.8863470916846733,
+      -0.2035178442659681,
+      4.989409003885105
+     ],
+     "vel_pre": [
+      1.583953503908362,
+      3.9266602216668263,
+      0.9966443083948928
+     ],
+     "seed": 901000
+    },
+    {
+     "env": 3,
+     "i": 2,
+     "t": 1.2240000000000009,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      0.4843841449262971,
+      -0.10905451785657966,
+      4.994311279244708
+     ],
+     "vel_pre": [
+      -2.817396026460106,
+      -0.26879141666603207,
+      1.9108901695087859
+     ],
+     "seed": 901000
+    },
+    {
+     "env": 6,
+     "i": 2,
+     "t": 1.340000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      0.006087317876742708,
+      -0.3846486108012691,
+      4.970465299841318
+     ],
+     "vel_pre": [
+      -1.1679997954452455,
+      0.18247446602926737,
+      1.498241383935797
+     ],
+     "seed": 902000
+    },
+    {
+     "env": 7,
+     "i": 1,
+     "t": 1.464000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      2.5916806887149417,
+      -1.0684446297313133,
+      4.99524973167711
+     ],
+     "vel_pre": [
+      -3.3007306306913162,
+      0.928799830368127,
+      1.745855595879058
+     ],
+     "seed": 910000
+    },
+    {
+     "env": 9,
+     "i": 0,
+     "t": 1.308000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.2353947329028648,
+      0.8368434983820671,
+      4.983396759546271
+     ],
+     "vel_pre": [
+      0.523122447682932,
+      3.724866302385899,
+      2.45355024156559
+     ],
+     "seed": 914000
+    },
+    {
+     "env": 0,
+     "i": 2,
+     "t": 1.472000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      1.6288769536211445,
+      -0.7335939106855005,
+      4.985253072356159
+     ],
+     "vel_pre": [
+      -2.172283965458346,
+      -0.3849244132279563,
+      1.2847076051833175
+     ],
+     "seed": 915000
+    },
+    {
+     "env": 1,
+     "i": 2,
+     "t": 1.486000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -1.0059018102588106,
+      -1.3149401483808993,
+      4.9976792518821025
+     ],
+     "vel_pre": [
+      4.093866979343817,
+      -1.5766803001819811,
+      0.5104777735688216
+     ],
+     "seed": 915000
+    },
+    {
+     "env": 2,
+     "i": 0,
+     "t": 1.378000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.18997373606116008,
+      -1.4270309067278768,
+      4.97604704035418
+     ],
+     "vel_pre": [
+      0.8263698458853185,
+      2.463881787755258,
+      1.5459194326265095
+     ],
+     "seed": 916000
+    },
+    {
+     "env": 9,
+     "i": 0,
+     "t": 1.7060000000000013,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -1.31283334733679,
+      0.5606111832859991,
+      4.995584050420755
+     ],
+     "vel_pre": [
+      -0.8107532324703614,
+      2.746337215477979,
+      0.8840879347213995
+     ],
+     "seed": 916000
+    },
+    {
+     "env": 2,
+     "i": 1,
+     "t": 1.6580000000000013,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.2972435636911303,
+      -1.766321651846205,
+      4.994618824936382
+     ],
+     "vel_pre": [
+      0.04731676050130923,
+      -4.29928137518317,
+      0.3659254381610617
+     ],
+     "seed": 917000
+    },
+    {
+     "env": 7,
+     "i": 2,
+     "t": 1.318000000000001,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      -0.5654061948124003,
+      -0.36207379142697865,
+      4.965369354335038
+     ],
+     "vel_pre": [
+      0.6139486749659618,
+      4.179956473733954,
+      2.238361918713033
+     ],
+     "seed": 917000
+    },
+    {
+     "env": 9,
+     "i": 0,
+     "t": 1.1140000000000008,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      0.20453168865336893,
+      -1.2727434816134156,
+      4.9822998917735974
+     ],
+     "vel_pre": [
+      2.605841570561704,
+      2.504687930097203,
+      1.4877675948156885
+     ],
+     "seed": 917000
+    },
+    {
+     "env": 6,
+     "i": 1,
+     "t": 1.0620000000000007,
+     "kind": "ceiling",
+     "team": "S",
+     "pos_pre": [
+      0.19642977286095423,
+      -0.6414498212230718,
+      4.997938810827294
+     ],
+     "vel_pre": [
+      1.722918811169879,
+      3.315493500063166,
+      1.1712534951149558
+     ],
+     "seed": 919000
+    }
+   ],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.6,
+    "exchanges_per_match": 2.08,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8697105755932478,
+    "guard_depth_m": 1.9278469485167866,
+    "intercept_headon_frac": 0.9275766016713092,
+    "intercept_pair_frac": 0.2200557103064067,
+    "guard_lost_critical_frac": 0.6128133704735376,
+    "guard_lost_redundant_frac": 0.8857938718662952,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.105468894467395,
+    "entry_axis_entropy": 0.726582491132104,
+    "entry_daz_std_rad": 0.9028175857402838,
+    "feint_used": 0.0,
+    "mean_t_end": 1.169100000000001,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.46253016495886873,
+    "min_clearance_p05": 0.6040898232226557,
+    "min_clearance_median": 0.8012335272564872,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.4670496100167656,
+    "min_team_dist_p01": 0.4870994016780628,
+    "min_team_dist_median": 0.8574677615164734
+   }
+  },
+  "sigmaS* vs MAPPO_G": {
+   "quad": {
+    "n": 200,
+    "striker_win": 1.0,
+    "exchanges_per_match": 0.045,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8821021020055115,
+    "guard_depth_m": 2.627322466894102,
+    "intercept_headon_frac": 1.0,
+    "intercept_pair_frac": 0.0,
+    "guard_lost_critical_frac": 0.0,
+    "guard_lost_redundant_frac": 0.0,
+    "striker_initiated_ram_frac": 0.1111111111111111,
+    "intercept_dist_port_m": 2.5923692096299167,
+    "entry_axis_entropy": 0.48086229451615425,
+    "entry_daz_std_rad": 0.44318677890069824,
+    "feint_used": 0.009999999999999998,
+    "mean_t_end": 0.9379000000000007,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.12439657019404275,
+    "min_clearance_p05": 0.2855903708794648,
+    "min_clearance_median": 0.7152778382764446,
+    "near_exits_lt_0p1": 0.01,
+    "min_team_dist_min": 0.5315620229922038,
+    "min_team_dist_p01": 0.5894657229004442,
+    "min_team_dist_median": 1.0560313464527984
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 1.0,
+    "exchanges_per_match": 0.055,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.8882978657390875,
+    "guard_depth_m": 2.558346580722754,
+    "intercept_headon_frac": 0.8181818181818182,
+    "intercept_pair_frac": 0.09090909090909091,
+    "guard_lost_critical_frac": 0.0,
+    "guard_lost_redundant_frac": 0.0,
+    "striker_initiated_ram_frac": 0.0,
+    "intercept_dist_port_m": 2.9230486501158865,
+    "entry_axis_entropy": 0.4044859170424364,
+    "entry_daz_std_rad": 0.3627409331290861,
+    "feint_used": 0.016666666666666666,
+    "mean_t_end": 0.8731000000000005,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.654830121345839,
+    "min_clearance_p05": 0.7040656546689105,
+    "min_clearance_median": 0.8012335272564872,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.6179179143289849,
+    "min_team_dist_p01": 0.6519334002017471,
+    "min_team_dist_median": 1.0844690920912248
+   }
+  },
+  "sigmaS* vs MAPPO_Gbr": {
+   "quad": {
+    "n": 200,
+    "striker_win": 0.875,
+    "exchanges_per_match": 0.77,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.0,
+    "cbf_intervention_rate": 0.7594325065498067,
+    "guard_depth_m": 1.7407990174084338,
+    "intercept_headon_frac": 0.922077922077922,
+    "intercept_pair_frac": 0.461038961038961,
+    "guard_lost_critical_frac": 0.0,
+    "guard_lost_redundant_frac": 0.0,
+    "striker_initiated_ram_frac": 0.01948051948051948,
+    "intercept_dist_port_m": 1.5933479239899413,
+    "entry_axis_entropy": 0.842592173952185,
+    "entry_daz_std_rad": 1.1390665926936765,
+    "feint_used": 0.041666666666666664,
+    "mean_t_end": 2.2814000000000267,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.42365134071874533,
+    "min_clearance_p05": 0.6904046262293495,
+    "min_clearance_median": 0.8049753391147103,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.3710542118316623,
+    "min_team_dist_p01": 0.4216524880748297,
+    "min_team_dist_median": 0.655822255210227
+   },
+   "quad_exit_list": [],
+   "kin": {
+    "n": 200,
+    "striker_win": 0.855,
+    "exchanges_per_match": 1.1,
+    "friendly_fire_per_match": 0.0,
+    "boundary_exits_per_match": 0.0,
+    "deadlocks_per_match": 0.085,
+    "cbf_intervention_rate": 0.7355837354158258,
+    "guard_depth_m": 1.7220794951459442,
+    "intercept_headon_frac": 0.8859060402684564,
+    "intercept_pair_frac": 0.4563758389261745,
+    "guard_lost_critical_frac": 0.0,
+    "guard_lost_redundant_frac": 0.0,
+    "striker_initiated_ram_frac": 0.013422818791946308,
+    "intercept_dist_port_m": 1.6442634376216807,
+    "entry_axis_entropy": 0.7726948936127965,
+    "entry_daz_std_rad": 1.0128654633447447,
+    "feint_used": 0.058333333333333334,
+    "mean_t_end": 2.5476999999998977,
+    "exits_floor": 0.0,
+    "exits_wall": 0.0,
+    "exits_ceiling": 0.0,
+    "matches_with_exit": 0.0,
+    "min_clearance_p01": 0.7005880590477377,
+    "min_clearance_p05": 0.7064831370964522,
+    "min_clearance_median": 0.8153188738085074,
+    "near_exits_lt_0p1": 0.0,
+    "min_team_dist_min": 0.47244094267675163,
+    "min_team_dist_p01": 0.502829229332027,
+    "min_team_dist_median": 0.6583128940832897
+   }
+  }
+ }
+}

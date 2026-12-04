@@ -1,0 +1,3 @@
+{"game": "1v1", "N": 151, "dv": -0.25, "ddc": 0.0, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 3920, "horizon": 9.291852692044094, "wall_s": 55.51210975646973, "frac_V_le_0": 0.7588}
+{"game": "1v1", "N": 151, "dv": 0.2, "ddc": 0.0, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 10125, "horizon": 24.99999999999526, "wall_s": 128.67780780792236, "frac_V_le_0": 0.8424}
+{"game": "1v1", "N": 151, "dv": 0.0, "ddc": 0.05, "dc_gg": null, "scheme": "lf", "g_scale": 16.0, "iterations": 10312, "horizon": 24.998790190616408, "wall_s": 128.4102189540863, "frac_V_le_0": 0.8484}

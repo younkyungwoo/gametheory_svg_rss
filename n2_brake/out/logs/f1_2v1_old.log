@@ -1,0 +1,33 @@
+[quad k=2] t=0.0s live=400 wall=3s
+[quad k=2] t=2.0s live=36 wall=32s
+[quad k=2] t=4.0s live=6 wall=35s
+{
+ "game": "2v1",
+ "n": 400,
+ "wall_s": 42.03109908103943,
+ "cbf": true,
+ "t_pred": 0.0,
+ "tau": 0.05,
+ "n_head": 32,
+ "frac_striker_win_quad": 0.79,
+ "frac_striker_win_t0": 0.5975,
+ "agreement_quad_vs_t0": 0.7725,
+ "misclassification_quad_vs_V": 0.2275,
+ "misclassification_t0_vs_V": 0.06,
+ "agreement_quad_vs_t0_absV_ge_0p2": 0.7926829268292683,
+ "misclassification_quad_vs_V_absV_ge_0p2": 0.2073170731707317,
+ "quad_striker_won_t0_guard_won": 84,
+ "quad_guard_won_t0_striker_won": 7,
+ "tag": "old",
+ "cfg_kw": {},
+ "boundary_exits_per_match": 0.0,
+ "boundary_exits_striker": 0,
+ "boundary_exits_guard": 0,
+ "matches_with_exit": 0,
+ "exchanges_per_match": 0.21,
+ "friendly_fire_per_match": 0.0,
+ "min_wall_clearance_min": 0.07025670452585242,
+ "min_wall_clearance_p01": 0.10369803179614903,
+ "max_altitude_dev_median": 0.1947535107004974,
+ "max_altitude_dev_max": 1.1751458837679092
+}

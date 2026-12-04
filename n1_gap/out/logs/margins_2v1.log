@@ -1,0 +1,20 @@
+Fri Dec  4 19:46:34 UTC 2026 solving 2v1 --dv=-0.25 --ddc=0
+E1204 19:46:35.213447  200492 cuda_executor.cc:1552] [0] Failed to allocate device memory of 32.00GiB (34359738368 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+{"game": "2v1", "N": 41, "dv": -0.25, "ddc": 0.0, "dc_gg": null, "scheme": "godunov", "g_scale": 5.0, "iterations": 580, "horizon": 3.5151515151514783, "wall_s": 153.06672883033752, "frac_V_le_0": 0.5465}
+Fri Dec  4 19:49:07 UTC 2026 solving 2v1 --dv=0.25 --ddc=0
+E1204 19:49:08.886495  210123 cuda_executor.cc:1552] [0] Failed to allocate device memory of 32.00GiB (34359738368 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: === 
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+{"game": "2v1", "N": 41, "dv": 0.25, "ddc": 0.0, "dc_gg": null, "scheme": "godunov", "g_scale": 5.0, "iterations": 660, "horizon": 4.258064516129004, "wall_s": 217.61654210090637, "frac_V_le_0": 0.62975}
+Fri Dec  4 19:52:46 UTC 2026 solving 2v1 --dv=0 --ddc=0.05
+{"game": "2v1", "N": 41, "dv": 0.0, "ddc": 0.05, "dc_gg": null, "scheme": "godunov", "g_scale": 5.0, "iterations": 620, "horizon": 3.875000000000038, "wall_s": 203.66300749778748, "frac_V_le_0": 0.6195}
+Fri Dec  4 19:56:10 UTC 2026 solving 2v1 --dv=0.5 --ddc=0
+{"game": "2v1", "N": 41, "dv": 0.5, "ddc": 0.0, "dc_gg": null, "scheme": "godunov", "g_scale": 5.0, "iterations": 760, "horizon": 5.0666666666667295, "wall_s": 254.97846055030823, "frac_V_le_0": 0.67425}

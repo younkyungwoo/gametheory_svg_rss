@@ -1,0 +1,2 @@
+[new] guards2_budget_vs_greedy_striker: quad we-win 0.750 over 4 candidates (first 8: 0.750); exits 0; min wall clearance 1.86; demo cand 0  [29s]
+[new] striker_budget_vs_pursuit_guards2: quad we-win 0.938 over 16 candidates (first 8: 1.000); exits 0; min wall clearance 1.07; demo cand 0  [76s]

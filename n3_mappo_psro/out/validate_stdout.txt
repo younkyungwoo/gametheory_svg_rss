@@ -1,0 +1,6 @@
+new sigma* vs sigma*             quad win 0.940  kin win 0.775  exch 0.83/1.69  ff 0.000 bnd 0.000 dl 0.000 cbf 0.62
+old sigma* vs sigma*             quad win 0.945  kin win 0.755  exch 0.90/1.69  ff 0.000 bnd 0.000 dl 0.000 cbf 0.61
+new sigma_S* vs old sigma_G*     quad win 0.940  kin win 0.780  exch 0.85/1.68  ff 0.000 bnd 0.000 dl 0.000 cbf 0.61
+old sigma_S* vs new sigma_G*     quad win 0.945  kin win 0.750  exch 0.85/1.68  ff 0.000 bnd 0.000 dl 0.000 cbf 0.62
+quad validation done in 66s
+equilibrium_neural_striker_win {'desc': 'MAPPO-PSRO sigma*: Strikers N_S5 vs Guards BR_G12 (Striker win), MuJoCo quadrotors', 'seed': 4339, 'striker_win': True, 't_end': 1.5400000000000011, 'striker_member': 'N_S5', 'guard_member': 'BR_G12', 'events': [(0.53, 'cross'), (0.64, 'cross'), (1.54, 'arrival')]}

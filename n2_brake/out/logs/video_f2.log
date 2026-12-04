@@ -1,0 +1,2 @@
+f2_sweeper_vs_sigmaGstar_s914000_e8_none F2 sweeper vs sigmaG*: first-order CBF, no governor: Strikers win, 1 boundary exit(s) [{'env': 0, 'i': 0, 't': 1.328000000000001, 'kind': 'floor', 'team': 'S', 'pos_pre': [0.00861488667856934, -2.513038641389003, 0.18144708962863806], 'vel_pre': [-3.922590906739627, 0.08020849438524007, -4.395182427637428]}]
+f2_sweeper_vs_sigmaGstar_s914000_e8_new F2 sweeper vs sigmaG*: braking CBF, no governor: Strikers win, no exit []

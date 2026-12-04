@@ -1,0 +1,222 @@
+[old] guard_budget_vs_fixed_axis_striker: quad we-win 0.188 over 64 candidates (first 8: 0.250); exits 0; min wall clearance 1.02; demo cand 3  [95s]
+[old] striker_budget_vs_lagged_interpose_guard: quad we-win 0.891 over 64 candidates (first 8: 0.875); exits 0; min wall clearance 1.03; demo cand 0  [185s]
+[old] guard_gto_vs_hj_striker: quad we-win 0.641 over 64 candidates (first 8: 0.625); exits 17; min wall clearance 0.00; demo cand 0  [363s]
+E1204 19:54:11.361004  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 16.00GiB (17179869184 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.361165  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 14.40GiB (15461881856 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.361285  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 12.96GiB (13915693056 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.361408  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 11.66GiB (12524123136 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.361524  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 10.50GiB (11271710720 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.361633  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 9.45GiB (10144539648 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+W1204 19:54:11.361643  205878 bfc_allocator.cc:603] Garbage collection: deallocate free memory regions (i.e., allocations) so that we can re-allocate a larger region to avoid OOM due to memory fragmentation. If you see this message frequently, you are running near the threshold of the available device memory and re-allocation may incur great performance overhead. You may try smaller batch sizes to observe the performance impact. Set TF_ENABLE_GPU_GARBAGE_COLLECTION=false if you'd like to disable this feature.
+E1204 19:54:11.381935  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 16.00GiB (17179869184 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.382189  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 14.40GiB (15461881856 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.382394  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 12.96GiB (13915693056 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.382566  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 11.66GiB (12524123136 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.382728  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 10.50GiB (11271710720 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.382888  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 9.45GiB (10144539648 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.383064  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 16.00GiB (17179869184 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.383225  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 14.40GiB (15461881856 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.383395  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 12.96GiB (13915693056 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.383556  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 11.66GiB (12524123136 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.383714  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 10.50GiB (11271710720 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:11.383872  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 9.45GiB (10144539648 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.384728  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 16.00GiB (17179869184 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.385580  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 14.40GiB (15461881856 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.385746  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 12.96GiB (13915693056 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.385902  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 11.66GiB (12524123136 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.386062  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 10.50GiB (11271710720 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.386217  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 9.45GiB (10144539648 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.386396  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 16.00GiB (17179869184 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.386552  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 14.40GiB (15461881856 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.386696  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 12.96GiB (13915693056 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.386849  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 11.66GiB (12524123136 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.387039  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 10.50GiB (11271710720 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+E1204 19:54:21.387197  205878 cuda_executor.cc:1552] [0] Failed to allocate device memory of 9.45GiB (10144539648 bytes): RESOURCE_EXHAUSTED: : CUDA_ERROR_OUT_OF_MEMORY: out of memory
+=== Source Location Trace: ===
+external/xla+/xla/stream_executor/cuda/cuda_status.cc:45
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:356
+external/xla+/xla/stream_executor/cuda/cuda_device_allocator.cc:676
+
+W1204 19:54:21.387206  205878 bfc_allocator.cc:743] Allocator (GPU_0_bfc) ran out of memory trying to allocate 8.85GiB (rounded to 9500208640) from the lower end requested by op 
+If this is caused by memory fragmentation, the environment variable 'TF_GPU_ALLOCATOR=cuda_malloc_async' may improve the situation.
+Current allocation summary follows.
+W1204 19:54:21.387250  205878 bfc_allocator.cc:754] <allocator contains no memory>
+Traceback (most recent call last):
+  File "/home/ubuntu/svg_sim/n2_brake/f3_mujoco_demo.py", line 190, in <module>
+    main()
+  File "/home/ubuntu/svg_sim/n2_brake/f3_mujoco_demo.py", line 146, in main
+    V, Vk = loaders[k](), k
+            ^^^^^^^^^^^^
+  File "/home/ubuntu/svg_sim/n2_brake/f3_mujoco_demo.py", line 130, in <lambda>
+    2: lambda: C.Value.load(os.path.join(ROOT, "f1_hj/out/V_2v1_fp16.npy"), jnp.float16)}
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/svg_sim/f3_exploit/f3core.py", line 71, in load
+    return cls(V, info, dtype)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/svg_sim/f3_exploit/f3core.py", line 54, in __init__
+    self.Vflat = jax.device_put(np.ascontiguousarray(np.asarray(V).reshape(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/jax/_src/api.py", line 2477, in device_put
+    out_flat = dispatch._batched_device_put_impl(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/jax/_src/dispatch.py", line 676, in _batched_device_put_impl
+    shard_arg_results = pxla.shard_args(dsa_shardings, [None] * len(dsa_xs),
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/jax/_src/profiler.py", line 574, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/jax/_src/interpreters/pxla.py", line 102, in shard_args
+    return handler([arg], shardings, layouts, copy_semantics)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/jax/_src/interpreters/pxla.py", line 199, in _shard_np_array
+    results.append(batched_device_put(aval, sharding, shards, devices))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/jax/_src/interpreters/pxla.py", line 258, in batched_device_put
+    return xc.batched_device_put(aval, sharding, xs, list(devices), committed,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+jax.errors.JaxRuntimeError: RESOURCE_EXHAUSTED: Out of memory while trying to allocate 8.85GiB with allocator GPU_0_bfc on device 0. [tf-allocator-allocation-error='']

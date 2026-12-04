@@ -1,0 +1,10 @@
+[2026-12-04_19:52:51] chain start, PSRO deadline 22:08:00, in-loop BR 15 min, exploiters 30 min
+[2026-12-04_19:52:51] MAPPO exploiters vs CEM-PSRO sigma* training (pid 224631)
+[2026-12-04_20:14:01] chain resumed, PSRO deadline 22:08:00; waiting for old-exploiter pid 224631
+[2026-12-04_22:01:31] PSRO finished (exit 0)
+[2026-12-04_22:01:31] MAPPO exploiters vs MAPPO-PSRO sigma* training (pid 282582)
+[2026-12-04_22:01:32] CEM exploiters vs MAPPO-PSRO sigma* done
+[2026-12-04_22:42:49] exploiter evaluation done
+[2026-12-04_22:59:21] quad validation done
+[2026-12-04_23:00:26] videos done
+[2026-12-04_23:00:28] chain done

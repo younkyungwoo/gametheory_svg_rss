@@ -1,0 +1,1066 @@
+{
+ "guard_budget_vs_fixed_axis_striker": {
+  "we": "G",
+  "opp": "axis+",
+  "mode": "budget",
+  "k": 1,
+  "n_candidates": 16,
+  "quad_we_win_rate": 0.25,
+  "quad_we_win_rate_first8": 0.125,
+  "boundary_exits": 0,
+  "boundary_exits_first8": 0,
+  "min_wall_clearance": 1.1627171305018171,
+  "demo_candidate": 1,
+  "demo_we_win": true,
+  "rows": [
+   {
+    "cand": 0,
+    "P0": -0.004644379019737244,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.322000000000001,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 1.1427651811391115,
+    "sum_eta": 0.011664743651635945,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.447992589791368
+   },
+   {
+    "cand": 1,
+    "P0": -0.008726345375180244,
+    "we_win": true,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 0.5900000000000004,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 0.09629704058170319,
+    "sum_eta": -7.659196853637695e-06,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 2.274631765206407
+   },
+   {
+    "cand": 2,
+    "P0": -0.009960521012544632,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.7080000000000005,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.08489100635051727,
+    "sum_eta": -1.6434816643595695e-05,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.1980314520197615
+   },
+   {
+    "cand": 3,
+    "P0": -0.017075737938284874,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.6440000000000005,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.422102770768106,
+    "sum_eta": 0.02540024369955063,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.1792817009619503
+   },
+   {
+    "cand": 4,
+    "P0": -0.017303507775068283,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.8040000000000006,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.3336785580031574,
+    "sum_eta": 0.008526287972927094,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.2086133850744991
+   },
+   {
+    "cand": 5,
+    "P0": -0.01906583085656166,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.322000000000001,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.7908967053517699,
+    "sum_eta": 3.333011409267783e-05,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.168260495596641
+   },
+   {
+    "cand": 6,
+    "P0": -0.04805795103311539,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.400000000000001,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.831517806276679,
+    "sum_eta": 0.0008141398429870605,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.2500154865912227
+   },
+   {
+    "cand": 7,
+    "P0": -0.05270155519247055,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.388000000000001,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 1.2330429591238499,
+    "sum_eta": 0.009770195931196213,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.3562674416235714
+   },
+   {
+    "cand": 8,
+    "P0": -0.06382939219474792,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.7260000000000005,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 1.8111058175563812,
+    "sum_eta": 0.007881933910539374,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.8245012653998165
+   },
+   {
+    "cand": 9,
+    "P0": -0.06759621202945709,
+    "we_win": true,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 0.2840000000000002,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 2.957140177488327,
+    "sum_eta": 0.04602714627981186,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 1.7626488474207624
+   },
+   {
+    "cand": 10,
+    "P0": -0.07503369450569153,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.8240000000000006,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.23249092185869813,
+    "sum_eta": 0.014685499481856823,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.8610412287051616
+   },
+   {
+    "cand": 11,
+    "P0": -0.0782916471362114,
+    "we_win": true,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 0.36000000000000026,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 1.9443465694785118,
+    "sum_eta": -3.725290298461914e-09,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 1.8196704281500606
+   },
+   {
+    "cand": 12,
+    "P0": -0.08317942917346954,
+    "we_win": true,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 1.474000000000001,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 2.0473096081987023,
+    "sum_eta": 0.001784084364771843,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 1.4800801542597517
+   },
+   {
+    "cand": 13,
+    "P0": -0.08499006927013397,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.7960000000000006,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.2559659443795681,
+    "sum_eta": 0.03827278461540118,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.2390120294886335
+   },
+   {
+    "cand": 14,
+    "P0": -0.09193727374076843,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.396000000000001,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.9469614308327436,
+    "sum_eta": 0.0009799506515264511,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.1924090279272823
+   },
+   {
+    "cand": 15,
+    "P0": -0.09224902838468552,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.8620000000000007,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.1504067424684763,
+    "sum_eta": 0.00902850367128849,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.1627171305018171
+   }
+  ]
+ },
+ "striker_budget_vs_lagged_interpose_guard": {
+  "we": "S",
+  "opp": "interpose",
+  "mode": "budget",
+  "k": 1,
+  "n_candidates": 16,
+  "quad_we_win_rate": 0.8125,
+  "quad_we_win_rate_first8": 0.75,
+  "boundary_exits": 0,
+  "boundary_exits_first8": 0,
+  "min_wall_clearance": 1.0968439844446882,
+  "demo_candidate": 1,
+  "demo_we_win": true,
+  "rows": [
+   {
+    "cand": 0,
+    "P0": -0.001920937211252749,
+    "we_win": false,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 0.7560000000000006,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 9.486079216003418e-05,
+    "sum_eta": -1.0622665286064148e-05,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 1.0968439844446882
+   },
+   {
+    "cand": 1,
+    "P0": -0.0023180916905403137,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.8860000000000007,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.7152017066255212,
+    "sum_eta": 0.000149464700371027,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.3171363142328962
+   },
+   {
+    "cand": 2,
+    "P0": -0.0025660318788141012,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.346000000000001,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.8727239072322845,
+    "sum_eta": 1.1645257472991943e-05,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.2782252100306257
+   },
+   {
+    "cand": 3,
+    "P0": -0.00560234859585762,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.5180000000000011,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 1.697907529771328,
+    "sum_eta": -2.8595328330993652e-05,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.6567704571417599
+   },
+   {
+    "cand": 4,
+    "P0": -0.007509640883654356,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.8540000000000006,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.7944336347281933,
+    "sum_eta": -1.569290179759264e-05,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.6919852899844585
+   },
+   {
+    "cand": 5,
+    "P0": -0.007835781201720238,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.7060000000000005,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 1.0897822007536888,
+    "sum_eta": -3.595021553337574e-06,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.400584925525549
+   },
+   {
+    "cand": 6,
+    "P0": -0.014331086538732052,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.8940000000000015,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 2.8949495889246464,
+    "sum_eta": 0.0010535395704209805,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.6930752065973982
+   },
+   {
+    "cand": 7,
+    "P0": -0.020287208259105682,
+    "we_win": false,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 0.6680000000000005,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 0.12789849564433098,
+    "sum_eta": 0.03302161395549774,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 1.457634199970129
+   },
+   {
+    "cand": 8,
+    "P0": -0.025996608659625053,
+    "we_win": false,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 0.6460000000000005,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 0.000122755765914917,
+    "sum_eta": -1.2733042240142822e-05,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 1.7238786114386349
+   },
+   {
+    "cand": 9,
+    "P0": -0.026448994874954224,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.8360000000000006,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.7605469059199095,
+    "sum_eta": -8.545815944671631e-06,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.966249693744543
+   },
+   {
+    "cand": 10,
+    "P0": -0.02922196500003338,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.8840000000000007,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.6734180003404617,
+    "sum_eta": -9.953975677490234e-06,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.5521410791755583
+   },
+   {
+    "cand": 11,
+    "P0": -0.031834520399570465,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.470000000000001,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 3.3252233266830444,
+    "sum_eta": 0.0021885763853788376,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.7244346141815186
+   },
+   {
+    "cand": 12,
+    "P0": -0.036193348467350006,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.7640000000000006,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.5648909583687782,
+    "sum_eta": 0.0015129148960113525,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.2064804924658565
+   },
+   {
+    "cand": 13,
+    "P0": -0.04089836776256561,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.9420000000000007,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.5846564844250679,
+    "sum_eta": 1.519918441772461e-05,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 2.2317440403631954
+   },
+   {
+    "cand": 14,
+    "P0": -0.04161638021469116,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.6660000000000005,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 1.2311836555600166,
+    "sum_eta": -2.6810914278030396e-05,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.9157843483618526
+   },
+   {
+    "cand": 15,
+    "P0": -0.04238489642739296,
+    "we_win": true,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 0.7660000000000006,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.7116850912570953,
+    "sum_eta": 0.00017729215323925018,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.1717347992590694
+   }
+  ]
+ },
+ "guard_gto_vs_hj_striker": {
+  "we": "G",
+  "opp": "hj",
+  "mode": "eq",
+  "k": 1,
+  "n_candidates": 16,
+  "quad_we_win_rate": 0.625,
+  "quad_we_win_rate_first8": 0.625,
+  "boundary_exits": 0,
+  "boundary_exits_first8": 0,
+  "min_wall_clearance": 0.4524601854088761,
+  "demo_candidate": 0,
+  "demo_we_win": true,
+  "rows": [
+   {
+    "cand": 0,
+    "P0": 0.30999070405960083,
+    "we_win": true,
+    "striker_win": false,
+    "events": [],
+    "sum_gift": 0.0016587898135185242,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.138402189326857
+   },
+   {
+    "cand": 1,
+    "P0": 0.32259494066238403,
+    "we_win": true,
+    "striker_win": false,
+    "events": [],
+    "sum_gift": 0.0003477334976196289,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 0.5046548162893698
+   },
+   {
+    "cand": 2,
+    "P0": 0.33493730425834656,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.2260000000000009,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 2.372264862060547e-05,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.7039470566443233
+   },
+   {
+    "cand": 3,
+    "P0": 0.33471325039863586,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.354000000000001,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.00013250112533569336,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.954516406646274
+   },
+   {
+    "cand": 4,
+    "P0": 0.33596283197402954,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.1840000000000008,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 5.364418029785156e-07,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.9381780839265481
+   },
+   {
+    "cand": 5,
+    "P0": 0.3221402168273926,
+    "we_win": true,
+    "striker_win": false,
+    "events": [],
+    "sum_gift": 0.00029346346855163574,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 0.5137539077372724
+   },
+   {
+    "cand": 6,
+    "P0": 0.3408157229423523,
+    "we_win": true,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 1.7220000000000013,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 0.00014612078666687012,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 0.7514206864291442
+   },
+   {
+    "cand": 7,
+    "P0": 0.3122292459011078,
+    "we_win": true,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 1.7680000000000013,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 0.0005843043327331543,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 0.6009169116624271
+   },
+   {
+    "cand": 8,
+    "P0": 0.33665791153907776,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.6560000000000012,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.00012010335922241211,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.1547172760417292
+   },
+   {
+    "cand": 9,
+    "P0": 0.33268675208091736,
+    "we_win": true,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 0.6220000000000004,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 4.470348358154297e-07,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 2.111475586007213
+   },
+   {
+    "cand": 10,
+    "P0": 0.3119979202747345,
+    "we_win": true,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 0.6280000000000004,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 5.930662155151367e-06,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 2.274125326984289
+   },
+   {
+    "cand": 11,
+    "P0": 0.33236777782440186,
+    "we_win": true,
+    "striker_win": false,
+    "events": [],
+    "sum_gift": 0.0006311237812042236,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 0.516751543460078
+   },
+   {
+    "cand": 12,
+    "P0": 0.3327834904193878,
+    "we_win": true,
+    "striker_win": false,
+    "events": [],
+    "sum_gift": 0.0003923475742340088,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 0.4524601854088761
+   },
+   {
+    "cand": 13,
+    "P0": 0.331587553024292,
+    "we_win": true,
+    "striker_win": false,
+    "events": [
+     {
+      "t": 0.7340000000000005,
+      "env": 0,
+      "i": 0,
+      "j": 1,
+      "kind": "cross"
+     }
+    ],
+    "sum_gift": 0.00032633543014526367,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 1,
+    "friendly": 0,
+    "min_wall": 2.593454599380493
+   },
+   {
+    "cand": 14,
+    "P0": 0.32160836458206177,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.7180000000000013,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 0.0002671480178833008,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.6181607140234737
+   },
+   {
+    "cand": 15,
+    "P0": 0.3341369032859802,
+    "we_win": false,
+    "striker_win": true,
+    "events": [
+     {
+      "t": 1.5720000000000012,
+      "env": 0,
+      "i": 0,
+      "j": -1,
+      "kind": "arrival"
+     }
+    ],
+    "sum_gift": 1.1920928955078125e-07,
+    "sum_eta": 0.0,
+    "boundary_s": 0,
+    "boundary_g": 0,
+    "cross": 0,
+    "friendly": 0,
+    "min_wall": 1.5539213116259294
+   }
+  ]
+ }
+}

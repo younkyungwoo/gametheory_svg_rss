@@ -1,0 +1,13 @@
+/usr/lib/python3.12/subprocess.py:1885: RuntimeWarning: os.fork() was called. os.fork() is incompatible with multithreaded code, and JAX is multithreaded, so this will likely lead to a deadlock.
+  self.pid = _fork_exec(
+f1_1v1_ep377_old striker_win False events [{'t': 3.119999999999878, 'env': 0, 'i': 0, 'j': -1, 'kind': 'boundary'}]
+f1_1v1_ep377_brake striker_win False events [{'t': 2.121999999999988, 'env': 0, 'i': 0, 'j': 1, 'kind': 'cross'}]
+Traceback (most recent call last):
+  File "/home/ubuntu/svg_sim/n2_brake/videos.py", line 130, in <module>
+    main()
+  File "/home/ubuntu/svg_sim/n2_brake/videos.py", line 120, in main
+    export_html(eps, eps[0][2], os.path.join(OUT, "videos", f"replay_f1_ep{a.ep}.html"),
+  File "/home/ubuntu/svg_sim/svg/render.py", line 154, in export_html
+    episodes=[_episode_json(n, tr, cfg) for n, tr in episodes],
+                                            ^^^^^
+ValueError: too many values to unpack (expected 2)

@@ -1,0 +1,6 @@
+iter 0: J_sigma +0.383 | improvement over incumbent (paired, +-SE): MAPPO S -0.011+-0.012 G +0.000+-0.000 | CEM S -0.063+-0.024 G -0.014+-0.025
+iter 1: J_sigma +0.364 | improvement over incumbent (paired, +-SE): MAPPO S +0.021+-0.022 G +0.000+-0.000 | CEM S +0.062+-0.026 G -0.050+-0.026
+iter 2: J_sigma +0.454 | improvement over incumbent (paired, +-SE): MAPPO S +0.001+-0.016 G -0.025+-0.008 | CEM S -0.066+-0.025 G +0.031+-0.024
+iter 3: J_sigma +0.399 | improvement over incumbent (paired, +-SE): MAPPO S -0.002+-0.015 G +0.000+-0.000 | CEM S -0.002+-0.021 G -0.048+-0.032
+iter 4: J_sigma +0.417 | improvement over incumbent (paired, +-SE): MAPPO S +0.000+-0.017 G +0.000+-0.000 | CEM S -0.040+-0.022 G -0.060+-0.029
+iter 5: J_sigma +0.451 | improvement over incumbent (paired, +-SE): MAPPO S +0.001+-0.012 G +0.000+-0.000 | CEM S -0.006+-0.017 G -0.056+-0.032

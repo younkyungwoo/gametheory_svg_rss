@@ -47,6 +47,17 @@ class GameConfig:
     cbf_d_safe: float = 0.55             # teammate safety distance used by the CBF
     cbf_alpha: float = 4.0
     cbf_wall_margin: float = 0.45        # keep this far from arena walls/floor/ceiling
+    # braking-distance wall/floor/ceiling constraint (svg/cbf.py; off by default = original behavior).
+    # On: speed toward each bound <= min(alpha d, sqrt(2 a d + (a tau)^2) - a tau), d = distance to the
+    # margin plane, i.e. the drone can always stop (decel a after a lag tau) before the margin plane.
+    cbf_brake: bool = False
+    cbf_brake_a: float = 4.0             # braking deceleration the plant can deliver (m/s^2)
+    cbf_brake_tau: float = 0.2           # command-to-deceleration lag of the plant (s)
+    cbf_brake_team: bool = False         # same braking profile on the teammate barrier (closing speed)
+    # ceiling only (upward approach; the quad decelerates a climb worst, n2_brake/README.md).
+    # None = same as cbf_brake_a / cbf_brake_tau. Used only when cbf_brake=True.
+    cbf_brake_a_up: float | None = 2.0
+    cbf_brake_tau_up: float | None = 0.3
     # planar mode (F1): all drones hold z = z_plane
     planar: bool = False
     z_plane: float = 2.5

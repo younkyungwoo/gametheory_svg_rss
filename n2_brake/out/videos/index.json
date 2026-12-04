@@ -1,0 +1,62 @@
+[
+ {
+  "file": "f1_1v1_ep377_old.mp4",
+  "title": "F1 1v1 ep 377, first-order wall CBF: Guard wins, boundary exit",
+  "formulation": "F1",
+  "game": "1v1",
+  "ep": 377,
+  "V0": 0.3136642873287201,
+  "cfg": "old",
+  "striker_win": false,
+  "counters": {
+   "cross": 0,
+   "friendly_s": 0,
+   "friendly_g": 0,
+   "boundary_s": 1,
+   "boundary_g": 0,
+   "guards_lost_cross": 0,
+   "strikers_lost_cross": 0
+  }
+ },
+ {
+  "file": "f1_1v1_ep377_brake.mp4",
+  "title": "F1 1v1 ep 377, braking CBF a=4 tau=0.2: Guard wins",
+  "formulation": "F1",
+  "game": "1v1",
+  "ep": 377,
+  "V0": 0.3136642873287201,
+  "cfg": "brake",
+  "striker_win": false,
+  "counters": {
+   "cross": 1,
+   "friendly_s": 0,
+   "friendly_g": 0,
+   "boundary_s": 0,
+   "boundary_g": 0,
+   "guards_lost_cross": 1,
+   "strikers_lost_cross": 1
+  }
+ },
+ {
+  "file": "f2_sweeper_vs_sigmaGstar_s914000_e8_none.mp4",
+  "title": "F2 sweeper vs sigmaG*: first-order CBF, no governor: Strikers win, 1 boundary exit(s)",
+  "formulation": "F2",
+  "pair": "sweeper vs sigmaG*",
+  "seed": 914000,
+  "env": 8,
+  "cfg": "none",
+  "striker_win": true,
+  "boundary": 1
+ },
+ {
+  "file": "f2_sweeper_vs_sigmaGstar_s914000_e8_new.mp4",
+  "title": "F2 sweeper vs sigmaG*: braking CBF, no governor: Strikers win, no exit",
+  "formulation": "F2",
+  "pair": "sweeper vs sigmaG*",
+  "seed": 914000,
+  "env": 8,
+  "cfg": "new",
+  "striker_win": true,
+  "boundary": 0
+ }
+]

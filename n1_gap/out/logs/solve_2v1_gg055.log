@@ -1,0 +1,1 @@
+{"game": "2v1", "N": 41, "dv": 0.0, "ddc": 0.0, "dc_gg": 0.55, "scheme": "godunov", "g_scale": 5.0, "iterations": 640, "horizon": 4.00000000000004, "wall_s": 328.4569172859192, "frac_V_le_0": 0.59425}

@@ -19,6 +19,8 @@ Guard family: layered interposition (inner/outer radii), coalition assignment
 """
 from __future__ import annotations
 
+import os
+
 import numpy as np
 
 from svg.config import GameConfig
@@ -62,9 +64,16 @@ def keep_in(u, pos, gain=4.0):
 GOV_LO = np.array([-4.5, -4.5, 0.7])
 GOV_HI = np.array([4.5, 4.5, 4.3])
 GOV_A, GOV_TAU = 4.0, 0.2
+# Switch (default on = original behavior). Off is meant for use with the braking constraint inside the
+# shared filter (GameConfig.cbf_brake=True, svg/cbf.py), see n2_brake/. Set the module flag
+# (policies.GOVERNOR_ON = False, read at call time, so MAPPO wrappers follow it too) or the
+# environment variable SVG_F2_GOVERNOR=0 before import.
+GOVERNOR_ON = os.environ.get("SVG_F2_GOVERNOR", "1") != "0"
 
 
 def governor(u, pos):
+    if not GOVERNOR_ON:
+        return u
     at = GOV_A * GOV_TAU
     dlo = np.maximum(pos - GOV_LO, 0.0)
     dhi = np.maximum(GOV_HI - pos, 0.0)
