@@ -17,11 +17,11 @@ Tested on Ubuntu 24.04, NVIDIA RTX PRO 5000 Blackwell (48 GB), CUDA 12 wheels fo
 Offscreen rendering needs `MUJOCO_GL=egl`; the interactive viewer needs a display (`DISPLAY=:0` on the VNC server).
 
 **Not in git (too large):** the HJ value grids in `f1_hj/out/` (`V_1v1.npz` 1.3 GB,
-`V_2v1.npy` 19 GB, `V_2v1_fp16.npy` 9.5 GB). `V_1v1.npz`, `V_2v1_fp16.npy` and the grid JSONs are in the
-Google Drive folder `gametheory_svg_rss_large_files` in My Drive
-(https://drive.google.com/drive/folders/1e87vmKsK4a7WIDt3vnt_LiQNJQl9GEIk; README there has checksums).
-The float32 `V_2v1.npy` exceeded the Drive quota: use the fp16 copy renamed to `V_2v1.npy`, or regenerate it
-with the solver commands in `f1_hj/README.md` (≈2 min for 1v1 and ≈2.5 min for 2v1 on the GPU). F3 needs them to rerun.
+`V_2v1.npy` 19 GB, `V_2v1_fp16.npy` 9.5 GB). They are not stored anywhere else; regenerate them with the
+solver commands in `f1_hj/README.md` (≈2 min for 1v1, ≈3 min and ~29 GB GPU memory for 2v1). Regeneration was
+tested on 2026-12-04 and reproduced both grids bit-identically. F3 needs them to rerun. Checksums of the originals
+are in the Google Drive folder `gametheory_svg_rss_large_files` in My Drive
+(https://drive.google.com/drive/folders/1e87vmKsK4a7WIDt3vnt_LiQNJQl9GEIk).
 `paper/` is also generated (`python make_paper.py`).
 
 ## Match rules (svg/config.py → `GameConfig`)
