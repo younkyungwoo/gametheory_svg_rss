@@ -25,10 +25,10 @@ RHO, DC, RP, HALF = 5 / 6, 0.25, 1.0, 5.0
 GUARDS = np.array([[-0.35, 3.12], [2.21, -1.90], [0.81, 2.60], [2.59, 1.50], [2.75, -0.51]])
 STRIKERS = np.array([[-2.5, 2.3], [3.9, -1.0]])
 
-BG, ARENA, GRID = "#0b1530", "#0f1f3b", "#1a2d4f"
-C_TXT, C_PORT = "#d7deea", "#f2c14e"
-C_S, C_G = "#ff8a50", "#5ec8ff"
-plt.rcParams.update({"font.family": "sans-serif", "font.size": 8, "pdf.fonttype": 42})
+BG, ARENA, GRID = "white", "white", "#e9e9e9"          # light style, matches the other paper figures
+C_TXT, C_PORT, C_PORT_EDGE = "black", "#ffd166", "#b8860b"
+C_S, C_G = "#d1495b", "#1f4e9c"                          # Striker / Guard colors of fig_brt_slices
+plt.rcParams.update({"font.family": "serif", "mathtext.fontset": "cm", "font.size": 8, "pdf.fonttype": 42})
 
 
 def omega_union(P, pS):
@@ -65,8 +65,6 @@ def runs(ok):
 
 
 def quad(ax, p, color, size=0.32, alpha=1.0, z=8):
-    for r, a in [(0.75, 0.06), (0.55, 0.10), (0.4, 0.14)]:
-        ax.add_patch(Circle(p, r, fc=color, ec="none", alpha=a * alpha, zorder=z))
     d = size * 0.62
     for sx in (-1, 1):
         for sy in (-1, 1):
@@ -78,23 +76,23 @@ def quad(ax, p, color, size=0.32, alpha=1.0, z=8):
 
 def pill(ax, xy, text, color):
     ax.text(*xy, text, color=color, fontsize=7.5, ha="left", va="center", zorder=12,
-            bbox=dict(boxstyle="round,pad=0.35,rounding_size=0.8", fc=BG, ec=color, lw=0.8, alpha=0.9))
+            bbox=dict(boxstyle="round,pad=0.35,rounding_size=0.8", fc="white", ec=color, lw=0.8, alpha=0.95))
 
 
 def panel(ax, k, title, note, lab_S, lab_G):
     ax.set_facecolor(BG)
     arena = FancyBboxPatch((-HALF, -HALF), 2 * HALF, 2 * HALF, boxstyle="round,pad=0,rounding_size=0.35",
-                           fc=ARENA, ec="#2a3d63", lw=0.8, zorder=0)
+                           fc=ARENA, ec="black", lw=0.8, zorder=0)
     ax.add_patch(arena)
     for v in np.arange(-4, 5):
-        ax.plot([v, v], [-HALF, HALF], color=GRID, lw=0.4, zorder=1)
-        ax.plot([-HALF, HALF], [v, v], color=GRID, lw=0.4, zorder=1)
+        ax.plot([v, v], [-HALF, HALF], color=GRID, lw=0.4, zorder=1)[0].set_clip_path(arena)
+        ax.plot([-HALF, HALF], [v, v], color=GRID, lw=0.4, zorder=1)[0].set_clip_path(arena)
     pS = STRIKERS[k]
     # Guard dominance regions w.r.t. this Striker
     xs = np.linspace(-HALF, HALF, 801)
     X, Y = np.meshgrid(xs, xs)
     U = omega_union(np.stack([X, Y], -1), pS).astype(float)
-    cf = ax.contourf(X, Y, U, levels=[0.5, 1.5], colors=[C_G], alpha=0.16, zorder=2)
+    cf = ax.contourf(X, Y, U, levels=[0.5, 1.5], colors=[C_G], alpha=0.12, zorder=2)
     cl = ax.contour(X, Y, U, levels=[0.5], colors=[C_G], linewidths=1.0, alpha=0.9, zorder=3)
     for c in (cf, cl):
         c.set_clip_path(arena)
@@ -102,15 +100,12 @@ def panel(ax, k, title, note, lab_S, lab_G):
     T, ok = clear_targets(pS)
     for r in runs(ok):
         poly = np.vstack([pS, T[r]])
-        ax.add_patch(Polygon(poly, closed=True, fc=C_S, ec="none", alpha=0.35, zorder=4))
+        ax.add_patch(Polygon(poly, closed=True, fc=C_S, ec="none", alpha=0.28, zorder=4))
         for e in (r[0], r[-1]):
             ax.plot([pS[0], T[e, 0]], [pS[1], T[e, 1]], color=C_S, lw=1.2, zorder=5)
-    # target
-    for rr, a in [(RP * 1.25, 0.05), (RP * 1.1, 0.08)]:
-        ax.add_patch(Circle((0, 0), rr, fc=C_PORT, ec="none", alpha=a, zorder=5))
-    ax.add_patch(Circle((0, 0), RP, fc=C_PORT, alpha=0.10, ec="none", zorder=5))
-    ax.add_patch(Circle((0, 0), RP, fill=False, ec=C_PORT, lw=1.1, ls=(0, (4, 3)), zorder=6))
-    ax.text(0, 0, r"$\mathcal{T}$", color=C_PORT, ha="center", va="center", fontsize=10, zorder=6)
+    # target (same style as fig_brt_slices)
+    ax.add_patch(Circle((0, 0), RP, fc=C_PORT, ec=C_PORT_EDGE, lw=0.8, zorder=6))
+    ax.text(0, 0, r"$\mathcal{T}$", color="black", ha="center", va="center", fontsize=9, zorder=6)
     # agents
     for g in GUARDS:
         quad(ax, g, C_G)
