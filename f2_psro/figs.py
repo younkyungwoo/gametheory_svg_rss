@@ -61,7 +61,7 @@ def main():
                       label=f"MAPPO self-play, indep. exploiters ({ex['mappo']['expl']:.2f})")
     ax[0].axhline(0, color="0.7", lw=0.6)
     k_or = next((h["iter"] for h in hist if h.get("J_brG_restarts") and len(h["J_brG_restarts"]) > 1), None)
-    if k_or is not None:     # Guard oracle strengthened from this iteration on (2 restarts x 12 CEM iters)
+    if k_or:                 # Guard oracle strengthened mid-run (2 restarts x 12 CEM iters); none if it was used from k = 0
         ax[0].axvline(k_or - 0.5, color="0.6", ls="--", lw=0.8)
         ax[0].text(k_or - 0.65, 0.8 * ax[0].get_ylim()[1], "stronger Guard\noracle from here",
                    fontsize=6, va="top", ha="right", color="0.4")
