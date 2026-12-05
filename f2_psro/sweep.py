@@ -43,7 +43,9 @@ from .psro import solve_zero_sum
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out")
 V_G = [3.6, 4.2, 4.8, 5.0, 5.4]          # rho = 0.6, 0.7, 0.8, 0.833, 0.9
-N_G = [3, 4, 5, 6]                        # N_G / N_S = 1, 1.33, 1.67, 2
+N_S = GameConfig().n_s
+# N_G / N_S: 3 Strikers -> 1 .. 2; 2 Strikers -> 2.5 .. 4 (fewer than half the Guards)
+N_G = [int(x) for x in os.environ["SVG_SWEEP_NG"].split(",")] if "SVG_SWEEP_NG" in os.environ else ([3, 4, 5, 6] if N_S == 3 else [5, 6, 7, 8])
 
 
 def quad_task(args):
@@ -147,7 +149,7 @@ def main():
                 return dict(n=int(len(cat["striker_win"])), striker_win=float(cat["striker_win"].mean()),
                             friendly=float(cat["friendly"].mean()), boundary=float(cat["boundary"].mean()),
                             cross=float(cat["cross"].mean()), deadlocks=float(cat["deadlocks"].mean()))
-            cell = dict(v_g=vg, rho=vg / 6.0, n_s=3, n_g=ng, ratio=ng / 3,
+            cell = dict(v_g=vg, rho=vg / 6.0, n_s=N_S, n_g=ng, ratio=ng / N_S,
                         J=Jm.tolist(), boundary=bnd.tolist(), friendly=ff.tolist(), cross=cr.tolist(),
                         seed_value=float(v_seed), seed_sigS=xs.tolist(), seed_sigG=ys.tolist(),
                         pool_value=float(v_pool), pool_sigS=xp.tolist(), pool_sigG=yp.tolist(),
