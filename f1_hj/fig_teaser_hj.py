@@ -44,7 +44,17 @@ G = {"G1": np.array([3.19, 2.48]), "G2": np.array([4.02, -0.15]),
 C_S, C_G, C_PORT, C_PORT_EDGE, C_TXT = "#d1495b", "#1f4e9c", "#ffd166", "#b8860b", "#222222"
 NAMES = {"SG": dict(S="S", G="G", att_pl="Strikers", att="Striker", a_att="a Striker", dfn="Guard", dfn_pl="Guards", capture="collision"),
          "DI": dict(S="I", G="D", att_pl="Intruders", att="intruder", a_att="an intruder", dfn="defender", dfn_pl="Defenders", capture="capture")}
-plt.rcParams.update({"font.family": "serif", "mathtext.fontset": "cm", "font.size": 8, "pdf.fonttype": 42})
+# Computer Modern for text and math (matches the paper), so bold/italic words (\mathbf, \mathit) match the text
+plt.rcParams.update({"font.family": "serif", "font.serif": ["cmr10"], "mathtext.fontset": "cm", "font.size": 8.6,
+                     "axes.unicode_minus": False, "axes.formatter.use_mathtext": True, "pdf.fonttype": 42})
+
+
+def bf(t):
+    return r"$\mathbf{" + t.replace(" ", r"\ ") + "}$"
+
+
+def it(t):
+    return r"$\mathit{" + t.replace(" ", r"\ ") + "}$"
 
 
 def compute(n=401):
@@ -115,7 +125,7 @@ def arrow(ax, p, q, color, lw=1.3, z=7):
 
 
 def callout(ax, xy_text, xy_point, text, color, conn="arc3"):
-    ax.annotate(text, xy=xy_point, xytext=xy_text, ha="left", va="center", fontsize=7.6, color=C_TXT, zorder=12,
+    ax.annotate(text, xy=xy_point, xytext=xy_text, ha="left", va="center", fontsize=7.6, color=C_TXT, zorder=12, linespacing=1.3,
                 annotation_clip=False,
                 bbox=dict(boxstyle="round,pad=0.4,rounding_size=0.6", fc="white", ec=color, lw=0.9),
                 arrowprops=dict(arrowstyle="-", color=color, lw=0.8, shrinkA=0, shrinkB=2, connectionstyle=conn))
@@ -166,15 +176,17 @@ def draw(data, naming):
                 color=C_S if k[0] == "S" else C_G, zorder=9)
 
     S1, S2, G1, G2 = (f"${n['S']}_1$", f"${n['S']}_2$", f"${n['G']}_1$", f"${n['G']}_2$")
+    att, dfn, dfns = bf(n["att"]), bf(n["dfn"]), bf(n["dfn"] + "s")
+    a_att = n["a_att"].split()[0] + " " + att
     callout(ax, (-10.2, 3.45), (-3.4, 2.4),
-            f"{n['att_pl']}: fast and few. Red: every start\nfrom which {n['a_att']} reaches $\\mathcal{{T}}$\n"
-            f"against all five {n['dfn']}s (HJ).\nDashed: Prop. 1 straight-path test. The\nband between is coarse HJ-grid error.", C_S)
+            f"{bf(n['att_pl'])}: fast and few. Red: every start\nfrom which {a_att} reaches $\\mathcal{{T}}$\n"
+            f"against all five {dfns} (HJ).\n{it('Dashed')}: Prop. 1 straight-path test. The\nband between is coarse HJ-grid error.", C_S)
     callout(ax, (-10.2, -2.6), S["S1"] + np.array([-0.35, -0.3]),
-            f"{S1} is inside: a straight path to $\\mathcal{{T}}$\n(wedge) that no {n['dfn']} reaches first.", C_S)
+            f"{it(n['S'] + '_1 is inside')}: a straight path to $\\mathcal{{T}}$\n(wedge) that no {dfn} reaches first.", C_S)
     callout(ax, (5.45, 3.6), (4.15, 2.15),
-            f"{n['dfn_pl']}: slow but many.\n{S2} is outside: {G1} and {G2} together\nstop it, though neither could alone.", C_G)
+            f"{bf(n['dfn_pl'])}: slow but many.\n{S2} is outside: {G1} and {G2} together\nstop it, though neither could alone.", C_G)
     callout(ax, (5.45, -3.1), hit + np.array([0.0, -0.2]),
-            f"A {n['capture']} removes both drones:\nstopping {S2} costs one {n['dfn']}.", "black",
+            f"A {n['capture']} removes both drones:\nstopping {S2} costs one {dfn}.", "black",
             conn="angle,angleA=0,angleB=90,rad=0")
     ax.set_xlim(-10.3, 12.2); ax.set_ylim(-HALF - 0.15, HALF + 0.15)
     ax.set_aspect("equal"); ax.axis("off")
@@ -186,7 +198,16 @@ def draw(data, naming):
 
 
 if __name__ == "__main__":
-    data = compute()
+    import pickle
+    cache = os.path.join(OUT, "fig_teaser_hj_cache.pkl")        # HJ evaluation is slow; keyed to the scene
+    key = (tuple(np.r_[tuple(S.values())].ravel()), tuple(np.r_[tuple(G.values())].ravel()))
+    data = None
+    if os.path.exists(cache):
+        k0, d0 = pickle.load(open(cache, "rb"))
+        data = d0 if k0 == key else None
+    if data is None:
+        data = compute()
+        pickle.dump((key, data), open(cache, "wb"))
     print("at the Strikers:", data[-1])
     draw(data, "SG")
     draw(data, "DI")
