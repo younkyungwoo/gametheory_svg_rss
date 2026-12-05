@@ -133,10 +133,10 @@ def draw(naming):
         ax.text(p[0] + lab[k][0], p[1] + lab[k][1], f"${n[k[0]]}_{k[1]}$", ha="center", va="center", fontsize=8.5,
                 color=C_S if k[0] == "S" else C_G, zorder=9)
 
-    att, dfn, dfns = bf(n["att"]), bf(n["dfn"]), bf(n["dfn"] + "s")
+    att, dfn, dfns = n["att"], n["dfn"], n["dfn"] + "s"      # bold only the team names before the colons
     S1, S2, G1, G2 = (f"${n['S']}_1$", f"${n['S']}_2$", f"${n['G']}_1$", f"${n['G']}_2$")
     callout(ax, (-10.2, 3.5), (-4.2, -0.4),
-            f"{bf(n['att_pl'])}: fast and few. Red ${n['OmS']}$: the\npoints an {att} reaches before every\n"
+            f"{bf(n['att_pl'])}: fast and few. Red ${n['OmS']}$: the\npoints {n['a_att']} {att} reaches before every\n"
             f"{dfn}. Blue ${n['OmG']}$: the points a {dfn}\nreaches first.", C_S)
     callout(ax, (-10.2, -2.7), S["S1"] + np.array([-0.4, 0.05]),
             f"{it(n['S'] + '_1 wins')}: a straight path to $\\mathcal{{T}}$\n(wedge) that stays in its ${n['OmS']}$.", C_S)
