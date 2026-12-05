@@ -49,12 +49,34 @@ EXAMPLE_S = {"1v1": [[4.0, 0.3], [3.5, -2.0], [4.3, 3.2]],
 
 
 def _save(fig, name):
-    fig.savefig(os.path.join(OUT, name + ".pdf"), bbox_inches="tight")
-    fig.savefig(os.path.join(OUT, name + ".png"), dpi=200, bbox_inches="tight")
+    fig.savefig(os.path.join(OUT, name + ".pdf"), dpi=600, bbox_inches="tight")
+    fig.savefig(os.path.join(OUT, name + ".png"), dpi=300, bbox_inches="tight")
     plt.close(fig)
 
 
-def slice_data(hv, guards, n=181, geo=None):
+def make_margin(rho=RHO, dc=DC, r_port=RP, n_targets=360, n_seg=300):
+    """Continuous version of the Prop. 1 certificate, for smooth contours.
+    m(p_S) = max over port-boundary points q of  min over the segment [p_S, q] and over Guards of
+             (||p - p_G|| - d_c - rho ||p - p_S||).
+    m > 0  <=>  some straight segment to the port avoids every Omega_G  (= geometry.arrives_first)."""
+    import jax
+    import jax.numpy as jnp
+    th = jnp.linspace(0, 2 * jnp.pi, n_targets, endpoint=False)
+    T = r_port * jnp.stack([jnp.cos(th), jnp.sin(th)], -1)
+    s = jnp.linspace(0.0, 1.0, n_seg)
+
+    @jax.jit
+    def margin(pS, pG):                       # pS (B,2), pG (k,2) -> (B,)
+        seg = pS[:, None, None, :] + s[None, None, :, None] * (T[None, :, None, :] - pS[:, None, None, :])
+        dS = jnp.linalg.norm(seg - pS[:, None, None, :], axis=-1)
+        val = jnp.full(dS.shape, jnp.inf)
+        for i in range(pG.shape[0]):
+            val = jnp.minimum(val, jnp.linalg.norm(seg - pG[i], axis=-1) - dc - rho * dS)
+        return jnp.max(jnp.min(val, axis=-1), axis=-1)
+    return margin
+
+
+def slice_data(hv, guards, n=721, geo=None):
     import jax.numpy as jnp
     xs = np.linspace(-HALF, HALF, n)
     X, Y = np.meshgrid(xs, xs, indexing="xy")
@@ -75,21 +97,29 @@ def slice_data(hv, guards, n=181, geo=None):
         AF[i:i + 400] = np.asarray(g["arrives_first"])
         TF[i:i + 400] = np.asarray(g["target_free"])
     AF, TF = AF.reshape(n, n), TF.reshape(n, n)
+    mfn = make_margin()
+    Gj = jnp.asarray(np.asarray(guards, np.float32))
+    M = np.concatenate([np.asarray(mfn(jnp.asarray(P[i:i + 400]), Gj)) for i in range(0, len(P), 400)]).reshape(n, n)
+    AF = M > 0                                 # same test as geometry.arrives_first, from the continuous margin
     # invalid Striker positions: inside port or within dc of a Guard
     inval = np.hypot(X, Y) <= RP
     for gp in guards:
         inval |= np.hypot(X - gp[0], Y - gp[1]) <= DC
-    return xs, X, Y, V, AF, TF, inval, Vsh
+    return xs, X, Y, V, AF, TF, inval, Vsh, M
 
 
-def draw_slice(ax, xs, X, Y, V, AF, TF, inval, guards, s_ex, title, Vsh=None):
-    cls = np.zeros(V.shape, int)                 # 0 guard win
-    cls[(V <= 0) & AF] = 1                       # arrives-first & BRT
-    cls[(V <= 0) & ~AF] = 2                      # detour win
-    cls[(V > 0) & AF] = 3                        # Prop. 1 and HJ disagree (any distance from the boundary)
-    cls = np.ma.masked_where(inval, cls)
-    cmap = ListedColormap([C_G, C_AF, C_DET, C_BAD1])
-    ax.pcolormesh(X, Y, cls, cmap=cmap, vmin=-0.5, vmax=3.5, shading="nearest", rasterized=True)
+def draw_slice(ax, xs, X, Y, V, AF, TF, inval, guards, s_ex, title, Vsh=None, M=None):
+    """Regions are filled contours of two continuous fields (vector edges, smooth at any zoom):
+    V (HJ value) and M (Prop. 1 clearance margin, M > 0 <=> certified).
+    dark green: V <= 0;  orange: M > 0;  light green on top: V <= 0 and M > 0.
+    Net effect: light green = certified & V <= 0, dark green = V <= 0 only (detour),
+    orange = certified & V > 0 (disagreement), white = neither (Guard wins)."""
+    big = 1e3
+    Vm = np.where(inval, np.nan, V)
+    Mm = np.where(inval, np.nan, M)
+    ax.contourf(X, Y, Vm, levels=[-big, 0.0], colors=[C_DET], antialiased=True)
+    ax.contourf(X, Y, Mm, levels=[0.0, big], colors=[C_BAD1], antialiased=True)
+    ax.contourf(X, Y, np.minimum(-Vm, Mm), levels=[0.0, big], colors=[C_AF], antialiased=True)
     ax.contour(X, Y, np.ma.masked_where(inval, V), levels=[0.0], colors="k", linewidths=0.9)
     ax.add_patch(Circle((0, 0), RP, fc="#ffd166", ec="#b8860b", lw=0.8, zorder=3))
     ax.text(0, 0, r"$\mathcal{T}$", ha="center", va="center", fontsize=8, zorder=4)
@@ -103,7 +133,7 @@ def draw_slice(ax, xs, X, Y, V, AF, TF, inval, guards, s_ex, title, Vsh=None):
 def fig_slices():
     from hj_value import HJValue
     from geometry import make_geometry
-    geo = make_geometry(r_port=RP, rho=RHO, dc=DC, n_targets=144, n_seg=100)
+    geo = make_geometry(r_port=RP, rho=RHO, dc=DC, n_targets=360, n_seg=300)
     stats = {}
     fig, axes = plt.subplots(2, 3, figsize=(7.0, 4.9))
     for row, tag in enumerate(["1v1", "2v1"]):
@@ -112,7 +142,7 @@ def fig_slices():
             continue
         hv = HJValue.load(path) if tag == "1v1" else HJValue.load(path, dtype="float16")
         for col, (title, guards) in enumerate(SLICES[tag]):
-            xs, X, Y, V, AF, TF, inval, Vsh = slice_data(hv, guards, geo=geo)
+            xs, X, Y, V, AF, TF, inval, Vsh, M = slice_data(hv, guards, geo=geo)
             ok = ~inval
             stats[f"{tag}:{title}"] = dict(
                 frac_BRT=float((V[ok] <= 0).mean()), frac_AF=float(AF[ok].mean()),
@@ -123,7 +153,7 @@ def fig_slices():
                 blocked_free_guard_win=float(((TF & ~AF) & (V > 0))[ok].sum() / max((TF & ~AF)[ok].sum(), 1)))
             ax = axes[row, col]
             letter = "abcdef"[3 * row + col]
-            draw_slice(ax, xs, X, Y, V, AF, TF, inval, guards, EXAMPLE_S[tag][col], f"({letter}) {title}", Vsh)
+            draw_slice(ax, xs, X, Y, V, AF, TF, inval, guards, EXAMPLE_S[tag][col], f"({letter}) {title}", Vsh, M)
             if col == 0:
                 ax.set_ylabel(("1 Striker vs 1 Guard" if tag == "1v1" else "1 Striker vs 2 Guards") + "\n$y_S$ [m]")
             if row == 1:
@@ -131,7 +161,7 @@ def fig_slices():
             # per-panel single figures too
             f1, a1 = plt.subplots(figsize=(3.2, 3.2))
             lbl = "1S vs 1G" if tag == "1v1" else "1S vs 2G"
-            draw_slice(a1, xs, X, Y, V, AF, TF, inval, guards, EXAMPLE_S[tag][col], f"{lbl}: {title}", Vsh)
+            draw_slice(a1, xs, X, Y, V, AF, TF, inval, guards, EXAMPLE_S[tag][col], f"{lbl}: {title}", Vsh, M)
             _save(f1, f"slice_{tag}_{col}")
         del hv
     handles = [Patch(fc=C_AF, ec="k", lw=0.3, label="Striker wins: clear straight path (Prop. 1)"),
