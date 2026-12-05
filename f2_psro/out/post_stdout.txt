@@ -1,0 +1,24 @@
+figures written to /home/ubuntu/svg_sim/f2_psro/out
+libEGL warning: pci id for fd 3: 10de:2bb3, driver (null)
+
+pci id for fd 4: 10de:2bb3, driver (null)
+pci id for fd 5: 10de:2bb3, driver (null)
+libEGL warning: egl: failed to create dri2 screen
+libEGL warning: pci id for fd 3: 10de:2bb3, driver (null)
+
+pci id for fd 4: 10de:2bb3, driver (null)
+pci id for fd 5: 10de:2bb3, driver (null)
+libEGL warning: egl: failed to create dri2 screen
+libEGL warning: pci id for fd 3: 10de:2bb3, driver (null)
+
+libEGL warning: egl: failed to create dri2 screen
+libEGL warning: egl: failed to create dri2 screen
+libEGL warning: NEEDS EXTENSION: falling back to kms_swrast
+equilibrium_match {'desc': 'sigma_S* vs sigma_G* (final PSRO meta-strategies)', 'seed': 6, 'striker_win': False, 't_end': 0.9800000000000008, 'events': [(0.41, 'cross'), (0.96, 'cross')]}
+split_attack {'desc': 'split penetration beats the equilibrium Guards', 'seed': 1, 'striker_win': True, 't_end': 0.7400000000000005, 'events': [(0.34, 'cross'), (0.74, 'arrival')]}
+feint {'desc': 'feint: axis switch induces Guard reassignment', 'seed': 0, 'striker_win': True, 't_end': 1.260000000000001, 'events': [(0.92, 'cross'), (1.26, 'arrival')]}
+coalition_interception {'desc': 'pair (coalition) interception, Guard win', 'seed': 21, 'striker_win': False, 't_end': 6.219999999999537, 'events': [(0.51, 'cross'), (6.21, 'cross')]}
+critical_guard_sweep {'desc': 'Striker sweeps a critical Guard', 'seed': 0, 'striker_win': True, 't_end': 5.7799999999995855, 'events': [(2.89, 'cross'), (5.78, 'arrival')]}
+figures written to /home/ubuntu/svg_sim/f2_psro/out
+wrote fig_sweep
+wrote table_sweep.tex

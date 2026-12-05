@@ -1,0 +1,601 @@
+[iter 0] |PiS|=4 |PiG|=4 meta-value v=-0.340 (striker win 0.330) matrix 8s
+   sigma_S: direct_split:0.84, bubble_skirt:0.16
+   sigma_G: layered:0.44, coalition:0.56
+    CEM[S] it=0 best=-0.258 mean=-0.389 sd=0.215
+    CEM[S] it=1 best=-0.180 mean=-0.286 sd=0.175
+    CEM[S] it=2 best=-0.164 mean=-0.288 sd=0.147
+    CEM[S] it=3 best=-0.172 mean=-0.292 sd=0.113
+    CEM[S] it=4 best=-0.148 mean=-0.260 sd=0.099
+    CEM[S] it=5 best=-0.156 mean=-0.258 sd=0.090
+    CEM[S] it=6 best=-0.211 mean=-0.293 sd=0.090
+    CEM[S] it=7 best=-0.102 mean=-0.221 sd=0.079
+    CEM[S] it=8 best=-0.047 mean=-0.174 sd=0.075
+    CEM[S] it=9 best=-0.117 mean=-0.236 sd=0.072
+    CEM[G] it=0 best=-0.352 mean=+0.057 sd=0.234
+    CEM[G] it=1 best=-0.336 mean=-0.114 sd=0.199
+    CEM[G] it=2 best=-0.406 mean=-0.224 sd=0.166
+    CEM[G] it=3 best=-0.484 mean=-0.324 sd=0.131
+    CEM[G] it=4 best=-0.461 mean=-0.369 sd=0.109
+    CEM[G] it=5 best=-0.414 mean=-0.335 sd=0.099
+    CEM[G] it=6 best=-0.516 mean=-0.418 sd=0.086
+    CEM[G] it=7 best=-0.547 mean=-0.469 sd=0.081
+    CEM[G] it=8 best=-0.500 mean=-0.433 sd=0.075
+    CEM[G] it=9 best=-0.484 mean=-0.401 sd=0.065
+    CEM[G] it=10 best=-0.539 mean=-0.493 sd=0.062
+    CEM[G] it=11 best=-0.461 mean=-0.413 sd=0.060
+    CEM[G] restart 0: J=-0.430
+    CEM[G] it=0 best=-0.242 mean=+0.461 sd=0.255
+    CEM[G] it=1 best=-0.359 mean=+0.059 sd=0.208
+    CEM[G] it=2 best=-0.383 mean=-0.087 sd=0.172
+    CEM[G] it=3 best=-0.359 mean=-0.245 sd=0.144
+    CEM[G] it=4 best=-0.562 mean=-0.345 sd=0.119
+    CEM[G] it=5 best=-0.352 mean=-0.233 sd=0.102
+    CEM[G] it=6 best=-0.461 mean=-0.373 sd=0.096
+    CEM[G] it=7 best=-0.453 mean=-0.393 sd=0.083
+    CEM[G] it=8 best=-0.461 mean=-0.368 sd=0.075
+    CEM[G] it=9 best=-0.523 mean=-0.456 sd=0.066
+    CEM[G] it=10 best=-0.430 mean=-0.330 sd=0.067
+    CEM[G] it=11 best=-0.492 mean=-0.449 sd=0.063
+    CEM[G] restart 1: J=-0.428
+   BR_S J=-0.123  BR_G J=-0.430  Expl=0.307  (423s)
+[iter 1] |PiS|=5 |PiG|=5 meta-value v=-0.301 (striker win 0.350) matrix 9s
+   sigma_S: BR_S0:1.00
+   sigma_G: BR_G0:1.00
+    CEM[S] it=0 best=+0.195 mean=-0.363 sd=0.211
+    CEM[S] it=1 best=+0.047 mean=-0.242 sd=0.167
+    CEM[S] it=2 best=+0.227 mean=-0.138 sd=0.140
+    CEM[S] it=3 best=+0.281 mean=-0.065 sd=0.118
+    CEM[S] it=4 best=+0.383 mean=+0.065 sd=0.096
+    CEM[S] it=5 best=+0.359 mean=+0.186 sd=0.084
+    CEM[S] it=6 best=+0.344 mean=+0.242 sd=0.073
+    CEM[S] it=7 best=+0.312 mean=+0.204 sd=0.068
+    CEM[S] it=8 best=+0.383 mean=+0.252 sd=0.065
+    CEM[S] it=9 best=+0.508 mean=+0.335 sd=0.062
+    CEM[G] it=0 best=-0.227 mean=+0.182 sd=0.230
+    CEM[G] it=1 best=-0.383 mean=-0.079 sd=0.164
+    CEM[G] it=2 best=-0.406 mean=-0.199 sd=0.141
+    CEM[G] it=3 best=-0.375 mean=-0.236 sd=0.120
+    CEM[G] it=4 best=-0.500 mean=-0.357 sd=0.094
+    CEM[G] it=5 best=-0.539 mean=-0.441 sd=0.079
+    CEM[G] it=6 best=-0.438 mean=-0.375 sd=0.072
+    CEM[G] it=7 best=-0.500 mean=-0.453 sd=0.072
+    CEM[G] it=8 best=-0.430 mean=-0.361 sd=0.066
+    CEM[G] it=9 best=-0.586 mean=-0.515 sd=0.061
+    CEM[G] it=10 best=-0.477 mean=-0.415 sd=0.055
+    CEM[G] it=11 best=-0.523 mean=-0.447 sd=0.053
+    CEM[G] restart 0: J=-0.402
+    CEM[G] it=0 best=+0.000 mean=+0.492 sd=0.232
+    CEM[G] it=1 best=-0.195 mean=+0.284 sd=0.191
+    CEM[G] it=2 best=-0.273 mean=+0.043 sd=0.167
+    CEM[G] it=3 best=-0.242 mean=-0.061 sd=0.145
+    CEM[G] it=4 best=-0.336 mean=-0.136 sd=0.132
+    CEM[G] it=5 best=-0.281 mean=-0.161 sd=0.117
+    CEM[G] it=6 best=-0.406 mean=-0.248 sd=0.100
+    CEM[G] it=7 best=-0.312 mean=-0.144 sd=0.094
+    CEM[G] it=8 best=-0.305 mean=-0.203 sd=0.080
+    CEM[G] it=9 best=-0.492 mean=-0.356 sd=0.086
+    CEM[G] it=10 best=-0.305 mean=-0.251 sd=0.076
+    CEM[G] it=11 best=-0.375 mean=-0.276 sd=0.068
+    CEM[G] restart 1: J=-0.326
+   BR_S J=+0.350  BR_G J=-0.402  Expl=0.752  (788s)
+[iter 2] |PiS|=6 |PiG|=6 meta-value v=+0.039 (striker win 0.520) matrix 15s
+   sigma_S: BR_S1:1.00
+   sigma_G: BR_G1:1.00
+    CEM[S] it=0 best=+0.156 mean=-0.336 sd=0.182
+    CEM[S] it=1 best=+0.195 mean=-0.201 sd=0.141
+    CEM[S] it=2 best=+0.328 mean=-0.011 sd=0.120
+    CEM[S] it=3 best=+0.328 mean=+0.109 sd=0.106
+    CEM[S] it=4 best=+0.430 mean=+0.116 sd=0.094
+    CEM[S] it=5 best=+0.367 mean=+0.224 sd=0.093
+    CEM[S] it=6 best=+0.422 mean=+0.242 sd=0.081
+    CEM[S] it=7 best=+0.430 mean=+0.271 sd=0.072
+    CEM[S] it=8 best=+0.406 mean=+0.205 sd=0.065
+    CEM[S] it=9 best=+0.469 mean=+0.239 sd=0.062
+    CEM[G] it=0 best=+0.016 mean=+0.461 sd=0.227
+    CEM[G] it=1 best=-0.070 mean=+0.210 sd=0.184
+    CEM[G] it=2 best=-0.086 mean=+0.102 sd=0.153
+    CEM[G] it=3 best=-0.047 mean=+0.072 sd=0.138
+    CEM[G] it=4 best=-0.172 mean=-0.008 sd=0.114
+    CEM[G] it=5 best=-0.188 mean=-0.012 sd=0.096
+    CEM[G] it=6 best=-0.352 mean=-0.147 sd=0.084
+    CEM[G] it=7 best=-0.125 mean=-0.041 sd=0.076
+    CEM[G] it=8 best=-0.180 mean=-0.112 sd=0.075
+    CEM[G] it=9 best=-0.281 mean=-0.151 sd=0.065
+    CEM[G] it=10 best=-0.305 mean=-0.147 sd=0.061
+    CEM[G] it=11 best=-0.203 mean=-0.122 sd=0.053
+    CEM[G] restart 0: J=-0.094
+    CEM[G] it=0 best=+0.078 mean=+0.419 sd=0.247
+    CEM[G] it=1 best=+0.016 mean=+0.295 sd=0.197
+    CEM[G] it=2 best=-0.031 mean=+0.191 sd=0.176
+    CEM[G] it=3 best=-0.023 mean=+0.106 sd=0.164
+    CEM[G] it=4 best=-0.016 mean=+0.119 sd=0.132
+    CEM[G] it=5 best=-0.039 mean=+0.094 sd=0.117
+    CEM[G] it=6 best=-0.156 mean=+0.036 sd=0.094
+    CEM[G] it=7 best=-0.008 mean=+0.098 sd=0.085
+    CEM[G] it=8 best=-0.039 mean=+0.043 sd=0.080
+    CEM[G] it=9 best=-0.117 mean=-0.032 sd=0.077
+    CEM[G] it=10 best=-0.211 mean=-0.111 sd=0.070
+    CEM[G] it=11 best=-0.133 mean=-0.026 sd=0.068
+    CEM[G] restart 1: J=-0.021
+   BR_S J=+0.352  BR_G J=-0.094  Expl=0.445  (859s)
+[iter 3] |PiS|=7 |PiG|=7 meta-value v=+0.086 (striker win 0.543) matrix 15s
+   sigma_S: BR_S2:1.00
+   sigma_G: BR_G2:1.00
+    CEM[S] it=0 best=+0.391 mean=-0.193 sd=0.203
+    CEM[S] it=1 best=+0.289 mean=-0.007 sd=0.159
+    CEM[S] it=2 best=+0.391 mean=+0.177 sd=0.136
+    CEM[S] it=3 best=+0.391 mean=+0.206 sd=0.123
+    CEM[S] it=4 best=+0.500 mean=+0.326 sd=0.112
+    CEM[S] it=5 best=+0.469 mean=+0.330 sd=0.097
+    CEM[S] it=6 best=+0.484 mean=+0.362 sd=0.085
+    CEM[S] it=7 best=+0.430 mean=+0.282 sd=0.077
+    CEM[S] it=8 best=+0.422 mean=+0.330 sd=0.074
+    CEM[S] it=9 best=+0.500 mean=+0.380 sd=0.070
+    CEM[G] it=0 best=+0.070 mean=+0.520 sd=0.206
+    CEM[G] it=1 best=+0.008 mean=+0.388 sd=0.149
+    CEM[G] it=2 best=-0.109 mean=+0.097 sd=0.128
+    CEM[G] it=3 best=-0.016 mean=+0.109 sd=0.117
+    CEM[G] it=4 best=-0.172 mean=-0.047 sd=0.104
+    CEM[G] it=5 best=-0.180 mean=-0.061 sd=0.093
+    CEM[G] it=6 best=-0.234 mean=-0.096 sd=0.084
+    CEM[G] it=7 best=-0.141 mean=-0.035 sd=0.078
+    CEM[G] it=8 best=-0.117 mean=-0.017 sd=0.069
+    CEM[G] it=9 best=-0.141 mean=-0.053 sd=0.065
+    CEM[G] it=10 best=-0.109 mean=-0.016 sd=0.059
+    CEM[G] it=11 best=-0.117 mean=-0.036 sd=0.058
+    CEM[G] restart 0: J=-0.062
+    CEM[G] it=0 best=+0.602 mean=+0.886 sd=0.268
+    CEM[G] it=1 best=+0.297 mean=+0.773 sd=0.231
+    CEM[G] it=2 best=+0.281 mean=+0.611 sd=0.203
+    CEM[G] it=3 best=+0.070 mean=+0.493 sd=0.175
+    CEM[G] it=4 best=+0.148 mean=+0.449 sd=0.154
+    CEM[G] it=5 best=-0.055 mean=+0.282 sd=0.119
+    CEM[G] it=6 best=-0.102 mean=+0.146 sd=0.099
+    CEM[G] it=7 best=-0.031 mean=+0.128 sd=0.083
+    CEM[G] it=8 best=+0.000 mean=+0.103 sd=0.072
+    CEM[G] it=9 best=-0.102 mean=+0.022 sd=0.073
+    CEM[G] it=10 best=-0.055 mean=+0.048 sd=0.065
+    CEM[G] it=11 best=-0.211 mean=-0.131 sd=0.063
+    CEM[G] restart 1: J=+0.002
+   BR_S J=+0.385  BR_G J=-0.062  Expl=0.447  (740s)
+[iter 4] |PiS|=8 |PiG|=8 meta-value v=+0.172 (striker win 0.586) matrix 19s
+   sigma_S: BR_S2:0.26, BR_S3:0.74
+   sigma_G: BR_G1:0.65, BR_G3:0.35
+    CEM[S] it=0 best=+0.352 mean=-0.276 sd=0.200
+    CEM[S] it=1 best=+0.266 mean=-0.059 sd=0.162
+    CEM[S] it=2 best=+0.430 mean=+0.145 sd=0.137
+    CEM[S] it=3 best=+0.469 mean=+0.289 sd=0.103
+    CEM[S] it=4 best=+0.422 mean=+0.275 sd=0.088
+    CEM[S] it=5 best=+0.508 mean=+0.362 sd=0.081
+    CEM[S] it=6 best=+0.562 mean=+0.404 sd=0.077
+    CEM[S] it=7 best=+0.547 mean=+0.349 sd=0.069
+    CEM[S] it=8 best=+0.508 mean=+0.399 sd=0.056
+    CEM[S] it=9 best=+0.516 mean=+0.386 sd=0.053
+    CEM[G] it=0 best=+0.117 mean=+0.558 sd=0.198
+    CEM[G] it=1 best=+0.188 mean=+0.365 sd=0.151
+    CEM[G] it=2 best=+0.141 mean=+0.355 sd=0.129
+    CEM[G] it=3 best=+0.102 mean=+0.285 sd=0.119
+    CEM[G] it=4 best=-0.086 mean=+0.337 sd=0.100
+    CEM[G] it=5 best=+0.000 mean=+0.312 sd=0.087
+    CEM[G] it=6 best=-0.062 mean=+0.214 sd=0.078
+    CEM[G] it=7 best=-0.141 mean=+0.123 sd=0.069
+    CEM[G] it=8 best=-0.273 mean=+0.079 sd=0.062
+    CEM[G] it=9 best=-0.203 mean=-0.024 sd=0.054
+    CEM[G] it=10 best=-0.352 mean=-0.196 sd=0.045
+    CEM[G] it=11 best=-0.273 mean=-0.155 sd=0.046
+    CEM[G] restart 0: J=-0.223
+    CEM[G] it=0 best=+0.367 mean=+0.773 sd=0.230
+    CEM[G] it=1 best=+0.305 mean=+0.601 sd=0.191
+    CEM[G] it=2 best=+0.227 mean=+0.465 sd=0.167
+    CEM[G] it=3 best=+0.203 mean=+0.445 sd=0.144
+    CEM[G] it=4 best=+0.281 mean=+0.446 sd=0.126
+    CEM[G] it=5 best=+0.227 mean=+0.361 sd=0.111
+    CEM[G] it=6 best=+0.172 mean=+0.308 sd=0.100
+    CEM[G] it=7 best=+0.125 mean=+0.299 sd=0.091
+    CEM[G] it=8 best=+0.172 mean=+0.272 sd=0.082
+    CEM[G] it=9 best=+0.172 mean=+0.283 sd=0.073
+    CEM[G] it=10 best=+0.180 mean=+0.291 sd=0.067
+    CEM[G] it=11 best=+0.180 mean=+0.271 sd=0.063
+    CEM[G] restart 1: J=+0.291
+   BR_S J=+0.457  BR_G J=-0.223  Expl=0.680  (1053s)
+[iter 5] |PiS|=9 |PiG|=9 meta-value v=+0.301 (striker win 0.650) matrix 25s
+   sigma_S: BR_S4:1.00
+   sigma_G: BR_G3:1.00
+    CEM[S] it=0 best=+0.500 mean=-0.024 sd=0.202
+    CEM[S] it=1 best=+0.492 mean=+0.125 sd=0.155
+    CEM[S] it=2 best=+0.562 mean=+0.318 sd=0.113
+    CEM[S] it=3 best=+0.531 mean=+0.375 sd=0.092
+    CEM[S] it=4 best=+0.516 mean=+0.368 sd=0.083
+    CEM[S] it=5 best=+0.531 mean=+0.418 sd=0.074
+    CEM[S] it=6 best=+0.617 mean=+0.411 sd=0.073
+    CEM[S] it=7 best=+0.578 mean=+0.433 sd=0.069
+    CEM[S] it=8 best=+0.609 mean=+0.515 sd=0.066
+    CEM[S] it=9 best=+0.617 mean=+0.488 sd=0.058
+    CEM[G] it=0 best=+0.172 mean=+0.602 sd=0.183
+    CEM[G] it=1 best=+0.195 mean=+0.572 sd=0.135
+    CEM[G] it=2 best=+0.164 mean=+0.397 sd=0.101
+    CEM[G] it=3 best=+0.172 mean=+0.277 sd=0.089
+    CEM[G] it=4 best=+0.203 mean=+0.324 sd=0.074
+    CEM[G] it=5 best=+0.117 mean=+0.214 sd=0.062
+    CEM[G] it=6 best=+0.172 mean=+0.307 sd=0.060
+    CEM[G] it=7 best=+0.156 mean=+0.256 sd=0.059
+    CEM[G] it=8 best=+0.164 mean=+0.272 sd=0.052
+    CEM[G] it=9 best=+0.180 mean=+0.274 sd=0.050
+    CEM[G] it=10 best=+0.195 mean=+0.295 sd=0.049
+    CEM[G] it=11 best=+0.211 mean=+0.283 sd=0.046
+    CEM[G] restart 0: J=+0.291
+    CEM[G] it=0 best=+0.359 mean=+0.693 sd=0.248
+    CEM[G] it=1 best=+0.391 mean=+0.626 sd=0.203
+    CEM[G] it=2 best=+0.406 mean=+0.576 sd=0.169
+    CEM[G] it=3 best=+0.375 mean=+0.517 sd=0.147
+    CEM[G] it=4 best=+0.383 mean=+0.554 sd=0.126
+    CEM[G] it=5 best=+0.359 mean=+0.482 sd=0.118
+    CEM[G] it=6 best=+0.250 mean=+0.426 sd=0.105
+    CEM[G] it=7 best=+0.289 mean=+0.475 sd=0.087
+    CEM[G] it=8 best=+0.312 mean=+0.412 sd=0.085
+    CEM[G] it=9 best=+0.250 mean=+0.334 sd=0.073
+    CEM[G] it=10 best=+0.320 mean=+0.395 sd=0.061
+    CEM[G] it=11 best=+0.297 mean=+0.364 sd=0.052
+    CEM[G] restart 1: J=+0.270
+   BR_S J=+0.508  BR_G J=+0.270  Expl=0.238  (943s)
+[iter 6] |PiS|=10 |PiG|=10 meta-value v=+0.270 (striker win 0.635) matrix 28s
+   sigma_S: BR_S4:0.94, BR_S5:0.06
+   sigma_G: BR_G4:0.22, BR_G5:0.78
+    CEM[S] it=0 best=+0.352 mean=+0.047 sd=0.177
+    CEM[S] it=1 best=+0.422 mean=+0.163 sd=0.127
+    CEM[S] it=2 best=+0.383 mean=+0.247 sd=0.098
+    CEM[S] it=3 best=+0.391 mean=+0.277 sd=0.082
+    CEM[S] it=4 best=+0.430 mean=+0.286 sd=0.079
+    CEM[S] it=5 best=+0.367 mean=+0.222 sd=0.076
+    CEM[S] it=6 best=+0.375 mean=+0.271 sd=0.074
+    CEM[S] it=7 best=+0.391 mean=+0.284 sd=0.067
+    CEM[S] it=8 best=+0.461 mean=+0.311 sd=0.059
+    CEM[S] it=9 best=+0.445 mean=+0.335 sd=0.059
+    CEM[G] it=0 best=+0.172 mean=+0.472 sd=0.214
+    CEM[G] it=1 best=+0.117 mean=+0.451 sd=0.174
+    CEM[G] it=2 best=+0.289 mean=+0.438 sd=0.153
+    CEM[G] it=3 best=+0.336 mean=+0.459 sd=0.130
+    CEM[G] it=4 best=+0.281 mean=+0.398 sd=0.122
+    CEM[G] it=5 best=+0.242 mean=+0.412 sd=0.118
+    CEM[G] it=6 best=+0.242 mean=+0.366 sd=0.109
+    CEM[G] it=7 best=+0.273 mean=+0.423 sd=0.099
+    CEM[G] it=8 best=+0.227 mean=+0.348 sd=0.094
+    CEM[G] it=9 best=+0.203 mean=+0.325 sd=0.080
+    CEM[G] it=10 best=+0.117 mean=+0.291 sd=0.064
+    CEM[G] it=11 best=+0.188 mean=+0.281 sd=0.067
+    CEM[G] restart 0: J=+0.277
+    CEM[G] it=0 best=+0.555 mean=+0.842 sd=0.223
+    CEM[G] it=1 best=+0.492 mean=+0.765 sd=0.185
+    CEM[G] it=2 best=+0.414 mean=+0.634 sd=0.148
+    CEM[G] it=3 best=+0.219 mean=+0.511 sd=0.130
+    CEM[G] it=4 best=+0.367 mean=+0.530 sd=0.112
+    CEM[G] it=5 best=+0.328 mean=+0.455 sd=0.095
+    CEM[G] it=6 best=+0.297 mean=+0.439 sd=0.088
+    CEM[G] it=7 best=+0.219 mean=+0.355 sd=0.079
+    CEM[G] it=8 best=+0.258 mean=+0.383 sd=0.072
+    CEM[G] it=9 best=+0.211 mean=+0.336 sd=0.066
+    CEM[G] it=10 best=+0.242 mean=+0.356 sd=0.061
+    CEM[G] it=11 best=+0.305 mean=+0.373 sd=0.062
+    CEM[G] restart 1: J=+0.318
+   BR_S J=+0.359  BR_G J=+0.277  Expl=0.082  (1011s)
+[iter 7] |PiS|=11 |PiG|=11 meta-value v=+0.351 (striker win 0.676) matrix 28s
+   sigma_S: BR_S5:0.10, BR_S6:0.90
+   sigma_G: BR_G4:0.12, BR_G5:0.88
+    CEM[S] it=0 best=+0.477 mean=+0.069 sd=0.177
+    CEM[S] it=1 best=+0.383 mean=+0.209 sd=0.142
+    CEM[S] it=2 best=+0.422 mean=+0.280 sd=0.104
+    CEM[S] it=3 best=+0.500 mean=+0.328 sd=0.088
+    CEM[S] it=4 best=+0.422 mean=+0.306 sd=0.081
+    CEM[S] it=5 best=+0.367 mean=+0.267 sd=0.075
+    CEM[S] it=6 best=+0.484 mean=+0.333 sd=0.066
+    CEM[S] it=7 best=+0.484 mean=+0.361 sd=0.060
+    CEM[S] it=8 best=+0.375 mean=+0.274 sd=0.059
+    CEM[S] it=9 best=+0.469 mean=+0.371 sd=0.055
+    CEM[G] it=0 best=+0.336 mean=+0.523 sd=0.204
+    CEM[G] it=1 best=+0.180 mean=+0.424 sd=0.181
+    CEM[G] it=2 best=+0.219 mean=+0.459 sd=0.162
+    CEM[G] it=3 best=+0.312 mean=+0.465 sd=0.143
+    CEM[G] it=4 best=+0.203 mean=+0.413 sd=0.127
+    CEM[G] it=5 best=+0.211 mean=+0.372 sd=0.110
+    CEM[G] it=6 best=+0.148 mean=+0.377 sd=0.107
+    CEM[G] it=7 best=-0.172 mean=+0.240 sd=0.099
+    CEM[G] it=8 best=-0.086 mean=+0.181 sd=0.092
+    CEM[G] it=9 best=-0.281 mean=+0.058 sd=0.088
+    CEM[G] it=10 best=-0.234 mean=+0.003 sd=0.083
+    CEM[G] it=11 best=-0.336 mean=-0.059 sd=0.076
+    CEM[G] restart 0: J=-0.307
+    CEM[G] it=0 best=+0.258 mean=+0.747 sd=0.239
+    CEM[G] it=1 best=-0.047 mean=+0.564 sd=0.196
+    CEM[G] it=2 best=-0.102 mean=+0.526 sd=0.171
+    CEM[G] it=3 best=-0.031 mean=+0.405 sd=0.142
+    CEM[G] it=4 best=-0.195 mean=+0.346 sd=0.115
+    CEM[G] it=5 best=-0.180 mean=+0.123 sd=0.089
+    CEM[G] it=6 best=-0.234 mean=+0.001 sd=0.077
+    CEM[G] it=7 best=-0.352 mean=-0.163 sd=0.065
+    CEM[G] it=8 best=-0.234 mean=-0.059 sd=0.063
+    CEM[G] it=9 best=-0.305 mean=-0.122 sd=0.056
+    CEM[G] it=10 best=-0.359 mean=-0.205 sd=0.052
+    CEM[G] it=11 best=-0.289 mean=-0.108 sd=0.053
+    CEM[G] restart 1: J=-0.258
+   BR_S J=+0.369  BR_G J=-0.307  Expl=0.676  (1060s)
+[iter 8] |PiS|=12 |PiG|=12 meta-value v=+0.093 (striker win 0.546) matrix 36s
+   sigma_S: direct_split:0.41, BR_S6:0.59
+   sigma_G: BR_G3:0.56, BR_G7:0.44
+    CEM[S] it=0 best=+0.180 mean=-0.153 sd=0.230
+    CEM[S] it=1 best=+0.156 mean=-0.178 sd=0.164
+    CEM[S] it=2 best=+0.164 mean=-0.017 sd=0.136
+    CEM[S] it=3 best=+0.344 mean=+0.069 sd=0.120
+    CEM[S] it=4 best=+0.203 mean=+0.042 sd=0.108
+    CEM[S] it=5 best=+0.219 mean=+0.062 sd=0.094
+    CEM[S] it=6 best=+0.273 mean=+0.130 sd=0.086
+    CEM[S] it=7 best=+0.219 mean=+0.073 sd=0.076
+    CEM[S] it=8 best=+0.289 mean=+0.182 sd=0.074
+    CEM[S] it=9 best=+0.211 mean=+0.107 sd=0.071
+    CEM[G] it=0 best=+0.125 mean=+0.472 sd=0.194
+    CEM[G] it=1 best=-0.047 mean=+0.351 sd=0.154
+    CEM[G] it=2 best=-0.031 mean=+0.287 sd=0.134
+    CEM[G] it=3 best=+0.000 mean=+0.252 sd=0.120
+    CEM[G] it=4 best=+0.094 mean=+0.230 sd=0.099
+    CEM[G] it=5 best=+0.031 mean=+0.184 sd=0.092
+    CEM[G] it=6 best=+0.023 mean=+0.139 sd=0.084
+    CEM[G] it=7 best=-0.109 mean=+0.103 sd=0.079
+    CEM[G] it=8 best=-0.031 mean=+0.069 sd=0.072
+    CEM[G] it=9 best=-0.117 mean=+0.012 sd=0.066
+    CEM[G] it=10 best=-0.172 mean=-0.053 sd=0.055
+    CEM[G] it=11 best=-0.102 mean=-0.033 sd=0.055
+    CEM[G] restart 0: J=-0.094
+    CEM[G] it=0 best=+0.266 mean=+0.758 sd=0.238
+    CEM[G] it=1 best=+0.312 mean=+0.507 sd=0.213
+    CEM[G] it=2 best=+0.266 mean=+0.456 sd=0.186
+    CEM[G] it=3 best=+0.195 mean=+0.375 sd=0.150
+    CEM[G] it=4 best=+0.117 mean=+0.298 sd=0.119
+    CEM[G] it=5 best=+0.141 mean=+0.259 sd=0.111
+    CEM[G] it=6 best=+0.180 mean=+0.296 sd=0.100
+    CEM[G] it=7 best=+0.242 mean=+0.342 sd=0.089
+    CEM[G] it=8 best=+0.102 mean=+0.238 sd=0.085
+    CEM[G] it=9 best=+0.156 mean=+0.312 sd=0.076
+    CEM[G] it=10 best=+0.109 mean=+0.219 sd=0.069
+    CEM[G] it=11 best=+0.133 mean=+0.239 sd=0.075
+    CEM[G] restart 1: J=+0.150
+   BR_S J=+0.154  BR_G J=-0.094  Expl=0.248  (1031s)
+[iter 9] |PiS|=13 |PiG|=13 meta-value v=+0.113 (striker win 0.557) matrix 32s
+   sigma_S: BR_S4:0.13, BR_S6:0.05, BR_S8:0.82
+   sigma_G: BR_G4:0.43, BR_G7:0.41, BR_G8:0.16
+    CEM[S] it=0 best=+0.445 mean=-0.227 sd=0.196
+    CEM[S] it=1 best=+0.492 mean=-0.016 sd=0.148
+    CEM[S] it=2 best=+0.508 mean=+0.134 sd=0.124
+    CEM[S] it=3 best=+0.523 mean=+0.211 sd=0.117
+    CEM[S] it=4 best=+0.414 mean=+0.132 sd=0.104
+    CEM[S] it=5 best=+0.430 mean=+0.190 sd=0.098
+    CEM[S] it=6 best=+0.469 mean=+0.273 sd=0.087
+    CEM[S] it=7 best=+0.500 mean=+0.291 sd=0.085
+    CEM[S] it=8 best=+0.508 mean=+0.299 sd=0.071
+    CEM[S] it=9 best=+0.508 mean=+0.366 sd=0.062
+    CEM[G] it=0 best=+0.023 mean=+0.576 sd=0.199
+    CEM[G] it=1 best=+0.070 mean=+0.403 sd=0.166
+    CEM[G] it=2 best=-0.055 mean=+0.304 sd=0.136
+    CEM[G] it=3 best=-0.008 mean=+0.182 sd=0.126
+    CEM[G] it=4 best=-0.023 mean=+0.183 sd=0.115
+    CEM[G] it=5 best=-0.117 mean=+0.103 sd=0.108
+    CEM[G] it=6 best=-0.031 mean=+0.230 sd=0.086
+    CEM[G] it=7 best=-0.086 mean=+0.073 sd=0.077
+    CEM[G] it=8 best=-0.070 mean=+0.104 sd=0.070
+    CEM[G] it=9 best=-0.023 mean=+0.126 sd=0.065
+    CEM[G] it=10 best=-0.070 mean=+0.069 sd=0.062
+    CEM[G] it=11 best=-0.070 mean=+0.043 sd=0.057
+    CEM[G] restart 0: J=-0.031
+    CEM[G] it=0 best=+0.328 mean=+0.518 sd=0.229
+    CEM[G] it=1 best=+0.258 mean=+0.505 sd=0.192
+    CEM[G] it=2 best=+0.125 mean=+0.367 sd=0.167
+    CEM[G] it=3 best=+0.180 mean=+0.317 sd=0.132
+    CEM[G] it=4 best=+0.109 mean=+0.242 sd=0.113
+    CEM[G] it=5 best=+0.141 mean=+0.240 sd=0.103
+    CEM[G] it=6 best=+0.203 mean=+0.305 sd=0.089
+    CEM[G] it=7 best=+0.062 mean=+0.158 sd=0.080
+    CEM[G] it=8 best=+0.203 mean=+0.257 sd=0.080
+    CEM[G] it=9 best=+0.203 mean=+0.274 sd=0.071
+    CEM[G] it=10 best=+0.141 mean=+0.222 sd=0.064
+    CEM[G] it=11 best=+0.117 mean=+0.201 sd=0.062
+    CEM[G] restart 1: J=+0.252
+   BR_S J=+0.482  BR_G J=-0.031  Expl=0.514  (916s)
+[iter 10] |PiS|=14 |PiG|=14 meta-value v=+0.132 (striker win 0.566) matrix 27s
+   sigma_S: BR_S6:0.42, BR_S8:0.08, BR_S9:0.49
+   sigma_G: BR_G3:0.61, BR_G7:0.33, BR_G9:0.06
+    CEM[S] it=0 best=+0.227 mean=-0.093 sd=0.172
+    CEM[S] it=1 best=+0.227 mean=+0.042 sd=0.121
+    CEM[S] it=2 best=+0.219 mean=+0.082 sd=0.102
+    CEM[S] it=3 best=+0.250 mean=+0.115 sd=0.094
+    CEM[S] it=4 best=+0.320 mean=+0.170 sd=0.079
+    CEM[S] it=5 best=+0.297 mean=+0.156 sd=0.075
+    CEM[S] it=6 best=+0.328 mean=+0.202 sd=0.061
+    CEM[S] it=7 best=+0.422 mean=+0.295 sd=0.051
+    CEM[S] it=8 best=+0.422 mean=+0.301 sd=0.048
+    CEM[S] it=9 best=+0.242 mean=+0.138 sd=0.047
+    CEM[G] it=0 best=+0.203 mean=+0.559 sd=0.204
+    CEM[G] it=1 best=+0.148 mean=+0.400 sd=0.171
+    CEM[G] it=2 best=+0.117 mean=+0.301 sd=0.140
+    CEM[G] it=3 best=+0.172 mean=+0.260 sd=0.109
+    CEM[G] it=4 best=+0.133 mean=+0.258 sd=0.089
+    CEM[G] it=5 best=+0.125 mean=+0.208 sd=0.082
+    CEM[G] it=6 best=+0.078 mean=+0.154 sd=0.075
+    CEM[G] it=7 best=+0.219 mean=+0.274 sd=0.071
+    CEM[G] it=8 best=+0.117 mean=+0.210 sd=0.063
+    CEM[G] it=9 best=+0.148 mean=+0.236 sd=0.059
+    CEM[G] it=10 best=+0.078 mean=+0.195 sd=0.053
+    CEM[G] it=11 best=+0.078 mean=+0.170 sd=0.047
+    CEM[G] restart 0: J=+0.246
+    CEM[G] it=0 best=+0.445 mean=+0.711 sd=0.231
+    CEM[G] it=1 best=+0.305 mean=+0.551 sd=0.189
+    CEM[G] it=2 best=+0.266 mean=+0.475 sd=0.165
+    CEM[G] it=3 best=+0.227 mean=+0.426 sd=0.151
+    CEM[G] it=4 best=+0.188 mean=+0.376 sd=0.123
+    CEM[G] it=5 best=+0.258 mean=+0.378 sd=0.108
+    CEM[G] it=6 best=+0.180 mean=+0.323 sd=0.097
+    CEM[G] it=7 best=+0.180 mean=+0.265 sd=0.086
+    CEM[G] it=8 best=+0.141 mean=+0.260 sd=0.075
+    CEM[G] it=9 best=+0.156 mean=+0.256 sd=0.065
+    CEM[G] it=10 best=+0.133 mean=+0.237 sd=0.070
+    CEM[G] it=11 best=+0.188 mean=+0.242 sd=0.067
+    CEM[G] restart 1: J=+0.246
+   BR_S J=+0.299  BR_G J=+0.246  Expl=0.053  (908s)
+[iter 11] |PiS|=15 |PiG|=15 meta-value v=+0.147 (striker win 0.574) matrix 21s
+   sigma_S: BR_S4:0.27, BR_S6:0.35, BR_S10:0.38
+   sigma_G: BR_G3:0.60, BR_G7:0.22, BR_G9:0.18
+    CEM[S] it=0 best=+0.195 mean=-0.175 sd=0.186
+    CEM[S] it=1 best=+0.172 mean=-0.025 sd=0.141
+    CEM[S] it=2 best=+0.203 mean=+0.077 sd=0.127
+    CEM[S] it=3 best=+0.273 mean=+0.097 sd=0.114
+    CEM[S] it=4 best=+0.273 mean=+0.128 sd=0.092
+    CEM[S] it=5 best=+0.328 mean=+0.178 sd=0.081
+    CEM[S] it=6 best=+0.273 mean=+0.131 sd=0.077
+    CEM[S] it=7 best=+0.305 mean=+0.180 sd=0.069
+    CEM[S] it=8 best=+0.336 mean=+0.166 sd=0.061
+    CEM[S] it=9 best=+0.203 mean=+0.100 sd=0.057
+    CEM[G] it=0 best=+0.172 mean=+0.550 sd=0.202
+    CEM[G] it=1 best=+0.133 mean=+0.416 sd=0.144
+    CEM[G] it=2 best=+0.172 mean=+0.349 sd=0.123
+    CEM[G] it=3 best=+0.078 mean=+0.271 sd=0.106
+    CEM[G] it=4 best=+0.047 mean=+0.178 sd=0.089
+    CEM[G] it=5 best=+0.109 mean=+0.208 sd=0.084
+    CEM[G] it=6 best=+0.047 mean=+0.107 sd=0.078
+    CEM[G] it=7 best=+0.039 mean=+0.137 sd=0.072
+    CEM[G] it=8 best=+0.000 mean=+0.116 sd=0.074
+    CEM[G] it=9 best=+0.070 mean=+0.158 sd=0.070
+    CEM[G] it=10 best=+0.039 mean=+0.158 sd=0.067
+    CEM[G] it=11 best=+0.148 mean=+0.222 sd=0.065
+    CEM[G] restart 0: J=+0.135
+    CEM[G] it=0 best=+0.492 mean=+0.849 sd=0.251
+    CEM[G] it=1 best=+0.438 mean=+0.796 sd=0.213
+    CEM[G] it=2 best=+0.312 mean=+0.597 sd=0.178
+    CEM[G] it=3 best=+0.312 mean=+0.529 sd=0.152
+    CEM[G] it=4 best=+0.227 mean=+0.365 sd=0.133
+    CEM[G] it=5 best=+0.266 mean=+0.369 sd=0.115
+    CEM[G] it=6 best=+0.188 mean=+0.315 sd=0.102
+    CEM[G] it=7 best=+0.086 mean=+0.212 sd=0.101
+    CEM[G] it=8 best=+0.148 mean=+0.261 sd=0.089
+    CEM[G] it=9 best=+0.164 mean=+0.296 sd=0.076
+    CEM[G] it=10 best=+0.195 mean=+0.273 sd=0.077
+    CEM[G] it=11 best=+0.125 mean=+0.242 sd=0.073
+    CEM[G] restart 1: J=+0.230
+   BR_S J=+0.182  BR_G J=+0.135  Expl=0.047  (882s)
+[iter 12] |PiS|=16 |PiG|=16 meta-value v=+0.187 (striker win 0.594) matrix 29s
+   sigma_S: BR_S10:0.41, BR_S11:0.59
+   sigma_G: BR_G7:0.37, BR_G11:0.63
+    CEM[S] it=0 best=+0.336 mean=+0.005 sd=0.195
+    CEM[S] it=1 best=+0.320 mean=+0.081 sd=0.153
+    CEM[S] it=2 best=+0.297 mean=+0.115 sd=0.126
+    CEM[S] it=3 best=+0.406 mean=+0.207 sd=0.120
+    CEM[S] it=4 best=+0.328 mean=+0.202 sd=0.100
+    CEM[S] it=5 best=+0.328 mean=+0.210 sd=0.084
+    CEM[S] it=6 best=+0.312 mean=+0.181 sd=0.080
+    CEM[S] it=7 best=+0.336 mean=+0.228 sd=0.067
+    CEM[S] it=8 best=+0.289 mean=+0.134 sd=0.064
+    CEM[S] it=9 best=+0.383 mean=+0.250 sd=0.059
+    CEM[G] it=0 best=+0.109 mean=+0.737 sd=0.212
+    CEM[G] it=1 best=+0.164 mean=+0.542 sd=0.147
+    CEM[G] it=2 best=+0.070 mean=+0.394 sd=0.120
+    CEM[G] it=3 best=+0.141 mean=+0.357 sd=0.111
+    CEM[G] it=4 best=+0.086 mean=+0.301 sd=0.098
+    CEM[G] it=5 best=+0.070 mean=+0.199 sd=0.083
+    CEM[G] it=6 best=+0.039 mean=+0.260 sd=0.073
+    CEM[G] it=7 best=+0.156 mean=+0.266 sd=0.071
+    CEM[G] it=8 best=+0.062 mean=+0.171 sd=0.066
+    CEM[G] it=9 best=+0.086 mean=+0.216 sd=0.064
+    CEM[G] it=10 best=+0.109 mean=+0.237 sd=0.061
+    CEM[G] it=11 best=+0.109 mean=+0.262 sd=0.065
+    CEM[G] restart 0: J=+0.158
+    CEM[G] it=0 best=+0.375 mean=+0.841 sd=0.262
+    CEM[G] it=1 best=+0.391 mean=+0.709 sd=0.217
+    CEM[G] it=2 best=+0.281 mean=+0.547 sd=0.180
+    CEM[G] it=3 best=+0.266 mean=+0.488 sd=0.150
+    CEM[G] it=4 best=+0.227 mean=+0.406 sd=0.126
+    CEM[G] it=5 best=+0.164 mean=+0.304 sd=0.108
+    CEM[G] it=6 best=+0.086 mean=+0.270 sd=0.106
+    CEM[G] it=7 best=+0.109 mean=+0.242 sd=0.098
+    CEM[G] it=8 best=+0.141 mean=+0.242 sd=0.094
+    CEM[G] it=9 best=+0.133 mean=+0.228 sd=0.076
+    CEM[G] it=10 best=+0.156 mean=+0.238 sd=0.071
+    CEM[G] it=11 best=+0.117 mean=+0.211 sd=0.060
+    CEM[G] restart 1: J=+0.232
+   BR_S J=+0.197  BR_G J=+0.158  Expl=0.039  (900s)
+[iter 13] |PiS|=17 |PiG|=17 meta-value v=+0.168 (striker win 0.584) matrix 40s
+   sigma_S: BR_S10:0.45, BR_S11:0.55
+   sigma_G: BR_G11:0.54, BR_G12:0.46
+    CEM[S] it=0 best=+0.227 mean=-0.109 sd=0.196
+    CEM[S] it=1 best=+0.242 mean=+0.005 sd=0.137
+    CEM[S] it=2 best=+0.266 mean=+0.035 sd=0.116
+    CEM[S] it=3 best=+0.344 mean=+0.138 sd=0.109
+    CEM[S] it=4 best=+0.352 mean=+0.151 sd=0.099
+    CEM[S] it=5 best=+0.336 mean=+0.172 sd=0.092
+    CEM[S] it=6 best=+0.312 mean=+0.186 sd=0.088
+    CEM[S] it=7 best=+0.266 mean=+0.148 sd=0.083
+    CEM[S] it=8 best=+0.359 mean=+0.212 sd=0.075
+    CEM[S] it=9 best=+0.367 mean=+0.272 sd=0.076
+    CEM[G] it=0 best=+0.062 mean=+0.531 sd=0.189
+    CEM[G] it=1 best=+0.102 mean=+0.349 sd=0.158
+    CEM[G] it=2 best=+0.195 mean=+0.329 sd=0.124
+    CEM[G] it=3 best=+0.062 mean=+0.225 sd=0.118
+    CEM[G] it=4 best=+0.164 mean=+0.257 sd=0.097
+    CEM[G] it=5 best=+0.234 mean=+0.315 sd=0.083
+    CEM[G] it=6 best=+0.055 mean=+0.153 sd=0.080
+    CEM[G] it=7 best=+0.023 mean=+0.108 sd=0.077
+    CEM[G] it=8 best=+0.195 mean=+0.269 sd=0.079
+    CEM[G] it=9 best=+0.094 mean=+0.194 sd=0.077
+    CEM[G] it=10 best=+0.086 mean=+0.191 sd=0.074
+    CEM[G] it=11 best=+0.086 mean=+0.175 sd=0.063
+    CEM[G] restart 0: J=+0.139
+    CEM[G] it=0 best=+0.484 mean=+0.727 sd=0.216
+    CEM[G] it=1 best=+0.422 mean=+0.611 sd=0.173
+    CEM[G] it=2 best=+0.297 mean=+0.492 sd=0.161
+    CEM[G] it=3 best=+0.250 mean=+0.458 sd=0.138
+    CEM[G] it=4 best=+0.312 mean=+0.427 sd=0.133
+    CEM[G] it=5 best=+0.266 mean=+0.407 sd=0.115
+    CEM[G] it=6 best=+0.180 mean=+0.331 sd=0.104
+    CEM[G] it=7 best=+0.195 mean=+0.340 sd=0.101
+    CEM[G] it=8 best=+0.266 mean=+0.353 sd=0.090
+    CEM[G] it=9 best=+0.078 mean=+0.250 sd=0.082
+    CEM[G] it=10 best=+0.148 mean=+0.261 sd=0.072
+    CEM[G] it=11 best=+0.188 mean=+0.278 sd=0.061
+    CEM[G] restart 1: J=+0.195
+   BR_S J=+0.219  BR_G J=+0.139  Expl=0.080  (852s)
+[iter 14] |PiS|=18 |PiG|=18 meta-value v=+0.173 (striker win 0.587) matrix 40s
+   sigma_S: BR_S2:0.02, BR_S4:0.09, BR_S9:0.38, BR_S11:0.25, BR_S13:0.26
+   sigma_G: BR_G7:0.03, BR_G9:0.42, BR_G11:0.18, BR_G12:0.09, BR_G13:0.27
+    CEM[S] it=0 best=+0.305 mean=-0.122 sd=0.196
+    CEM[S] it=1 best=+0.195 mean=-0.064 sd=0.155
+    CEM[S] it=2 best=+0.336 mean=+0.142 sd=0.127
+    CEM[S] it=3 best=+0.281 mean=+0.150 sd=0.116
+    CEM[S] it=4 best=+0.266 mean=+0.130 sd=0.112
+    CEM[S] it=5 best=+0.242 mean=+0.093 sd=0.097
+    CEM[S] it=6 best=+0.312 mean=+0.151 sd=0.094
+    CEM[S] it=7 best=+0.344 mean=+0.221 sd=0.081
+    CEM[S] it=8 best=+0.305 mean=+0.139 sd=0.073
+    CEM[S] it=9 best=+0.289 mean=+0.184 sd=0.070
+    CEM[G] it=0 best=+0.148 mean=+0.529 sd=0.215
+    CEM[G] it=1 best=+0.133 mean=+0.378 sd=0.177
+    CEM[G] it=2 best=+0.188 mean=+0.375 sd=0.128
+    CEM[G] it=3 best=+0.188 mean=+0.312 sd=0.104
+    CEM[G] it=4 best=+0.227 mean=+0.318 sd=0.084
+    CEM[G] it=5 best=+0.250 mean=+0.349 sd=0.071
+    CEM[G] it=6 best=+0.133 mean=+0.241 sd=0.063
+    CEM[G] it=7 best=+0.172 mean=+0.285 sd=0.054
+    CEM[G] it=8 best=+0.203 mean=+0.276 sd=0.057
+    CEM[G] it=9 best=+0.211 mean=+0.286 sd=0.054
+    CEM[G] it=10 best=+0.195 mean=+0.252 sd=0.053
+    CEM[G] it=11 best=+0.164 mean=+0.280 sd=0.053
+    CEM[G] restart 0: J=+0.256
+    CEM[G] it=0 best=+0.438 mean=+0.843 sd=0.231
+    CEM[G] it=1 best=+0.359 mean=+0.664 sd=0.175
+    CEM[G] it=2 best=+0.258 mean=+0.443 sd=0.151
+    CEM[G] it=3 best=+0.281 mean=+0.456 sd=0.121
+    CEM[G] it=4 best=+0.312 mean=+0.394 sd=0.107
+    CEM[G] it=5 best=+0.234 mean=+0.327 sd=0.095
+    CEM[G] it=6 best=+0.273 mean=+0.374 sd=0.087
+    CEM[G] it=7 best=+0.188 mean=+0.285 sd=0.082
+    CEM[G] it=8 best=+0.297 mean=+0.381 sd=0.076
+    CEM[G] it=9 best=+0.266 mean=+0.360 sd=0.069
+    CEM[G] it=10 best=+0.203 mean=+0.312 sd=0.064
+    CEM[G] it=11 best=+0.219 mean=+0.281 sd=0.059
+    CEM[G] restart 1: J=+0.264
+   BR_S J=+0.258  BR_G J=+0.256  Expl=0.002  (869s)
+done in 220.6 min

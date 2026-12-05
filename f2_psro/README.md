@@ -1,4 +1,4 @@
-# F2 — Approximate equilibrium for 3 Strikers vs 5 Guards (PSRO vs MAPPO)
+# F2 — Approximate equilibrium for 2 or 3 Strikers vs 5 Guards (PSRO vs MAPPO)
 
 Preliminary, CPU-scale version of Formulation 2. The method is population-based self-play (PSRO, Sec. V) with the within-team CBF always in the loop. It is compared with MAPPO.
 
@@ -14,7 +14,26 @@ Interdiction removes both drones, whether they are teammates or opponents. Only 
 - Search and training run in `svg.kin.KinSim`, a batched point-mass simulator with acceleration limits, refereed every 4 ms.
 - Validation runs in `svg.quad.QuadSim`, a MuJoCo full quadrotor with SO(3) attitude control and a rotor mixer, refereed at 500 Hz.
 
-## Headline results (final run, 2026-12-04)
+## 2 vs 5 results (final run, 2026-12-05; outputs in `out/`)
+Same game and settings as the 3 vs 5 run below, with `SVG_N_S=2` (`run_2v5.sh`, `run_2v5_gbr.sh`). The stronger Guard oracle (2 CEM restarts) was used from k = 0.
+
+| quantity | value |
+|---|---|
+| PSRO | 15 iterations (k = 0..14), population 18 + 18, 220.6 min on 36 CPU workers |
+| final meta-Nash σ_S* | BR_S9 0.38, BR_S13 0.26, BR_S11 0.25, BR_S4 0.09, BR_S2 0.02 |
+| final meta-Nash σ_G* | BR_G9 0.42, BR_G13 0.27, BR_G11 0.18, BR_G12 0.09, BR_G7 0.03 |
+| game value v (kin) | +0.173, i.e. Striker win 0.59; fresh-seed J(σ_S*, σ_G*) = +0.19 |
+| meta-game Striker win by k | 0.33, 0.35, 0.52, 0.54, 0.59, 0.65, 0.64, 0.68, 0.55, 0.56, 0.57, 0.57, 0.59, 0.58, 0.59 |
+| in-loop Expl_k | 0.31, 0.75, 0.45, 0.45, 0.68, 0.24, 0.08, 0.68, 0.25, 0.51, 0.05, 0.05, 0.04, 0.08, 0.002 |
+| **independent exploiters** vs final σ* | J(β_S, σ_G*) = +0.263, J(σ_S*, β_G) = +0.151, **Expl = 0.111** |
+| MAPPO self-play (80 min, GPU) | J_self = +0.93, J(β_S, ·) = +1.00, J(·, β_G) = −0.77, **Expl = 1.77** |
+| MAPPO-G(BR): Guards trained against σ_S* | J(σ_S*, ·) = +0.39 (σ_G* gives +0.19); a CEM Striker exploiter reaches +0.67 |
+| quad vs kin, σ_S* vs σ_G* (200 matches each) | Striker win 0.735 (quad) vs 0.66 (kin); exchanges per match 0.74 (quad) vs 1.15 (kin) |
+| ρ × N_G sweep (2 vs 5–8, ρ 0.6–0.9; `table_sweep.tex`, `fig_sweep`) | pool-game Striker win 0.82 (ρ 0.6, 2v5) down to 0.50 (ρ 0.9, 2v7 and 2v8); 0.61 at the trained setting (ρ 5/6, 2v5). σ* vs σ* on the quadrotors: 0.58–0.92 |
+
+The 3 vs 5 outputs are archived in `out_3v5/`; the table below is that run.
+
+## Headline results (3 vs 5 final run, 2026-12-04; outputs in `out_3v5/`)
 | quantity | value |
 |---|---|
 | PSRO | 14 iterations (k = 0..13), population 17 + 17 |

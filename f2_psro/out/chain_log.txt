@@ -1,0 +1,12 @@
+[05:28:07] 2v5 chain start
+306217 python -m f2_psro.psro --resume --iters 14 --workers 36 --E_matrix 512 --cem_iters 10 --cem_pop 36 --cem_iters_G 12 --cem_restarts_G 2 --time_budget_min 240
+306219 python -m f2_psro.mappo --minutes 80 --tag mappo --resume
+306222 python -m f2_psro.mappo --mode gbr --tag mappo_gbr --resume --E 256 --T 64 --minutes 45 --lr 3e-5 --bc_steps 800 --bc_rounds 14 --bc_epochs 20 --bc_epochs_dagger 6 --critic_warm 40 --bc_coef 1.0
+[09:08:57] PSRO done; starting MAPPO Guard BR
+[10:14:35] final_eval start
+[10:53:16] final_eval exit 0
+[10:53:18] figs exit 0
+[10:54:20] videos exit 0
+[10:54:21] chain done
+[11:06:44] sweep exit 0
+[11:06:45] sweep_figs exit 0; 2v5 chain done

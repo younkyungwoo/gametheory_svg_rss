@@ -1,0 +1,212 @@
+final meta value v=+0.173  supports S={'BR_S2': 0.017934383798398196, 'BR_S4': 0.0867774527198639, 'BR_S9': 0.3833048907928122, 'BR_S11': 0.24744789506602416, 'BR_S13': 0.2645353776229016} G={'BR_G7': 0.03117683516438055, 'BR_G9': 0.42074498277408257, 'BR_G11': 0.1833080530516612, 'BR_G12': 0.09495023745662702, 'BR_G13': 0.2698198915532487}
+J(sigma_S*, sigma_G*) fresh = +0.188
+    CEM[S] it=0 best=+0.266 mean=-0.101 sd=0.177
+    CEM[S] it=1 best=+0.352 mean=+0.096 sd=0.136
+    CEM[S] it=2 best=+0.305 mean=+0.043 sd=0.115
+    CEM[S] it=3 best=+0.250 mean=+0.085 sd=0.098
+    CEM[S] it=4 best=+0.328 mean=+0.180 sd=0.091
+    CEM[S] it=5 best=+0.359 mean=+0.175 sd=0.092
+    CEM[S] it=6 best=+0.352 mean=+0.199 sd=0.067
+    CEM[S] it=7 best=+0.289 mean=+0.164 sd=0.062
+    CEM[S] it=8 best=+0.406 mean=+0.291 sd=0.058
+    CEM[S] it=9 best=+0.359 mean=+0.221 sd=0.056
+    CEM[S] it=10 best=+0.312 mean=+0.230 sd=0.057
+    CEM[S] it=11 best=+0.375 mean=+0.261 sd=0.053
+    CEM[S] it=12 best=+0.352 mean=+0.231 sd=0.047
+    CEM[S] it=13 best=+0.273 mean=+0.178 sd=0.050
+  exploiter[S] restart0: J=+0.263
+    CEM[S] it=0 best=-0.086 mean=-0.407 sd=0.266
+    CEM[S] it=1 best=-0.148 mean=-0.357 sd=0.232
+    CEM[S] it=2 best=-0.125 mean=-0.280 sd=0.201
+    CEM[S] it=3 best=-0.078 mean=-0.204 sd=0.187
+    CEM[S] it=4 best=-0.180 mean=-0.278 sd=0.170
+    CEM[S] it=5 best=-0.055 mean=-0.157 sd=0.150
+    CEM[S] it=6 best=-0.039 mean=-0.199 sd=0.135
+    CEM[S] it=7 best=-0.172 mean=-0.229 sd=0.121
+    CEM[S] it=8 best=-0.023 mean=-0.109 sd=0.105
+    CEM[S] it=9 best=-0.125 mean=-0.237 sd=0.096
+    CEM[S] it=10 best=-0.109 mean=-0.177 sd=0.082
+    CEM[S] it=11 best=-0.102 mean=-0.176 sd=0.074
+    CEM[S] it=12 best=+0.008 mean=-0.075 sd=0.068
+    CEM[S] it=13 best=-0.055 mean=-0.105 sd=0.059
+  exploiter[S] restart1: J=-0.157
+    CEM[G] it=0 best=+0.234 mean=+0.684 sd=0.222
+    CEM[G] it=1 best=+0.195 mean=+0.435 sd=0.184
+    CEM[G] it=2 best=+0.258 mean=+0.447 sd=0.143
+    CEM[G] it=3 best=+0.156 mean=+0.379 sd=0.116
+    CEM[G] it=4 best=+0.164 mean=+0.352 sd=0.105
+    CEM[G] it=5 best=+0.219 mean=+0.308 sd=0.095
+    CEM[G] it=6 best=+0.180 mean=+0.289 sd=0.081
+    CEM[G] it=7 best=+0.188 mean=+0.294 sd=0.072
+    CEM[G] it=8 best=+0.195 mean=+0.276 sd=0.064
+    CEM[G] it=9 best=+0.164 mean=+0.228 sd=0.056
+    CEM[G] it=10 best=+0.086 mean=+0.206 sd=0.049
+    CEM[G] it=11 best=+0.133 mean=+0.270 sd=0.047
+    CEM[G] it=12 best=+0.117 mean=+0.222 sd=0.046
+    CEM[G] it=13 best=+0.070 mean=+0.237 sd=0.045
+  exploiter[G] restart0: J=+0.151
+    CEM[G] it=0 best=+0.406 mean=+0.769 sd=0.240
+    CEM[G] it=1 best=+0.406 mean=+0.590 sd=0.222
+    CEM[G] it=2 best=+0.234 mean=+0.470 sd=0.181
+    CEM[G] it=3 best=+0.242 mean=+0.408 sd=0.169
+    CEM[G] it=4 best=+0.242 mean=+0.364 sd=0.147
+    CEM[G] it=5 best=+0.258 mean=+0.360 sd=0.128
+    CEM[G] it=6 best=+0.172 mean=+0.265 sd=0.109
+    CEM[G] it=7 best=+0.164 mean=+0.270 sd=0.095
+    CEM[G] it=8 best=+0.172 mean=+0.257 sd=0.075
+    CEM[G] it=9 best=+0.039 mean=+0.157 sd=0.068
+    CEM[G] it=10 best=+0.008 mean=+0.121 sd=0.062
+    CEM[G] it=11 best=+0.109 mean=+0.237 sd=0.056
+    CEM[G] it=12 best=+0.148 mean=+0.237 sd=0.058
+    CEM[G] it=13 best=+0.141 mean=+0.246 sd=0.052
+  exploiter[G] restart1: J=+0.166
+PSRO final: exploiter S +0.263, exploiter G +0.151, Expl=0.111 (1292s)
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+/home/ubuntu/svg_sim/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: CUDA unknown error - this may be due to an incorrectly set up environment, e.g. changing env variable CUDA_VISIBLE_DEVICES after program start. Setting the available devices to be zero. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+    CEM[S] it=0 best=+1.000 mean=+0.997 sd=0.229
+    CEM[S] it=1 best=+1.000 mean=+0.992 sd=0.185
+    CEM[S] it=2 best=+1.000 mean=+0.999 sd=0.158
+    CEM[S] it=3 best=+1.000 mean=+0.998 sd=0.136
+    CEM[S] it=4 best=+1.000 mean=+0.999 sd=0.122
+    CEM[S] it=5 best=+1.000 mean=+0.999 sd=0.106
+    CEM[S] it=6 best=+1.000 mean=+0.998 sd=0.102
+    CEM[S] it=7 best=+1.000 mean=+0.998 sd=0.098
+    CEM[S] it=8 best=+1.000 mean=+0.998 sd=0.089
+    CEM[S] it=9 best=+1.000 mean=+0.999 sd=0.083
+    CEM[S] it=10 best=+1.000 mean=+0.999 sd=0.087
+    CEM[S] it=11 best=+1.000 mean=+1.000 sd=0.087
+    CEM[S] it=12 best=+1.000 mean=+0.999 sd=0.079
+    CEM[S] it=13 best=+1.000 mean=+1.000 sd=0.072
+  exploiter[S] restart0: J=+1.000
+    CEM[G] it=0 best=-0.812 mean=+0.118 sd=0.227
+    CEM[G] it=1 best=-0.742 mean=-0.169 sd=0.177
+    CEM[G] it=2 best=-0.820 mean=-0.573 sd=0.152
+    CEM[G] it=3 best=-0.789 mean=-0.639 sd=0.131
+    CEM[G] it=4 best=-0.781 mean=-0.664 sd=0.114
+    CEM[G] it=5 best=-0.781 mean=-0.714 sd=0.089
+    CEM[G] it=6 best=-0.828 mean=-0.767 sd=0.072
+    CEM[G] it=7 best=-0.812 mean=-0.750 sd=0.067
+    CEM[G] it=8 best=-0.773 mean=-0.696 sd=0.062
+    CEM[G] it=9 best=-0.828 mean=-0.774 sd=0.057
+    CEM[G] it=10 best=-0.836 mean=-0.771 sd=0.056
+    CEM[G] it=11 best=-0.797 mean=-0.738 sd=0.053
+    CEM[G] it=12 best=-0.812 mean=-0.760 sd=0.057
+    CEM[G] it=13 best=-0.789 mean=-0.720 sd=0.057
+  exploiter[G] restart0: J=-0.767
+MAPPO: self J=+0.934, exploiter S +1.000, exploiter G -0.767, Expl=1.767; MAPPO_S vs sigma_G* -0.596, sigma_S* vs MAPPO_G +1.000
+    CEM[S] it=0 best=+0.727 mean=+0.110 sd=0.166
+    CEM[S] it=1 best=+0.688 mean=+0.293 sd=0.127
+    CEM[S] it=2 best=+0.695 mean=+0.411 sd=0.108
+    CEM[S] it=3 best=+0.656 mean=+0.419 sd=0.094
+    CEM[S] it=4 best=+0.695 mean=+0.543 sd=0.087
+    CEM[S] it=5 best=+0.695 mean=+0.486 sd=0.083
+    CEM[S] it=6 best=+0.648 mean=+0.440 sd=0.077
+    CEM[S] it=7 best=+0.727 mean=+0.566 sd=0.072
+    CEM[S] it=8 best=+0.719 mean=+0.522 sd=0.071
+    CEM[S] it=9 best=+0.742 mean=+0.624 sd=0.069
+    CEM[S] it=10 best=+0.703 mean=+0.544 sd=0.063
+    CEM[S] it=11 best=+0.750 mean=+0.594 sd=0.064
+    CEM[S] it=12 best=+0.805 mean=+0.658 sd=0.056
+    CEM[S] it=13 best=+0.734 mean=+0.595 sd=0.051
+  exploiter[S] restart0: J=+0.667
+    CEM[S] it=0 best=+0.023 mean=-0.331 sd=0.241
+    CEM[S] it=1 best=-0.055 mean=-0.318 sd=0.229
+    CEM[S] it=2 best=+0.047 mean=-0.166 sd=0.214
+    CEM[S] it=3 best=+0.148 mean=-0.100 sd=0.178
+    CEM[S] it=4 best=+0.109 mean=-0.144 sd=0.165
+    CEM[S] it=5 best=+0.102 mean=-0.093 sd=0.124
+    CEM[S] it=6 best=+0.203 mean=+0.045 sd=0.104
+    CEM[S] it=7 best=+0.125 mean=+0.018 sd=0.095
+    CEM[S] it=8 best=+0.219 mean=+0.077 sd=0.082
+    CEM[S] it=9 best=+0.141 mean=+0.017 sd=0.073
+    CEM[S] it=10 best=+0.156 mean=+0.058 sd=0.074
+    CEM[S] it=11 best=+0.094 mean=+0.005 sd=0.068
+    CEM[S] it=12 best=+0.148 mean=+0.023 sd=0.060
+    CEM[S] it=13 best=+0.172 mean=+0.097 sd=0.060
+  exploiter[S] restart1: J=+0.050
+MAPPO-G (BR to PSRO Strikers): J(sigma_S*, G)=+0.387, exploiter S +0.667 [compare sigma_G*: J=+0.188, exploiter S +0.263] (489s)
+quad/kin validation: 520 tasks in 85s
+  sigmaS* vs sigmaG*         quad win=0.73 kin win=0.66 ff=0.01 bnd=0.00
+  sigmaS* vs layered         quad win=0.82 kin win=0.81 ff=0.00 bnd=0.00
+  sigmaS* vs coalition       quad win=0.72 kin win=0.67 ff=0.00 bnd=0.00
+  sigmaS* vs interceptor     quad win=0.67 kin win=0.84 ff=0.00 bnd=0.00
+  sigmaS* vs goal_tender     quad win=0.82 kin win=0.77 ff=0.00 bnd=0.00
+  direct_split vs sigmaG*    quad win=0.84 kin win=0.37 ff=0.00 bnd=0.00
+  feint_split vs sigmaG*     quad win=0.69 kin win=0.26 ff=0.00 bnd=0.00
+  bubble_skirt vs sigmaG*    quad win=0.62 kin win=0.19 ff=0.00 bnd=0.00
+  sweeper vs sigmaG*         quad win=0.46 kin win=0.20 ff=0.01 bnd=0.00
+  MAPPO_S vs MAPPO_G         quad win=0.95 kin win=0.99 ff=0.00 bnd=0.32
+  MAPPO_S vs sigmaG*         quad win=0.61 kin win=0.19 ff=0.00 bnd=0.29
+  sigmaS* vs MAPPO_G         quad win=0.99 kin win=1.00 ff=0.00 bnd=0.04
+  sigmaS* vs MAPPO_Gbr       quad win=0.62 kin win=0.72 ff=0.01 bnd=0.01
+final_eval done
