@@ -81,10 +81,10 @@ All results are **preliminary**: no long GPU training, about 12 hours of total c
   - Light green: "arrives first" per Prop. 1, and inside the HJ BRT.
   - Dark green: HJ-only "detour wins".
   - Black curve: the HJ BRT boundary V = 0.
-  - Orange and red: "arrives first" but V > 0, within one grid cell and beyond it.
-  - The blue ovals are Ω_G for the Striker at ★.
+  - Orange: "arrives first" but V > 0, i.e. Prop. 1 and HJ disagree.
+  - The blue curves are Ω_G for one example Striker start (a Guard-win start, not drawn).
 - **1v1 (top row).** The geometric set fills the BRT almost exactly: the green region sits right inside the black curve. The BRT adds only thin detour bands, where the Striker curves around the Guard instead of flying straight.
-  - The stippled region behind the Guard is where the port is outside Ω_G but the straight path is blocked. It lies outside the BRT. So the "clear straight segment" condition of Prop. 1 is necessary, not just "target outside Ω_G".
+  - Behind the Guard, part of the port can lie outside Ω_G while every straight path crosses it. Those starts are Guard wins (79% with one Guard, 100% with two), so the "clear straight segment" condition of Prop. 1 is necessary, not just "target outside Ω_G".
 - **1 Striker vs 2 Guards (bottom row).** The same picture holds. The orange band is the grid-resolution effect: Δx = d_c on the 6-D grid, so the BRT boundary sits about one cell inside the geometric boundary.
 
 ![F1 misclassification](figs/F1_fig_misclassification.png)

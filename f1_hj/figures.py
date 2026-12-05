@@ -83,22 +83,15 @@ def slice_data(hv, guards, n=181, geo=None):
 
 
 def draw_slice(ax, xs, X, Y, V, AF, TF, inval, guards, s_ex, title, Vsh=None):
-    from geometry import omega_mask, apollonius_disk
+    from geometry import omega_mask
     cls = np.zeros(V.shape, int)                 # 0 guard win
     cls[(V <= 0) & AF] = 1                       # arrives-first & BRT
     cls[(V <= 0) & ~AF] = 2                      # detour win
-    cls[(V > 0) & AF] = 3                        # containment violation (> one grid cell)
-    if Vsh is not None:
-        cls[(V > 0) & AF & (Vsh <= 0)] = 4       # violation within one grid cell of the BRT
+    cls[(V > 0) & AF] = 3                        # Prop. 1 and HJ disagree (any distance from the boundary)
     cls = np.ma.masked_where(inval, cls)
-    cmap = ListedColormap([C_G, C_AF, C_DET, C_BAD, C_BAD1])
-    ax.pcolormesh(X, Y, cls, cmap=cmap, vmin=-0.5, vmax=4.5, shading="nearest", rasterized=True)
+    cmap = ListedColormap([C_G, C_AF, C_DET, C_BAD1])
+    ax.pcolormesh(X, Y, cls, cmap=cmap, vmin=-0.5, vmax=3.5, shading="nearest", rasterized=True)
     ax.contour(X, Y, np.ma.masked_where(inval, V), levels=[0.0], colors="k", linewidths=0.9)
-    ax.contour(X, Y, AF.astype(float), levels=[0.5], colors=["#2e7d32"], linewidths=0.8, linestyles="--")
-    # "target free but blocked" (behind a Guard): stipple
-    blk = TF & ~AF & ~inval
-    if blk.any():
-        ax.contourf(X, Y, blk.astype(float), levels=[0.5, 1.5], colors="none", hatches=["...."])
     ax.add_patch(Circle((0, 0), RP, fc="#ffd166", ec="#b8860b", lw=0.8, zorder=3))
     ax.text(0, 0, r"$\mathcal{T}$", ha="center", va="center", fontsize=8, zorder=4)
     s_ex = np.asarray(s_ex, float)
@@ -109,10 +102,7 @@ def draw_slice(ax, xs, X, Y, V, AF, TF, inval, guards, s_ex, title, Vsh=None):
     for gp in guards:
         m = omega_mask(FP, s_ex, np.asarray(gp), RHO, DC)
         ax.contour(FX, FY, m.astype(float), levels=[0.5], colors=[C_GUARD], linewidths=0.8)
-        c, r = apollonius_disk(s_ex, gp, RHO)
-        ax.add_patch(Circle(c, r, fill=False, ec=C_GUARD, lw=0.5, ls=":", alpha=0.8))
         ax.add_patch(Circle(gp, DC, fc=C_GUARD, ec="none", zorder=5))
-    ax.plot(*s_ex, marker="*", color=C_STRIKER, ms=8, zorder=6, mec="k", mew=0.4)
     ax.set_xlim(-HALF, HALF); ax.set_ylim(-HALF, HALF)
     ax.set_aspect("equal"); ax.set_title(title)
     ax.set_xticks([-5, 0, 5]); ax.set_yticks([-5, 0, 5])
@@ -152,18 +142,13 @@ def fig_slices():
             draw_slice(a1, xs, X, Y, V, AF, TF, inval, guards, EXAMPLE_S[tag][col], f"{lbl}: {title}", Vsh)
             _save(f1, f"slice_{tag}_{col}")
         del hv
-    handles = [Patch(fc=C_AF, ec="k", lw=0.3, label="arrives first (Prop. 1) $\\subset$ BRT"),
-               Patch(fc=C_DET, ec="k", lw=0.3, label="BRT only: detour wins"),
+    handles = [Patch(fc=C_AF, ec="k", lw=0.3, label="Striker wins: clear straight path (Prop. 1)"),
+               Patch(fc=C_DET, ec="k", lw=0.3, label="Striker wins: detour only"),
                Patch(fc=C_G, ec="k", lw=0.3, label="Guard wins ($V>0$)"),
-               Patch(fc=C_BAD1, ec="k", lw=0.3, label="arrives first, $V>0$, within 1 grid cell"),
-               Patch(fc=C_BAD, ec="k", lw=0.3, label="arrives first, $V>0$ (> 1 cell)"),
-               Patch(fc="w", ec="k", lw=0.3, hatch="....", label="target outside $\\Omega_G$, path blocked"),
-               Line2D([], [], color="k", lw=0.9, label="$V=0$ (HJ BRT boundary)"),
-               Line2D([], [], color=C_GUARD, lw=0.8, label="$\\Omega_G$ for Striker at $\\star$ ($d_c>0$)"),
-               Line2D([], [], color=C_GUARD, lw=0.5, ls=":", label="Apollonius disk ($d_c=0$)"),
-               Line2D([], [], color=C_GUARD, marker="o", ls="none", ms=4, label="Guard (fixed in slice)"),
-               Line2D([], [], color=C_STRIKER, marker="*", ls="none", ms=7, mec="k", mew=0.4,
-                      label="$\\star$: Striker position used for $\\Omega_G$ (not the slice variable)")]
+               Patch(fc=C_BAD1, ec="k", lw=0.3, label="Prop. 1 and HJ disagree"),
+               Line2D([], [], color="k", lw=0.9, label="$V=0$ (HJ boundary)"),
+               Line2D([], [], color=C_GUARD, lw=0.8, label="Guard dominance region $\\Omega_G$"),
+               Line2D([], [], color=C_GUARD, marker="o", ls="none", ms=4, label="Guard")]
     fig.legend(handles=handles, loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, -0.08))
     fig.tight_layout(rect=(0, 0.05, 1, 1))
     _save(fig, "fig_brt_slices")
