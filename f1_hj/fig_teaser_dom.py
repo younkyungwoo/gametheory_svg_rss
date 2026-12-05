@@ -13,7 +13,7 @@ The scene was found by search so that (Prop. 1 on 720 target points x 400 segmen
   pair G1 + G2: the union of their Omega_G covers every straight path. The HJ pair value V_2v1(S2; G1, G2) > 0
   confirms that the pair stops S2 (Prop. 1 is only sufficient for the Striker).
 
-    python fig_teaser_dom.py          # -> out/fig_teaser_dom{,_DI}.{pdf,png}
+    python fig_teaser_dom.py          # -> out/fig_teaser_dom{,_DI}.{pdf,png} (two-column) and out/fig_teaser_dom_col{,_DI} (one-column)
 """
 from __future__ import annotations
 
@@ -80,9 +80,10 @@ def hj_check():
     return v
 
 
-def draw(naming):
+def draw(naming, compact=False):
+    """compact: one-column version (arena only, short labels; the caption carries the explanation)."""
     n = NAMES[naming]
-    fig, ax = plt.subplots(figsize=(7.0, 3.55))
+    fig, ax = plt.subplots(figsize=(3.45, 3.45) if compact else (7.0, 3.55))
     arena = FancyBboxPatch((-HALF, -HALF), 2 * HALF, 2 * HALF, boxstyle="round,pad=0,rounding_size=0.3",
                            fc="white", ec="black", lw=0.8, zorder=0)
     ax.add_patch(arena)
@@ -133,24 +134,35 @@ def draw(naming):
         ax.text(p[0] + lab[k][0], p[1] + lab[k][1], f"${n[k[0]]}_{k[1]}$", ha="center", va="center", fontsize=8.5,
                 color=C_S if k[0] == "S" else C_G, zorder=9)
 
-    att, dfn, dfns = n["att"], n["dfn"], n["dfn"] + "s"      # bold only the team names before the colons
-    S1, S2, G1, G2 = (f"${n['S']}_1$", f"${n['S']}_2$", f"${n['G']}_1$", f"${n['G']}_2$")
-    callout(ax, (-10.2, 3.5), (-4.2, -0.4),
-            f"{bf(n['att_pl'])}: fast and few. Red ${n['OmS']}$: the\npoints {n['a_att']} {att} reaches before every\n"
-            f"{dfn}. Blue ${n['OmG']}$: the points a {dfn}\nreaches first.", C_S)
-    callout(ax, (-10.2, -2.7), S["S1"] + np.array([-0.4, 0.05]),
-            f"{it(n['S'] + '_1 wins')}: a straight path to $\\mathcal{{T}}$\n(wedge) that stays in its ${n['OmS']}$.", C_S)
-    callout(ax, (5.45, 3.5), (1.78, 0.42),
-            f"{bf(n['dfn_pl'])}: slow but many. {it(n['S'] + '_2 is cut off')}:\nits ${n['OmS']}$ stops short of $\\mathcal{{T}}$. {G1} and {G2}\n"
-            f"together block every straight path,\nthough either alone would leave one open.", C_G,
-            conn="angle,angleA=0,angleB=90,rad=0")
-    callout(ax, (5.45, -3.1), hit + np.array([0.0, -0.2]),
-            f"A {n['capture']} removes both drones:\nstopping {S2} costs one {dfn}.", "black",
-            conn="angle,angleA=0,angleB=90,rad=0")
-    ax.set_xlim(-10.3, 12.2); ax.set_ylim(-HALF - 0.15, HALF + 0.15)
+    if compact:
+        from matplotlib.patches import Patch
+        ax.text(*(S["S1"] + np.array([-0.75, 0.0])), it(n['S'] + "_1 wins"), ha="right", va="center", fontsize=8, color=C_S, zorder=9)
+        ax.text(*(S["S2"] + np.array([0.75, 2.65])), it(n['S'] + "_2 cut off"), ha="right", va="center", fontsize=8, color=C_S, zorder=9)
+        ax.text(*(hit + np.array([0.0, 0.5])), n["capture"], ha="center", va="center", fontsize=7.5, color="black", zorder=9)
+        ax.legend(handles=[Patch(fc=C_S, alpha=0.35, ec=C_S, lw=0.8, label=f"${n['OmS']}$: {n['a_att']} {n['att']} arrives first"),
+                           Patch(fc=C_G, alpha=0.20, ec="none", label=f"${n['OmG']}$: a {n['dfn']} arrives first")],
+                  loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=1, fontsize=7.5, frameon=False, handlelength=1.4,
+                  borderaxespad=0.2)
+        ax.set_xlim(-HALF - 0.1, HALF + 0.1); ax.set_ylim(-HALF - 0.1, HALF + 0.1)
+    else:
+        att, dfn, dfns = n["att"], n["dfn"], n["dfn"] + "s"      # bold only the team names before the colons
+        S1, S2, G1, G2 = (f"${n['S']}_1$", f"${n['S']}_2$", f"${n['G']}_1$", f"${n['G']}_2$")
+        callout(ax, (-10.2, 3.5), (-4.2, -0.4),
+                f"{bf(n['att_pl'])}: fast and few. Red ${n['OmS']}$: the\npoints {n['a_att']} {att} reaches before every\n"
+                f"{dfn}. Blue ${n['OmG']}$: the points a {dfn}\nreaches first.", C_S)
+        callout(ax, (-10.2, -2.7), S["S1"] + np.array([-0.4, 0.05]),
+                f"{it(n['S'] + '_1 wins')}: a straight path to $\\mathcal{{T}}$\n(wedge) that stays in its ${n['OmS']}$.", C_S)
+        callout(ax, (5.45, 3.5), (1.78, 0.42),
+                f"{bf(n['dfn_pl'])}: slow but many. {it(n['S'] + '_2 is cut off')}:\nits ${n['OmS']}$ stops short of $\\mathcal{{T}}$. {G1} and {G2}\n"
+                f"together block every straight path,\nthough either alone would leave one open.", C_G,
+                conn="angle,angleA=0,angleB=90,rad=0")
+        callout(ax, (5.45, -3.1), hit + np.array([0.0, -0.2]),
+                f"A {n['capture']} removes both drones:\nstopping {S2} costs one {dfn}.", "black",
+                conn="angle,angleA=0,angleB=90,rad=0")
+        ax.set_xlim(-10.3, 12.2); ax.set_ylim(-HALF - 0.15, HALF + 0.15)
     ax.set_aspect("equal"); ax.axis("off")
     fig.subplots_adjust(left=0.0, right=1.0, top=1.0, bottom=0.0)
-    name = "fig_teaser_dom" if naming == "SG" else "fig_teaser_dom_DI"
+    name = ("fig_teaser_dom" if naming == "SG" else "fig_teaser_dom_DI").replace("dom", "dom_col" if compact else "dom")
     for ext, kw in (("pdf", dict(dpi=600)), ("png", dict(dpi=300))):
         fig.savefig(os.path.join(OUT, f"{name}.{ext}"), bbox_inches="tight", pad_inches=0.02, **kw)
     plt.close(fig)
@@ -160,5 +172,6 @@ if __name__ == "__main__":
     print("clear fraction of the target (Prop. 1):", {k: {a: round(float(b), 3) for a, b in d.items()} for k, d in check().items()})
     if "--hj" in sys.argv:
         print("HJ:", hj_check())
-    draw("SG")
-    draw("DI")
+    for compact in (False, True):
+        draw("SG", compact)
+        draw("DI", compact)
