@@ -77,13 +77,14 @@ All results are **preliminary**: no long GPU training, about 12 hours of total c
 ![F1 BRT slices](figs/F1_fig_brt_slices.png)
 
 **Figure F1-a (`F1_fig_brt_slices`): BRT slices against the dominance geometry.**
-- **Layout.** Each panel fixes the Guard(s), the blue dots, and colors every Striker start position by the HJ outcome.
-  - Light green: Striker wins (V ≤ 0). White: Guard wins (V > 0).
-  - Black curve: the HJ barrier V = 0, the edge of the Striker's winning region.
-  - Dashed dark-green curve: the edge of the Prop. 1 "arrives first" region (a clear straight segment to the port exists inside it).
-  - How to compare them: where the dashed curve lies **inside** the black curve, the gap is detour wins that only HJ finds. Where it lies **outside**, the certificate holds but V > 0, i.e. Prop. 1 and HJ disagree.
-- **1v1 (top row).** The dashed curve sits just inside the black one: the certificate is a nearly tight inner approximation, and the thin gap is detour wins, where the Striker curves around the Guard instead of flying straight.
-- **1 Striker vs 2 Guards (bottom row).** The dashed curve lies about one grid cell **outside** the black one. This is the coarse 6-D grid (Δx = d_c), which makes V too pessimistic for the Striker near the boundary: the straight-line test shows the Striker does win these states.
+- **Layout.** Each panel fixes the Guard(s), the blue dots, and colors every Striker start position.
+  - Light green: Striker wins (V ≤ 0) and Prop. 1 certifies it (a clear straight path to the port).
+  - Dark green: Striker wins (V ≤ 0) only by a detour; Prop. 1 does not certify it.
+  - White: Guard wins (V > 0).
+  - Orange: Prop. 1 certifies the state but V > 0, i.e. Prop. 1 and HJ disagree.
+  - Black curve: the HJ barrier V = 0.
+- **1v1 (top row).** Light green fills the black curve almost exactly: the certificate is a nearly tight inner approximation. The thin dark-green bands are detour wins, where the Striker curves around the Guard instead of flying straight. Orange is nearly absent (8 of about 3900 sampled states).
+- **1 Striker vs 2 Guards (bottom row).** The same picture, with an orange band about one grid cell wide outside the black curve. This is the coarse 6-D grid (Δx = d_c), which makes V too pessimistic for the Striker near the boundary: the straight-line test shows the Striker does win these states.
 
 ![F1 misclassification](figs/F1_fig_misclassification.png)
 
