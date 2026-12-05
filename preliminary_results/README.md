@@ -67,11 +67,11 @@ All results are **preliminary**: no long GPU training, about 12 hours of total c
 | | 1 S vs 1 G | 1 S vs 2 G |
 |---|---|---|
 | Pr[V ≤ 0] / Pr[arrives first] | 79.5 % / 77.7 % | 58.5 % / 62.1 % |
-| **Containment violations** (arrives first but V > 0): all / beyond 1 grid cell | **0.21 % / 0.18 %** | **7.3 % / 3.1 %** |
+| **HJ value V > 0 on certified states (coarse-grid error)**: all / beyond 1 grid cell. The straight-line Striker wins these (next row but one) | **0.21 % / 0.18 %** | **7.3 % / 3.1 %** |
 | Detour wins (in the BRT but not "arrives first"), share of BRT | 2.5 % | 1.6 % |
-| States where the target is outside Ω_G but the straight path is blocked: share with V > 0 | 79.4 % | 100 % |
+| Target outside Ω_G but the straight path blocked: share with V > 0 / Guard wins in T0 rollouts (n = 34 / 40 states) | 79 % / 38 % | 100 % / 43 % |
 | T0 misclassification (outcome ≠ sign V): all / for \|V\| ≥ 0.2 | 4.3 % / 0.7 % | 7.1 % / 2.7 % |
-| "Arrives first" ⇒ Striker actually wins (T0 rollouts) | 100 % | 95.6 % |
+| Straight-line test: Striker flies the certified segment at full speed vs HJ lookahead Guards, Striker wins (all losses are same-step ties at port entry) | 99.4 % (24 ties) | 99.5 % (12 ties) |
 | Quad outcome = T0 outcome: all / for \|V\| ≥ 0.2 | 88 % / 93 % | 77 % / 79 % |
 
 ![F1 BRT slices](figs/F1_fig_brt_slices.png)
@@ -84,7 +84,7 @@ All results are **preliminary**: no long GPU training, about 12 hours of total c
   - Orange: "arrives first" but V > 0, i.e. Prop. 1 and HJ disagree.
   - The blue curves are Ω_G for one example Striker start (a Guard-win start, not drawn).
 - **1v1 (top row).** The geometric set fills the BRT almost exactly: the green region sits right inside the black curve. The BRT adds only thin detour bands, where the Striker curves around the Guard instead of flying straight.
-  - Behind the Guard, part of the port can lie outside Ω_G while every straight path crosses it. Those starts are Guard wins (79% with one Guard, 100% with two), so the "clear straight segment" condition of Prop. 1 is necessary, not just "target outside Ω_G".
+  - Behind the Guard, part of the port can lie outside Ω_G while every straight path crosses it. V > 0 on 79 % (one Guard) and 100 % (two Guards) of these starts, but the samples are small (n = 34 / 40) and the Guards win only 38 % / 43 % of them in T0 rollouts, so this is weak evidence either way.
 - **1 Striker vs 2 Guards (bottom row).** The same picture holds. The orange band is the grid-resolution effect: Δx = d_c on the 6-D grid, so the BRT boundary sits about one cell inside the geometric boundary.
 
 ![F1 misclassification](figs/F1_fig_misclassification.png)
@@ -134,10 +134,10 @@ Browser replay: `replay_1S_vs_1G_planar.html` and `replay_1S_vs_2G_planar.html`.
 - On matched grids the values are perfectly monotone: adding a Guard never turns a Guard win into a loss. The 0.16 % inconsistency with the fine 1v1 grid is resolution error.
 
 ### What F1 tells us
-- **Prop. 1 is confirmed numerically.** Of the states where the Striker "arrives first" by the geometry, the exact HJ value says it wins:
-  - 1v1: 99.8 % (8 exceptions in about 3900 states);
-  - 1 Striker vs 2 Guards: 92.7 %, and 96.9 % once the one-cell resolution band is excluded.
-  - Played out in T0 with HJ-optimal controls, "arrives first" states are Striker wins 100 % (1v1) and 95.6 % (1 Striker vs 2 Guards) of the time.
+- **Prop. 1 is confirmed numerically.**
+  - Straight-line test (`f1_hj/straight_line_test.py`): on every certified state, the Striker flies the certified segment at full speed against the HJ lookahead Guards. It wins 99.4 % (1v1, 3883 states) and 99.5 % (1 Striker vs 2 Guards, 2483 states). All 36 losses are ties in the 0.01 s step where the Striker enters the port, which the discrete-time rules give to the Guard.
+  - The HJ value agrees with the certificate on 99.8 % (1v1) and 92.7 % (1 Striker vs 2 Guards) of certified states. The rest have V > 0, which is coarse-grid error, not a failure of Prop. 1: the straight-line Striker wins 180 of those 181 two-Guard states (the other is a port-entry tie). The 6-D grid has Δx = d_c, and the same 1v1 game solved at that resolution has 0.77 % instead of 0.21 %.
+  - Earlier versions of this table reported "arrives first ⇒ Striker wins" from the HJ lookahead rollouts (100 % / 95.6 %). That measured the V-following Striker policy, which plays badly where the coarse V is wrong, not Prop. 1.
 - **The geometric test is a nearly tight inner approximation of the HJ BRT.** The BRT adds only 1.6–2.5 % detour wins. A closed-form geometric check therefore reproduces an exponential-cost PDE solve: 125–142 s on a GPU for one or two Guards, and intractable beyond that. This justifies using the geometry, not HJ, at swarm scale (F2).
 - **The HJ value predicts real outcomes.** Under HJ-optimal play the winner matches sign V except in near-ties.
 - **Transfer to the quadrotor plant.**
@@ -404,7 +404,6 @@ In all five, our side wins on the quadrotor plant.
 
 1. **The game-theoretic structure (Sec. III) is numerically confirmed.**
    - The closed-form dominance-region certificate (Prop. 1) is a nearly tight inner approximation of the exact HJI winning region, for one and two Guards.
-   - The "clear straight segment" condition matters: when the target is outside Ω_G but the path is blocked, the state is almost always a Guard win.
    - Union-of-bubbles blocking with two Guards is visible directly in the value slices.
    - **Coalitions matter:** coalition assignment certifies 40.8 % of 1-Striker-vs-2-Guard states as Guard wins vs 32.6 % for pairwise matching. One in five Guard wins needs the pair.
    - **Speed and numbers trade off:** in the ρ × N_G sweep, the Striker win rate falls monotonically in both, and Δρ = 0.1 is worth one to two Guards.

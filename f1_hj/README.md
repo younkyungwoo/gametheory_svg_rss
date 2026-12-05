@@ -31,6 +31,7 @@ on the full MuJoCo quadrotor plant.
 | `diag_tau.py`, `diag_quad.py` | 2v1 lookahead-horizon diagnostic; quad-gap diagnostic (altitude, near misses) |
 | `figures.py` | Paper figures |
 | `make_media.py` | MP4s and HTML replay |
+| `straight_line_test.py` | Prop. 1 check: on every certified state the Striker flies the certified segment vs the HJ lookahead Guards → `out/straight_line.json` |
 | `summarize.py` | `out/results.json`, `out/table_f1.tex`, `out/table_f1_gridstudy.tex` |
 
 ## Outputs (`out/`)
@@ -80,6 +81,7 @@ python analyze.py --k 1 --n 5000 && python analyze.py --k 2 --n 4000          # 
 python quad_transfer.py --k 1 --n 400 && python quad_transfer.py --k 2 --n 400   # ~1 min each
 JAX_PLATFORMS=cpu python figures.py all
 python make_media.py
+python straight_line_test.py                    # ~1 min, needs out/samples_*.npz
 JAX_PLATFORMS=cpu python summarize.py
 ```
 
@@ -89,17 +91,17 @@ JAX_PLATFORMS=cpu python summarize.py
 |---|---|---|
 | grid | 4-D, N = 151 (dx 0.067 m), 5.2e8 nodes, 125 s | 6-D, N = 41 (dx 0.25 m = d_c), 4.75e9 nodes, 142 s |
 | Pr[V ≤ 0] / Pr[arrives first] | 79.5 % / 77.7 % | 58.5 % / 62.1 % |
-| containment violations (arrives first but V > 0), all / > 1 grid cell | 0.21 % / 0.18 % | 7.3 % / 3.1 % |
+| HJ value V > 0 on certified states (coarse-grid error), all / > 1 grid cell | 0.21 % / 0.18 % | 7.3 % / 3.1 % |
 | detour wins (BRT \ arrives-first, share of BRT) | 2.5 % | 1.6 % |
 | T0 misclassification, all / \|V\| ≥ 0.2 | 4.3 % / 0.7 % | 7.1 % / 2.7 % |
-| arrives first ⇒ Striker wins (T0 rollouts) | 100 % | 95.6 % |
+| straight-line test: certified segment at full speed vs HJ Guards, Striker wins (losses = port-entry ties) | 99.4 % (24 ties) | 99.5 % (12 ties) |
 | quad vs T0 agreement, all / \|V\| ≥ 0.2 | 88 % / 93 % | 77 % / 79 % |
 
 ## Caveats
 
 - **The 6-D grid is coarse: dx = d_c.**
   - The BRT boundary sits about 1 cell inside the arrives-first boundary (the orange band in `fig_brt_slices` d–f).
-  - Most 2v1 containment violations are within one cell. 3.1 % remain beyond it.
+  - Most 2v1 certified states with V > 0 are within one cell (3.1 % remain beyond it), and the straight-line Striker wins 180 of 181 of them, so they are errors in V.
   - Detour regions in 2v1 are below the grid resolution.
 - **g_scale is sign-neutral in theory but not numerically.**
   - It was calibrated on 1v1 at N = 41: Godunov with g = 5 gives 2.1 % misclassification and 97.6 % sign agreement with the reference. LF with g = 16 gives 23 %.

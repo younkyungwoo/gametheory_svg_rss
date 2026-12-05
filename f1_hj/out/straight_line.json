@@ -1,0 +1,24 @@
+{
+  "1v1": {
+    "n_certified": 3883,
+    "striker_wins": 0.9938192119495236,
+    "losses": 24,
+    "losses_port_entry_tie": 24,
+    "losses_other": 0,
+    "wins_excluding_ties": 1.0,
+    "n_V_positive": 8,
+    "striker_wins_on_V_positive": 1.0,
+    "V_positive_losses_port_entry_tie": 0
+  },
+  "2v1": {
+    "n_certified": 2483,
+    "striker_wins": 0.9951671365283931,
+    "losses": 12,
+    "losses_port_entry_tie": 12,
+    "losses_other": 0,
+    "wins_excluding_ties": 1.0,
+    "n_V_positive": 181,
+    "striker_wins_on_V_positive": 0.994475138121547,
+    "V_positive_losses_port_entry_tie": 1
+  }
+}
