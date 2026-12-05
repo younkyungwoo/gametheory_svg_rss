@@ -1,0 +1,42 @@
+[10:54:22] sweep: v_G [3.6, 4.2, 4.8, 5.0, 5.4] x N_G [5, 6, 7, 8]; rows ['direct_split', 'feint_split', 'bubble_skirt', 'sweeper', 'BR_S9', 'BR_S13', 'BR_S11', 'BR_S4', 'BR_S2']; cols ['layered', 'coalition', 'interceptor', 'goal_tender', 'BR_G9', 'BR_G13', 'BR_G11', 'BR_G12', 'BR_G7']
+[10:54:22] 3640 tasks on 36 workers
+[10:54:54]   200/3640 tasks, 33s elapsed, ~564s left
+[10:55:33]   400/3640 tasks, 71s elapsed, ~574s left
+[10:55:58]   600/3640 tasks, 97s elapsed, ~490s left
+[10:56:29]   800/3640 tasks, 128s elapsed, ~453s left
+[10:57:15]   1000/3640 tasks, 174s elapsed, ~459s left
+[10:57:48]   1200/3640 tasks, 206s elapsed, ~419s left
+[10:58:21]   1400/3640 tasks, 240s elapsed, ~384s left
+[10:59:04]   1600/3640 tasks, 282s elapsed, ~360s left
+[10:59:49]   1800/3640 tasks, 327s elapsed, ~335s left
+[11:00:26]   2000/3640 tasks, 365s elapsed, ~299s left
+[11:01:08]   2200/3640 tasks, 406s elapsed, ~266s left
+[11:01:57]   2400/3640 tasks, 456s elapsed, ~235s left
+[11:02:34]   2600/3640 tasks, 492s elapsed, ~197s left
+[11:03:21]   2800/3640 tasks, 540s elapsed, ~162s left
+[11:04:09]   3000/3640 tasks, 587s elapsed, ~125s left
+[11:04:43]   3200/3640 tasks, 622s elapsed, ~85s left
+[11:05:26]   3400/3640 tasks, 665s elapsed, ~47s left
+[11:06:25]   3600/3640 tasks, 724s elapsed, ~8s left
+[11:06:44]   3640/3640 tasks, 742s elapsed, ~0s left
+[11:06:44] rho=0.600 N_G=5: seed game win 0.47, pool game win 0.82, sigma* kin win 0.81, sigma* quad win 0.92 (kin same states 0.88), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.600 N_G=6: seed game win 0.48, pool game win 0.81, sigma* kin win 0.81, sigma* quad win 0.85 (kin same states 0.79), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.600 N_G=7: seed game win 0.39, pool game win 0.75, sigma* kin win 0.73, sigma* quad win 0.79 (kin same states 0.73), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.010
+[11:06:44] rho=0.600 N_G=8: seed game win 0.38, pool game win 0.73, sigma* kin win 0.72, sigma* quad win 0.79 (kin same states 0.74), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.700 N_G=5: seed game win 0.34, pool game win 0.71, sigma* kin win 0.70, sigma* quad win 0.79 (kin same states 0.66), max bnd 0.000, max ff 0.000, quad ff 0.010 bnd 0.000
+[11:06:44] rho=0.700 N_G=6: seed game win 0.39, pool game win 0.70, sigma* kin win 0.70, sigma* quad win 0.79 (kin same states 0.68), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.700 N_G=7: seed game win 0.34, pool game win 0.65, sigma* kin win 0.63, sigma* quad win 0.72 (kin same states 0.61), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.700 N_G=8: seed game win 0.34, pool game win 0.61, sigma* kin win 0.60, sigma* quad win 0.74 (kin same states 0.59), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.800 N_G=5: seed game win 0.32, pool game win 0.63, sigma* kin win 0.62, sigma* quad win 0.77 (kin same states 0.66), max bnd 0.000, max ff 0.000, quad ff 0.010 bnd 0.000
+[11:06:44] rho=0.800 N_G=6: seed game win 0.35, pool game win 0.60, sigma* kin win 0.59, sigma* quad win 0.80 (kin same states 0.55), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.800 N_G=7: seed game win 0.32, pool game win 0.55, sigma* kin win 0.54, sigma* quad win 0.69 (kin same states 0.58), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.800 N_G=8: seed game win 0.33, pool game win 0.55, sigma* kin win 0.52, sigma* quad win 0.64 (kin same states 0.46), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.833 N_G=5: seed game win 0.32, pool game win 0.61, sigma* kin win 0.60, sigma* quad win 0.72 (kin same states 0.62), max bnd 0.000, max ff 0.000, quad ff 0.010 bnd 0.000
+[11:06:44] rho=0.833 N_G=6: seed game win 0.35, pool game win 0.58, sigma* kin win 0.56, sigma* quad win 0.75 (kin same states 0.54), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.833 N_G=7: seed game win 0.33, pool game win 0.53, sigma* kin win 0.52, sigma* quad win 0.69 (kin same states 0.56), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.833 N_G=8: seed game win 0.32, pool game win 0.53, sigma* kin win 0.51, sigma* quad win 0.65 (kin same states 0.47), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.900 N_G=5: seed game win 0.33, pool game win 0.57, sigma* kin win 0.56, sigma* quad win 0.64 (kin same states 0.63), max bnd 0.000, max ff 0.000, quad ff 0.010 bnd 0.000
+[11:06:44] rho=0.900 N_G=6: seed game win 0.35, pool game win 0.57, sigma* kin win 0.54, sigma* quad win 0.67 (kin same states 0.58), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.900 N_G=7: seed game win 0.34, pool game win 0.50, sigma* kin win 0.49, sigma* quad win 0.68 (kin same states 0.47), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] rho=0.900 N_G=8: seed game win 0.33, pool game win 0.50, sigma* kin win 0.48, sigma* quad win 0.58 (kin same states 0.38), max bnd 0.000, max ff 0.000, quad ff 0.000 bnd 0.000
+[11:06:44] done in 742s -> out/sweep.json
