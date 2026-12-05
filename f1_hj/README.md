@@ -43,9 +43,8 @@ on the full MuJoCo quadrotor plant.
   - Each value has a `*_grid.json` spec. See `NOTICE_values.md`.
 - **Figures** (PDF and PNG)
   - `fig_brt_slices`: 2×3 BRT slices against the dominance geometry.
-    - (a) and (c) show detour wins (dark green) and behind-the-Guard blocked targets (stippled).
+    - Light green / white: Striker / Guard wins by V. Black: V = 0. Dashed dark green: edge of the Prop. 1 "arrives first" region.
     - Rows 1–2 are 1v1 and 2v1.
-    - ★ marks the Striker position used to draw Ω_G. It is not the slice variable.
   - `slice_{1v1,2v1}_{0,1,2}`: single panels.
   - `fig_misclassification`: misclassification vs |V(x0)|, lookahead vs. gradient policy.
   - `fig_rollouts`: example T0 trajectories.
