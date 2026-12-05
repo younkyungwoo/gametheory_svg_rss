@@ -77,15 +77,13 @@ All results are **preliminary**: no long GPU training, about 12 hours of total c
 ![F1 BRT slices](figs/F1_fig_brt_slices.png)
 
 **Figure F1-a (`F1_fig_brt_slices`): BRT slices against the dominance geometry.**
-- **Layout.** Each panel fixes the Guard(s), the blue dots, and colors every Striker start position.
-  - Light green: "arrives first" per Prop. 1, and inside the HJ BRT.
-  - Dark green: HJ-only "detour wins".
-  - Black curve: the HJ BRT boundary V = 0.
-  - Orange: "arrives first" but V > 0, i.e. Prop. 1 and HJ disagree.
-  - The blue curves are Ω_G for one example Striker start (a Guard-win start, not drawn).
-- **1v1 (top row).** The geometric set fills the BRT almost exactly: the green region sits right inside the black curve. The BRT adds only thin detour bands, where the Striker curves around the Guard instead of flying straight.
-  - Behind the Guard, part of the port can lie outside Ω_G while every straight path crosses it. V > 0 on 79 % (one Guard) and 100 % (two Guards) of these starts, but the samples are small (n = 34 / 40) and the Guards win only 38 % / 43 % of them in T0 rollouts, so this is weak evidence either way.
-- **1 Striker vs 2 Guards (bottom row).** The same picture holds. The orange band is the grid-resolution effect: Δx = d_c on the 6-D grid, so the BRT boundary sits about one cell inside the geometric boundary.
+- **Layout.** Each panel fixes the Guard(s), the blue dots, and colors every Striker start position by the HJ outcome.
+  - Light green: Striker wins (V ≤ 0). White: Guard wins (V > 0).
+  - Black curve: the HJ barrier V = 0, the edge of the Striker's winning region.
+  - Dashed dark-green curve: the edge of the Prop. 1 "arrives first" region (a clear straight segment to the port exists inside it).
+  - How to compare them: where the dashed curve lies **inside** the black curve, the gap is detour wins that only HJ finds. Where it lies **outside**, the certificate holds but V > 0, i.e. Prop. 1 and HJ disagree.
+- **1v1 (top row).** The dashed curve sits just inside the black one: the certificate is a nearly tight inner approximation, and the thin gap is detour wins, where the Striker curves around the Guard instead of flying straight.
+- **1 Striker vs 2 Guards (bottom row).** The dashed curve lies about one grid cell **outside** the black one. This is the coarse 6-D grid (Δx = d_c), which makes V too pessimistic for the Striker near the boundary: the straight-line test shows the Striker does win these states.
 
 ![F1 misclassification](figs/F1_fig_misclassification.png)
 

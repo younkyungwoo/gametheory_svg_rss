@@ -15,7 +15,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib.colors import ListedColormap
+from matplotlib.colors import ListedColormap, LinearSegmentedColormap
 from matplotlib.patches import Circle, Patch
 from matplotlib.lines import Line2D
 
@@ -82,27 +82,20 @@ def slice_data(hv, guards, n=181, geo=None):
     return xs, X, Y, V, AF, TF, inval, Vsh
 
 
+C_CERT = "#2e7d32"      # Prop. 1 certificate boundary (dashed)
+
+
 def draw_slice(ax, xs, X, Y, V, AF, TF, inval, guards, s_ex, title, Vsh=None):
-    from geometry import omega_mask
-    cls = np.zeros(V.shape, int)                 # 0 guard win
-    cls[(V <= 0) & AF] = 1                       # arrives-first & BRT
-    cls[(V <= 0) & ~AF] = 2                      # detour win
-    cls[(V > 0) & AF] = 3                        # Prop. 1 and HJ disagree (any distance from the boundary)
-    cls = np.ma.masked_where(inval, cls)
-    cmap = ListedColormap([C_G, C_AF, C_DET, C_BAD1])
-    ax.pcolormesh(X, Y, cls, cmap=cmap, vmin=-0.5, vmax=3.5, shading="nearest", rasterized=True)
+    """Flat fills: light green = Striker wins (V <= 0), white = Guard wins (V > 0).
+    Black = HJ barrier V = 0; dashed dark green = boundary of the Prop. 1 'arrives first' region."""
+    cls = np.ma.masked_where(inval, (V <= 0).astype(int))
+    ax.pcolormesh(X, Y, cls, cmap=ListedColormap([C_G, C_AF]), vmin=-0.5, vmax=1.5, shading="nearest", rasterized=True)
     ax.contour(X, Y, np.ma.masked_where(inval, V), levels=[0.0], colors="k", linewidths=0.9)
+    ax.contour(X, Y, AF.astype(float), levels=[0.5], colors=[C_CERT], linewidths=0.9, linestyles=[(0, (3, 2))])
     ax.add_patch(Circle((0, 0), RP, fc="#ffd166", ec="#b8860b", lw=0.8, zorder=3))
     ax.text(0, 0, r"$\mathcal{T}$", ha="center", va="center", fontsize=8, zorder=4)
-    s_ex = np.asarray(s_ex, float)
-    # dominance regions for the example Striker position (dc > 0: Cartesian ovals)
-    fine = np.linspace(-HALF, HALF, 401)
-    FX, FY = np.meshgrid(fine, fine, indexing="xy")
-    FP = np.stack([FX, FY], -1)
     for gp in guards:
-        m = omega_mask(FP, s_ex, np.asarray(gp), RHO, DC)
-        ax.contour(FX, FY, m.astype(float), levels=[0.5], colors=[C_GUARD], linewidths=0.8)
-        ax.add_patch(Circle(gp, DC, fc=C_GUARD, ec="none", zorder=5))
+        ax.add_patch(Circle(gp, 0.15, fc=C_GUARD, ec="none", zorder=5))
     ax.set_xlim(-HALF, HALF); ax.set_ylim(-HALF, HALF)
     ax.set_aspect("equal"); ax.set_title(title)
     ax.set_xticks([-5, 0, 5]); ax.set_yticks([-5, 0, 5])
@@ -142,14 +135,13 @@ def fig_slices():
             draw_slice(a1, xs, X, Y, V, AF, TF, inval, guards, EXAMPLE_S[tag][col], f"{lbl}: {title}", Vsh)
             _save(f1, f"slice_{tag}_{col}")
         del hv
-    handles = [Patch(fc=C_AF, ec="k", lw=0.3, label="Striker wins: clear straight path (Prop. 1)"),
-               Patch(fc=C_DET, ec="k", lw=0.3, label="Striker wins: detour only"),
+    handles = [Patch(fc=C_AF, ec="k", lw=0.3, label="Striker wins ($V\leq0$)"),
                Patch(fc=C_G, ec="k", lw=0.3, label="Guard wins ($V>0$)"),
-               Patch(fc=C_BAD1, ec="k", lw=0.3, label="Prop. 1 and HJ disagree"),
-               Line2D([], [], color="k", lw=0.9, label="$V=0$ (HJ boundary)"),
-               Line2D([], [], color=C_GUARD, lw=0.8, label="Guard dominance region $\\Omega_G$"),
-               Line2D([], [], color=C_GUARD, marker="o", ls="none", ms=4, label="Guard")]
-    fig.legend(handles=handles, loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, -0.08))
+               Line2D([], [], color="k", lw=0.9, label="barrier $V=0$ (HJ)"),
+               Line2D([], [], color=C_CERT, lw=0.9, ls=(0, (3, 2)), label="Prop. 1 certificate boundary")]
+    fig.legend(handles=handles, loc="lower center", ncol=4, frameon=False, bbox_to_anchor=(0.5, -0.01))
+    axes[0, 0].annotate("Guard", xy=SLICES["1v1"][0][1][0], xytext=(3.0, -2.6), color=C_GUARD, fontsize=7,
+                        arrowprops=dict(arrowstyle="-", color=C_GUARD, lw=0.6), zorder=7)
     fig.tight_layout(rect=(0, 0.05, 1, 1))
     _save(fig, "fig_brt_slices")
     with open(os.path.join(OUT, "slice_stats.json"), "w") as f:
