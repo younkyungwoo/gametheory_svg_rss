@@ -46,7 +46,7 @@ def main():
         j0 = int(np.argmin(np.abs(np.array(rhos) - 5 / 6))); i0 = ngs.index(5)
         ax.add_patch(Rectangle((j0 - 0.5, i0 - 0.5), 1, 1, fill=False, ec="black", lw=1.4))
         ax.set_xticks(range(len(rhos)), [f"{x:.2f}" if abs(x - 5 / 6) < 1e-6 else f"{x:.1f}" for x in rhos])
-        ax.set_yticks(range(len(ngs)), [f"3 v {n}" for n in ngs])
+        ax.set_yticks(range(len(ngs)), [f"{cells[0]['n_s']} v {n}" for n in ngs])
         ax.set_xlabel(r"$\rho = v_G / v_S$")
         ax.set_title(title)
         for s in ax.spines.values():

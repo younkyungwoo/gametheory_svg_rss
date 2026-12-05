@@ -98,7 +98,7 @@ def main():
                 print("render failed:", ex)
     try:
         from svg.render import export_html
-        export_html(episodes, GameConfig(), os.path.join(vdir, "f2_replay.html"), title="F2: 3 Strikers vs 5 Guards (MuJoCo quadrotor)")
+        export_html(episodes, GameConfig(), os.path.join(vdir, "f2_replay.html"), title=f"F2: {GameConfig().n_s} Strikers vs {GameConfig().n_g} Guards (MuJoCo quadrotor)")
     except Exception as ex:
         print("html failed:", ex)
     json.dump(index, open(os.path.join(vdir, "index.json"), "w"), indent=1)

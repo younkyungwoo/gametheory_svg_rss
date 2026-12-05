@@ -12,6 +12,7 @@ game. Strikers win if arrivals >= M before T_max.
 """
 from __future__ import annotations
 
+import os
 from dataclasses import dataclass, field, asdict
 import numpy as np
 
@@ -36,7 +37,7 @@ class GameConfig:
     r_drone: float = 0.15
     d_c: float = 0.25
     # match rules
-    n_s: int = 3
+    n_s: int = int(os.environ.get("SVG_N_S", 3))   # SVG_N_S=2 for the 2-vs-5 runs
     n_g: int = 5
     M: int = 1                           # arrivals needed for a Striker win
     t_max: float = 15.0
